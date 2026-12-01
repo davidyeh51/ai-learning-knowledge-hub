@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" role="img" aria-label="第五章四大經典思維模型整合重繪圖：刻意練習、SQ3R、POA公式、第一性原理">
+  <defs>
+    <style>
+      .font { font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; fill: #0284C7; }
+      .q-hd { font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+      .step { font-size: 12px; font-weight: 700; fill: #051C2C; }
+      .bd { font-size: 11.2px; fill: #334155; }
+      .formula { font-size: 20px; font-weight: 800; fill: #051C2C; }
+      .foot { font-size: 11px; fill: #64748B; }
+    </style>
+  </defs>
+
+  <rect width="960" height="460" rx="12" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="460" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="32" y="30" class="font eyebrow">FIG 05 · FOUR CLASSIC MENTAL MODELS（重繪原書圖 5.1 刻意練習 ＋ 圖 5.2 SQ3R ＋ 圖 5.3/5.4 POA ＋ 圖 5.5 第一性原理）</text>
+
+  <!-- Q1: Deliberate Practice (Fig 5.1) -->
+  <rect x="32" y="46" width="440" height="186" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="32" y="46" width="440" height="36" rx="10" fill="#051C2C"/>
+  <text x="48" y="69" class="font q-hd">① 刻意練習四步閉環（圖 5.1 重繪｜Ericsson）</text>
+
+  <rect x="48" y="96" width="194" height="54" rx="6" fill="#FFFFFF" stroke="#1E3A8A"/>
+  <text x="60" y="116" class="font step">01 拆分練習</text>
+  <text x="60" y="136" class="font bd">目標拆成可逐一完成小任務</text>
+
+  <rect x="262" y="96" width="194" height="54" rx="6" fill="#FFFFFF" stroke="#1E3A8A"/>
+  <text x="274" y="116" class="font step">02 專注投入</text>
+  <text x="274" y="136" class="font bd">在學習區專注於當下目標</text>
+
+  <rect x="48" y="164" width="194" height="54" rx="6" fill="#FFFFFF" stroke="#0284C7"/>
+  <text x="60" y="184" class="font step">03 及時反饋</text>
+  <text x="60" y="204" class="font bd">遇問題找原因、持續修正優化</text>
+
+  <rect x="262" y="164" width="194" height="54" rx="6" fill="#EFF6FF" stroke="#0284C7" stroke-width="1.6"/>
+  <text x="274" y="184" class="font step" fill="#0369A1">04 思考改正</text>
+  <text x="274" y="204" class="font bd">發現漏洞即時改正形成閉環</text>
+
+  <!-- Q2: SQ3R (Fig 5.2) -->
+  <rect x="488" y="46" width="440" height="186" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="488" y="46" width="440" height="36" rx="10" fill="#1E3A8A"/>
+  <text x="504" y="69" class="font q-hd">② SQ3R 高效閱讀五關卡（圖 5.2 重繪｜Robinson）</text>
+
+  <!-- 5 horizontal steps -->
+  <g transform="translate(502,102)">
+    <rect x="0" y="0" width="76" height="112" rx="6" fill="#FFFFFF" stroke="#94A3B8"/>
+    <circle cx="38" cy="24" r="14" fill="#051C2C"/>
+    <text x="38" y="29" text-anchor="middle" class="font" font-size="13" font-weight="800" fill="#FFFFFF">S</text>
+    <text x="38" y="55" text-anchor="middle" class="font step">瀏覽</text>
+    <text x="38" y="75" text-anchor="middle" class="font bd" font-size="10.5">看目錄結構</text>
+    <text x="38" y="92" text-anchor="middle" class="font bd" font-size="10.5">先見森林</text>
+
+    <rect x="84" y="0" width="76" height="112" rx="6" fill="#FFFFFF" stroke="#94A3B8"/>
+    <circle cx="122" cy="24" r="14" fill="#1E3A8A"/>
+    <text x="122" y="29" text-anchor="middle" class="font" font-size="13" font-weight="800" fill="#FFFFFF">Q</text>
+    <text x="122" y="55" text-anchor="middle" class="font step">提問</text>
+    <text x="122" y="75" text-anchor="middle" class="font bd" font-size="10.5">帶著疑問</text>
+    <text x="122" y="92" text-anchor="middle" class="font bd" font-size="10.5">激發探索</text>
+
+    <rect x="168" y="0" width="76" height="112" rx="6" fill="#FFFFFF" stroke="#94A3B8"/>
+    <circle cx="206" cy="24" r="14" fill="#0284C7"/>
+    <text x="206" y="29" text-anchor="middle" class="font" font-size="13" font-weight="800" fill="#FFFFFF">R1</text>
+    <text x="206" y="55" text-anchor="middle" class="font step">閱讀</text>
+    <text x="206" y="75" text-anchor="middle" class="font bd" font-size="10.5">尋寶找答案</text>
+    <text x="206" y="92" text-anchor="middle" class="font bd" font-size="10.5">標記重點</text>
+
+    <rect x="252" y="0" width="76" height="112" rx="6" fill="#FFFFFF" stroke="#94A3B8"/>
+    <circle cx="290" cy="24" r="14" fill="#0284C7"/>
+    <text x="290" y="29" text-anchor="middle" class="font" font-size="13" font-weight="800" fill="#FFFFFF">R2</text>
+    <text x="290" y="55" text-anchor="middle" class="font step">複述</text>
+    <text x="290" y="75" text-anchor="middle" class="font bd" font-size="10.5">用自己話講</text>
+    <text x="290" y="92" text-anchor="middle" class="font bd" font-size="10.5">驗收真懂</text>
+
+    <rect x="336" y="0" width="76" height="112" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+    <circle cx="374" cy="24" r="14" fill="#D97706"/>
+    <text x="374" y="29" text-anchor="middle" class="font" font-size="13" font-weight="800" fill="#FFFFFF">R3</text>
+    <text x="374" y="55" text-anchor="middle" class="font step" fill="#B45309">複習</text>
+    <text x="374" y="75" text-anchor="middle" class="font bd" font-size="10.5">間隔回溯</text>
+    <text x="374" y="92" text-anchor="middle" class="font bd" font-size="10.5">鎖牢記憶</text>
+  </g>
+
+  <!-- Q3: POA Formula (Fig 5.3 & 5.4) -->
+  <rect x="32" y="246" width="440" height="182" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <rect x="32" y="246" width="440" height="36" rx="10" fill="#D97706"/>
+  <text x="48" y="269" class="font q-hd">③ POA 行動力模型與公式（圖 5.3 ＋ 5.4 重繪｜張寧）</text>
+
+  <!-- Formula box -->
+  <rect x="52" y="296" width="400" height="72" rx="8" fill="#FFFFFF" stroke="#F59E0B"/>
+  <text x="128" y="339" text-anchor="middle" class="font formula" fill="#B45309">P 行動力 ＝</text>
+  <text x="316" y="324" text-anchor="middle" class="font" font-size="15.5" font-weight="800" fill="#051C2C">P 夥伴 (Partner) × A 方法 (Acceleration)</text>
+  <line x1="202" y1="334" x2="432" y2="334" stroke="#051C2C" stroke-width="2"/>
+  <text x="316" y="356" text-anchor="middle" class="font" font-size="15.5" font-weight="800" fill="#D97706">O 目標 (Objective：越小越聚焦)</text>
+
+  <text x="52" y="392" class="font bd" font-weight="700" fill="#92400E">操作鐵律：綁定監督夥伴（P↑）＋ 15 分鐘極簡微習慣（A↑）＋ 單一小目標（O↓）</text>
+  <text x="52" y="412" class="font bd">搭配 SMART 原則切割任務，迅速跨過啟動阻力、從被動躍遷為主動學習</text>
+
+  <!-- Q4: First Principles (Fig 5.5) -->
+  <rect x="488" y="246" width="440" height="182" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="488" y="246" width="440" height="36" rx="10" fill="#0F2C59"/>
+  <text x="504" y="269" class="font q-hd">④ 第一性原理三步驟（圖 5.5 重繪｜樂高城堡隱喻）</text>
+
+  <rect x="504" y="298" width="128" height="112" rx="8" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="568" y="322" text-anchor="middle" class="font" font-size="18" font-weight="800" fill="#051C2C">01</text>
+  <text x="568" y="344" text-anchor="middle" class="font step">拆解問題</text>
+  <text x="514" y="366" class="font bd" font-size="10.8">將複雜城堡拆成</text>
+  <text x="514" y="383" class="font bd" font-size="10.8">一塊塊基本積木</text>
+
+  <rect x="644" y="298" width="128" height="112" rx="8" fill="#EFF6FF" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="708" y="322" text-anchor="middle" class="font" font-size="18" font-weight="800" fill="#0284C7">02</text>
+  <text x="708" y="344" text-anchor="middle" class="font step" fill="#0369A1">找到基礎原理</text>
+  <text x="654" y="366" class="font bd" font-size="10.8">追問「這是最根</text>
+  <text x="654" y="383" class="font bd" font-size="10.8">本原理嗎？還能</text>
+  <text x="654" y="399" class="font bd" font-size="10.8">更深入嗎？」</text>
+
+  <rect x="784" y="298" width="128" height="112" rx="8" fill="#FFFFFF" stroke="#1E3A8A"/>
+  <text x="848" y="322" text-anchor="middle" class="font" font-size="18" font-weight="800" fill="#1E3A8A">03</text>
+  <text x="848" y="344" text-anchor="middle" class="font step">重新組裝</text>
+  <text x="794" y="366" class="font bd" font-size="10.8">從本質出發重搭</text>
+  <text x="794" y="383" class="font bd" font-size="10.8">場景化新解法</text>
+
+  <text x="32" y="448" class="font foot">Source：莊海湛《學習助手：AI賦能學習詳解》第 5.2–5.5 節圖 5.1 至圖 5.5 系統化整合重繪</text>
+</svg>

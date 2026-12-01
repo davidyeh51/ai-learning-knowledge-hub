@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" role="img" aria-label="學習助手全書十一章論證脈絡因果疊代圖">
+  <defs>
+    <style>
+      .font { font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; fill: #0284C7; }
+      .title { font-size: 17px; font-weight: 700; fill: #051C2C; }
+      .hd-w { font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .hd-d { font-size: 12.5px; font-weight: 700; fill: #051C2C; }
+      .bd { font-size: 11.2px; fill: #334155; }
+      .link { font-size: 11px; font-weight: 700; fill: #0284C7; }
+      .foot { font-size: 11px; fill: #64748B; }
+    </style>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E3A8A"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="430" rx="12" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="430" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="32" y="32" class="font eyebrow">FIG 10 · ARGUMENT SYNTHESIS CHAIN（全書 11 章邏輯遞進：前一章結論如何成為下一章前提）</text>
+  <text x="32" y="56" class="font title">層層疊代閉環：從「理解 AI 語言原理」一路推進至「終身自學與結構化知識留存」</text>
+
+  <!-- Row 1: Ch1 -> Ch2 -> Ch3-4 -->
+  <rect x="36" y="78" width="268" height="114" rx="8" fill="#F8FAFC" stroke="#051C2C" stroke-width="1.5"/>
+  <rect x="36" y="78" width="268" height="28" rx="8" fill="#051C2C"/>
+  <text x="50" y="97" class="font hd-w">STEP 1｜Ch1 認知與框架前提</text>
+  <text x="50" y="124" class="font hd-d">結論：AI 靠框架與模型運作</text>
+  <text x="50" y="144" class="font bd">Token 拆解重組＋框架三支柱（關鍵詞</text>
+  <text x="50" y="162" class="font bd">／思維鏈／流程）決定 AI 輸出上限</text>
+  <text x="50" y="182" class="font link">↓ 前提傳遞：如何把框架寫進問題？</text>
+
+  <line x1="304" y1="135" x2="342" y2="135" stroke="#1E3A8A" stroke-width="2.2" marker-end="url(#arr-navy)"/>
+
+  <rect x="346" y="78" width="268" height="114" rx="8" fill="#F8FAFC" stroke="#1E3A8A" stroke-width="1.5"/>
+  <rect x="346" y="78" width="268" height="28" rx="8" fill="#1E3A8A"/>
+  <text x="360" y="97" class="font hd-w">STEP 2｜Ch2 提問技術與反思</text>
+  <text x="360" y="124" class="font hd-d">結論：結構＋角色＋元敘事定品質</text>
+  <text x="360" y="144" class="font bd">提問四層次＋五要素＋元敘事四步反思</text>
+  <text x="360" y="162" class="font bd">消除泛泛空話，讓 AI 具備自我糾錯力</text>
+  <text x="360" y="182" class="font link">↓ 前提傳遞：如何轉化為個人家教？</text>
+
+  <line x1="614" y1="135" x2="652" y2="135" stroke="#1E3A8A" stroke-width="2.2" marker-end="url(#arr-navy)"/>
+
+  <rect x="656" y="78" width="268" height="114" rx="8" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.5"/>
+  <rect x="656" y="78" width="268" height="28" rx="8" fill="#0284C7"/>
+  <text x="670" y="97" class="font hd-w">STEP 3｜Ch3–4 互動理解與實戰</text>
+  <text x="670" y="124" class="font hd-d">結論：先產出後解析才真學會</text>
+  <text x="670" y="144" class="font bd">智能導師（布魯姆6層）、30天計劃、</text>
+  <text x="670" y="162" class="font bd">評分批改與「不附答案變式題」檢驗</text>
+  <text x="670" y="182" class="font link">↓ 前提傳遞：如何借力經典大師方法？</text>
+
+  <!-- Connector down from Step 3 to Step 4 -->
+  <path d="M 790 192 L 790 218 L 170 218 L 170 238" fill="none" stroke="#D97706" stroke-width="2.2" marker-end="url(#arr-gold)"/>
+  <rect x="380" y="206" width="200" height="22" rx="11" fill="#FEF3C7" stroke="#D97706"/>
+  <text x="480" y="221" text-anchor="middle" class="font" font-size="11" font-weight="700" fill="#B45309">從單點技巧躍升為系統方法論</text>
+
+  <!-- Row 2: Ch5 -> Ch6-9 -> Ch10-11 -->
+  <rect x="36" y="242" width="268" height="122" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <rect x="36" y="242" width="268" height="28" rx="8" fill="#D97706"/>
+  <text x="50" y="261" class="font hd-w">STEP 4｜Ch5 經典模型槓桿</text>
+  <text x="50" y="288" class="font hd-d" fill="#92400E">結論：點名模型省去多年訓練</text>
+  <text x="50" y="308" class="font bd">刻意練習、SQ3R、POA 行動力公式與</text>
+  <text x="50" y="326" class="font bd">第一性原理直接寫入提示詞即刻生效</text>
+  <text x="50" y="348" class="font" font-size="11" font-weight="700" fill="#B45309">→ 落地為每日學習與自學全流程</text>
+
+  <line x1="304" y1="303" x2="342" y2="303" stroke="#D97706" stroke-width="2.2" marker-end="url(#arr-gold)"/>
+
+  <rect x="346" y="242" width="268" height="122" rx="8" fill="#F8FAFC" stroke="#1E3A8A" stroke-width="1.5"/>
+  <rect x="346" y="242" width="268" height="28" rx="8" fill="#1E3A8A"/>
+  <text x="360" y="261" class="font hd-w">STEP 5｜Ch6–9 全流程與自學</text>
+  <text x="360" y="288" class="font hd-d">結論：限制條件＋錯題數據＝閉環</text>
+  <text x="360" y="308" class="font bd">三段模板排程、聽課/作業/考試全優化</text>
+  <text x="360" y="326" class="font bd">錯題頻率複習、7天新領域與跨界整合</text>
+  <text x="360" y="348" class="font link">→ 確保知識長期留存與遷移輸出</text>
+
+  <line x1="614" y1="303" x2="652" y2="303" stroke="#D97706" stroke-width="2.2" marker-end="url(#arr-gold)"/>
+
+  <rect x="656" y="242" width="268" height="122" rx="8" fill="#EFF6FF" stroke="#051C2C" stroke-width="1.8"/>
+  <rect x="656" y="242" width="268" height="28" rx="8" fill="#051C2C"/>
+  <text x="670" y="261" class="font hd-w">STEP 6｜Ch10–11 記憶與筆記內化</text>
+  <text x="670" y="288" class="font hd-d">終極成果：內化為個人智慧資產</text>
+  <text x="670" y="308" class="font bd">左右腦記憶鉤子（連鎖/故事/宮殿）＋</text>
+  <text x="670" y="326" class="font bd">康奈爾三區與六類提問 → 40組即用庫</text>
+  <text x="670" y="348" class="font" font-size="11" font-weight="700" fill="#0369A1">★ 閉環達成：自主終身學習力</text>
+
+  <!-- Bottom summary strip -->
+  <rect x="36" y="378" width="888" height="28" rx="6" fill="#051C2C"/>
+  <text x="480" y="396" text-anchor="middle" class="font" font-size="12" font-weight="700" fill="#FFFFFF">
+    全書唯一主軸：AI 是「輔助者而非替代者」——人負責定義問題、設定限制、檢核驗收；AI 負責調用人類經典方法加速學習
+  </text>
+
+  <text x="32" y="422" class="font foot">Source：莊海湛《學習助手：AI賦能學習詳解》全書 11 章邏輯串聯原創整理｜McKinsey Argument Flow</text>
+</svg>

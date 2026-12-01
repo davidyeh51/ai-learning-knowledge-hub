@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="錯題五步閉環、陌生領域三步自學與跨界整合五步重繪圖">
+  <defs>
+    <style>
+      .font { font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; fill: #0284C7; }
+      .title { font-size: 15px; font-weight: 700; fill: #051C2C; }
+      .hd-w { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .hd-d { font-size: 12.2px; font-weight: 700; fill: #051C2C; }
+      .bd { font-size: 11px; fill: #334155; }
+      .foot { font-size: 11px; fill: #64748B; }
+    </style>
+  </defs>
+
+  <rect width="960" height="440" rx="12" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="440" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="32" y="32" class="font eyebrow">FIG 07 · ERROR ANALYTICS, UNFAMILIAR DOMAIN &amp; CROSS-DOMAIN SYNTHESIS（Ch8 ＋ 重繪圖 9.1 / 圖 9.2 / 圖 9.3）</text>
+
+  <!-- Col 1: Ch 8 Error Notebook 5 Steps -->
+  <rect x="32" y="48" width="286" height="356" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="32" y="48" width="286" height="40" rx="10" fill="#051C2C"/>
+  <text x="48" y="73" class="font hd-w" font-size="13.5">Ch8 學霸級錯題本 5 步閉環</text>
+
+  <g transform="translate(46,102)">
+    <rect x="0" y="0" width="258" height="42" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="12" y="18" class="font hd-d">1. 分類記錄</text>
+    <text x="12" y="34" class="font bd">按學科／章節／題型建檔歸類</text>
+
+    <rect x="0" y="50" width="258" height="42" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="12" y="68" class="font hd-d">2. 明確標註與解析</text>
+    <text x="12" y="84" class="font bd">記錄錯因（概念／計算）＋ 解題關鍵點</text>
+
+    <rect x="0" y="100" width="258" height="42" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="12" y="118" class="font hd-d">3. 定期複習與移出</text>
+    <text x="12" y="134" class="font bd">週期重做；已完全掌握題目即刻移出</text>
+
+    <rect x="0" y="150" width="258" height="42" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="12" y="168" class="font hd-d">4. 標籤管理＋留白區</text>
+    <text x="12" y="184" class="font bd">標記高頻易錯標籤，留白補充舉一反三</text>
+
+    <rect x="0" y="200" width="258" height="42" rx="6" fill="#EFF6FF" stroke="#0284C7"/>
+    <text x="12" y="218" class="font hd-d" fill="#0369A1">5. 互動學習＋頻率統計</text>
+    <text x="12" y="234" class="font bd">AI 統計整卷出錯頻率排序 → 排一週複習表</text>
+
+    <rect x="0" y="250" width="258" height="38" rx="6" fill="#FFFBEB" stroke="#D97706"/>
+    <text x="12" y="273" class="font" font-size="11.2" font-weight="700" fill="#B45309">亮點玩法：將錯題植入冒險遊戲闖關</text>
+  </g>
+
+  <!-- Col 2: Ch 9.2 Unfamiliar Domain (Fig 9.1 Redrawn) -->
+  <rect x="336" y="48" width="290" height="356" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="336" y="48" width="290" height="40" rx="10" fill="#1E3A8A"/>
+  <text x="352" y="73" class="font hd-w" font-size="13.5">Ch9.2 陌生領域三階自學（圖 9.1）</text>
+
+  <g transform="translate(350,102)">
+    <rect x="0" y="0" width="262" height="86" rx="7" fill="#F8FAFC" stroke="#1E3A8A"/>
+    <rect x="0" y="0" width="38" height="86" rx="7" fill="#1E3A8A"/>
+    <text x="19" y="48" text-anchor="middle" class="font hd-w" font-size="15">01</text>
+    <text x="48" y="22" class="font hd-d">梳理該領域知識地圖</text>
+    <text x="48" y="41" class="font bd">① 領域概覽 ② 核心概念 ③ 歷史背景</text>
+    <text x="48" y="58" class="font bd">④ 基礎資源推薦 ⑤ 高頻常見問答</text>
+    <text x="48" y="76" class="font" font-size="10.5" fill="#0284C7">→ 建立宏觀架構，拒絕盲人摸象</text>
+
+    <rect x="0" y="96" width="262" height="86" rx="7" fill="#F8FAFC" stroke="#0284C7"/>
+    <rect x="0" y="96" width="38" height="86" rx="7" fill="#0284C7"/>
+    <text x="19" y="144" text-anchor="middle" class="font hd-w" font-size="15">02</text>
+    <text x="48" y="118" class="font hd-d">依學習目標 6 維篩選資源</text>
+    <text x="48" y="137" class="font bd">階段／資源類型／子領域／高評價</text>
+    <text x="48" y="154" class="font bd">時效性（科技醫療最新）／難易程度</text>
+    <text x="48" y="172" class="font" font-size="10.5" fill="#0284C7">→ 精準過濾資訊過載</text>
+
+    <rect x="0" y="192" width="262" height="96" rx="7" fill="#EFF6FF" stroke="#1E3A8A" stroke-width="1.4"/>
+    <rect x="0" y="192" width="38" height="96" rx="7" fill="#051C2C"/>
+    <text x="19" y="244" text-anchor="middle" class="font hd-w" font-size="15">03</text>
+    <text x="48" y="214" class="font hd-d">概念分層＋逐步引導實踐</text>
+    <text x="48" y="233" class="font bd">① 概念由淺入深排序 ② 分步解釋示例</text>
+    <text x="48" y="250" class="font bd">③ 練習與即時反饋 ④ 追蹤學習進度</text>
+    <text x="48" y="272" class="font" font-size="10.8" font-weight="700" fill="#B45309">7 天速成：D1大綱→D2-3概念→D4-5實作→D6解惑→D7案例</text>
+  </g>
+
+  <!-- Col 3: Ch 9.3 Cross-Domain 5 Steps (Fig 9.2) + Top Expert 3 Strategies (Fig 9.3) -->
+  <rect x="644" y="48" width="284" height="356" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="644" y="48" width="284" height="40" rx="10" fill="#D97706"/>
+  <text x="660" y="73" class="font hd-w" font-size="13.5">Ch9.3–9.4 跨界整合 5 步＆對標專家</text>
+
+  <g transform="translate(658,100)">
+    <text x="0" y="14" class="font hd-d" fill="#92400E">跨界整合五步驟（圖 9.2 重繪）</text>
+    <rect x="0" y="24" width="256" height="30" rx="5" fill="#FFFBEB" stroke="#F59E0B"/>
+    <text x="10" y="43" class="font bd"><tspan font-weight="700" fill="#B45309">① </tspan>構建熟悉專業領域知識地圖（MD格式）</text>
+
+    <rect x="0" y="60" width="256" height="30" rx="5" fill="#FFFBEB" stroke="#F59E0B"/>
+    <text x="10" y="79" class="font bd"><tspan font-weight="700" fill="#B45309">② </tspan>定義「熟悉領域＋新領域」跨界目標</text>
+
+    <rect x="0" y="96" width="256" height="30" rx="5" fill="#FFFBEB" stroke="#F59E0B"/>
+    <text x="10" y="115" class="font bd"><tspan font-weight="700" fill="#B45309">③ </tspan>識別兩領域必備核心技能與知識</text>
+
+    <rect x="0" y="132" width="256" height="30" rx="5" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+    <text x="10" y="151" class="font bd" font-weight="700" fill="#92400E">④ 精準定位交叉點與潛在創新機會</text>
+
+    <rect x="0" y="168" width="256" height="30" rx="5" fill="#FFFBEB" stroke="#F59E0B"/>
+    <text x="10" y="187" class="font bd"><tspan font-weight="700" fill="#B45309">⑤ </tspan>設計最小跨界實驗或專題驗證</text>
+
+    <line x1="0" y1="210" x2="256" y2="210" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="0" y="230" class="font hd-d">成為頂級專家三策略（圖 9.3 重繪）</text>
+    <rect x="0" y="240" width="80" height="50" rx="5" fill="#051C2C"/>
+    <text x="40" y="261" text-anchor="middle" class="font hd-w" font-size="11.5">1. 鎖定專家</text>
+    <text x="40" y="279" text-anchor="middle" class="font" font-size="10" fill="#CBD5E1">檢索代表著作</text>
+
+    <rect x="88" y="240" width="80" height="50" rx="5" fill="#1E3A8A"/>
+    <text x="128" y="261" text-anchor="middle" class="font hd-w" font-size="11.5">2. 拆解骨架</text>
+    <text x="128" y="279" text-anchor="middle" class="font" font-size="10" fill="#CBD5E1">分析思維邏輯</text>
+
+    <rect x="176" y="240" width="80" height="50" rx="5" fill="#0284C7"/>
+    <text x="216" y="261" text-anchor="middle" class="font hd-w" font-size="11.5">3. 實踐反饋</text>
+    <text x="216" y="279" text-anchor="middle" class="font" font-size="10" fill="#E0F2FE">AI 診斷優化</text>
+  </g>
+
+  <text x="32" y="428" class="font foot">Source：莊海湛《學習助手：AI賦能學習詳解》第 8 章與第 9.2–9.4 節（圖 9.1、圖 9.2、圖 9.3）重繪</text>
+</svg>

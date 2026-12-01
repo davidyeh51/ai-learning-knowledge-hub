@@ -1,0 +1,404 @@
+/* ==========================================================================
+   McKinsey 10-Minute Consulting Deck Viewer — 16:9 Zero-Noise Layout
+   ========================================================================== */
+:root {
+  --navy: #051C2C;
+  --navy-mid: #0F2C59;
+  --royal: #1E3A8A;
+  --blue: #0284C7;
+  --cyan: #00A9F4;
+  --gold: #D97706;
+  --gold-bg: #FFFBEB;
+  --slate-900: #0F172A;
+  --slate-700: #334155;
+  --slate-600: #475569;
+  --slate-500: #64748B;
+  --slate-300: #CBD5E1;
+  --slate-200: #E2E8F0;
+  --slate-100: #F1F5F9;
+  --slate-50: #F8FAFC;
+  --white: #FFFFFF;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body.deck-page {
+  margin: 0;
+  font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', -apple-system, sans-serif;
+  background: #0B1622;
+  color: var(--slate-900);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hidden { display: none !important; }
+
+/* ---------------- Deck Top Control Bar ---------------- */
+.deck-toolbar {
+  background: var(--navy);
+  color: var(--white);
+  border-bottom: 2px solid var(--gold);
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.deck-toolbar-left, .deck-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.deck-back-link {
+  color: #93C5FD;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(147, 197, 253, 0.3);
+}
+.deck-back-link:hover { background: rgba(255,255,255,0.1); color: var(--white); }
+
+.deck-doc-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--white);
+}
+
+.deck-btn {
+  background: rgba(255,255,255,0.1);
+  color: var(--white);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 6px;
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+}
+.deck-btn:hover { background: rgba(255,255,255,0.2); }
+.deck-btn--active { background: var(--gold); border-color: var(--gold); }
+
+.timer-badge {
+  font-family: 'JetBrains Mono', Consolas, monospace;
+  font-size: 12.5px;
+  font-weight: 700;
+  background: rgba(0, 169, 244, 0.16);
+  color: #7DD3FC;
+  border: 1px solid rgba(125, 211, 252, 0.35);
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.progress-track {
+  height: 3px;
+  background: #1E293B;
+  width: 100%;
+}
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--cyan), var(--gold));
+  transition: width 0.25s ease;
+}
+
+/* ---------------- Main Stage ---------------- */
+.deck-workspace {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 20px 24px;
+  gap: 14px;
+}
+
+.slide-stage {
+  width: 100%;
+  max-width: 1180px;
+}
+
+.slide {
+  display: none;
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  padding: 28px 36px 22px;
+  min-height: 620px;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  border-top: 6px solid var(--navy);
+}
+.slide.active { display: flex; }
+
+.slide--cover {
+  background: linear-gradient(135deg, #051C2C 0%, #0D2D52 65%, #163C70 100%);
+  color: var(--white);
+  border-top-color: var(--gold);
+}
+
+/* Slide Top Header (McKinsey Action Title) */
+.slide-head {
+  border-bottom: 1.5px solid var(--slate-200);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+.slide--cover .slide-head { border-bottom-color: rgba(255,255,255,0.18); }
+
+.slide-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.slide-eyebrow {
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+.slide--cover .slide-eyebrow { color: var(--cyan); }
+
+.archetype-tag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #EFF6FF;
+  color: var(--royal);
+  border: 1px solid #BFDBFE;
+}
+.slide--cover .archetype-tag {
+  background: rgba(217, 119, 6, 0.25);
+  color: #FDE68A;
+  border-color: rgba(253, 230, 138, 0.4);
+}
+
+.action-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 1.3;
+  color: var(--navy);
+}
+.slide--cover .action-title {
+  color: var(--white);
+  font-size: 28px;
+}
+
+/* Slide Content Grids */
+.slide-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.grid-split { display: grid; grid-template-columns: 1.35fr 0.9fr; gap: 18px; align-items: start; }
+.grid-split-rev { display: grid; grid-template-columns: 0.95fr 1.3fr; gap: 18px; align-items: start; }
+
+.card {
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.card--accent { background: var(--gold-bg); border-color: #F59E0B; border-left: 4px solid var(--gold); }
+.card--blue { background: #EFF6FF; border-color: #93C5FD; border-left: 4px solid var(--royal); }
+.card--navy { background: var(--navy); color: var(--white); border-color: var(--navy); }
+
+.card h4 {
+  margin: 0 0 8px;
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--navy);
+}
+.card--navy h4 { color: var(--cyan); }
+.card--accent h4 { color: #92400E; }
+
+.card ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  color: var(--slate-700);
+}
+.card--navy ul, .card--navy p { color: #E2E8F0; }
+.card li { margin-bottom: 5px; }
+.card p { margin: 0 0 6px; font-size: 13px; color: var(--slate-700); }
+
+.svg-frame {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: 10px;
+  padding: 8px;
+  text-align: center;
+}
+.svg-frame img {
+  width: 100%;
+  max-height: 380px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  cursor: zoom-in;
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.8px;
+}
+.compare-table th, .compare-table td {
+  padding: 9px 12px;
+  border: 1px solid var(--slate-200);
+  text-align: left;
+  vertical-align: top;
+}
+.compare-table th { background: var(--navy); color: var(--white); font-weight: 700; }
+.compare-table tr:nth-child(even) td { background: var(--slate-50); }
+.compare-table .hi-col { background: #EFF6FF !important; font-weight: 600; color: var(--navy); }
+
+.takeaway-strip {
+  background: var(--navy);
+  color: var(--white);
+  padding: 10px 16px;
+  border-radius: 8px;
+  border-left: 4px solid var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.slide-foot {
+  margin-top: 14px;
+  padding-top: 8px;
+  border-top: 1px solid var(--slate-200);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: var(--slate-500);
+}
+.slide--cover .slide-foot {
+  border-top-color: rgba(255,255,255,0.18);
+  color: #94A3B8;
+}
+
+/* ---------------- Presenter Notes Panel (3-Part Script) ---------------- */
+.notes-panel {
+  width: 100%;
+  max-width: 1180px;
+  background: #132234;
+  color: #E2E8F0;
+  border: 1px solid rgba(125, 211, 252, 0.25);
+  border-radius: 10px;
+  padding: 14px 20px;
+  font-size: 13px;
+}
+.notes-panel-title {
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: var(--cyan);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.notes-block {
+  background: rgba(255,255,255,0.05);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.notes-block strong { display: block; color: #FDE68A; margin-bottom: 4px; font-size: 12px; }
+
+/* ---------------- Bottom Nav Controls ---------------- */
+.deck-nav {
+  width: 100%;
+  max-width: 1180px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #CBD5E1;
+  font-size: 13px;
+}
+
+.slide-dots {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.slide-dot {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.08);
+  color: #CBD5E1;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.slide-dot.active { background: var(--gold); border-color: var(--gold); color: var(--white); }
+
+/* ---------------- Search & Overview Overlay in Deck ---------------- */
+.deck-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(5, 28, 44, 0.85);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.deck-modal-box {
+  background: var(--white);
+  border-radius: 12px;
+  width: 100%;
+  max-width: 980px;
+  max-height: 86vh;
+  overflow-y: auto;
+  padding: 22px;
+}
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.overview-tile {
+  border: 1px solid var(--slate-200);
+  border-radius: 8px;
+  padding: 12px;
+  background: var(--slate-50);
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+}
+.overview-tile:hover { border-color: var(--blue); background: #EFF6FF; }
+.overview-tile.active { border: 2px solid var(--gold); background: var(--gold-bg); }
+
+@media (max-width: 900px) {
+  .grid-2, .grid-3, .grid-split, .grid-split-rev, .notes-grid { grid-template-columns: 1fr; }
+  .slide { padding: 20px; min-height: auto; }
+  .action-title { font-size: 18px; }
+}

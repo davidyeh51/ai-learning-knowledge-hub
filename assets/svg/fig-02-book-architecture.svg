@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="學習助手全書十一章五階架構骨架圖">
+  <defs>
+    <style>
+      .font { font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; fill: #0284C7; }
+      .title { font-size: 18px; font-weight: 700; fill: #051C2C; }
+      .stage-num { font-size: 11px; font-weight: 700; letter-spacing: 1px; fill: #93C5FD; }
+      .stage-hd { font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+      .ch-tag { font-size: 11.5px; font-weight: 700; fill: #0284C7; }
+      .item { font-size: 12px; fill: #1E293B; }
+      .sub { font-size: 11px; fill: #64748B; }
+      .base-txt { font-size: 13.5px; font-weight: 700; fill: #FFFFFF; }
+      .foot { font-size: 11px; fill: #64748B; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="440" rx="12" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="440" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="36" y="34" class="font eyebrow">FIG 02 · BOOK ARCHITECTURE（全書 11 章 ＋ 40 組提示詞五階邏輯骨架）</text>
+  <text x="36" y="59" class="font title">從底層認知到知識內化：五階段遞進構築 AI 個人學習作業系統</text>
+
+  <!-- 5 Columns -->
+  <!-- Stage 1 -->
+  <rect x="30" y="80" width="166" height="258" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="30" y="80" width="166" height="58" rx="8" fill="#051C2C"/>
+  <text x="44" y="102" class="font stage-num">STAGE 01 · 認知地基</text>
+  <text x="44" y="124" class="font stage-hd">底層原理與框架</text>
+  <text x="44" y="158" class="font ch-tag">第 1 章｜AI 小原理</text>
+  <text x="44" y="180" class="font item">• Transformer 語義生成</text>
+  <text x="44" y="200" class="font item">• Token 拆解與重組</text>
+  <text x="44" y="220" class="font item">• 優化提示詞 10 策略</text>
+  <text x="44" y="240" class="font item">• 經典思維模型（SWOT）</text>
+  <text x="44" y="260" class="font item">• 框架思維三支柱：</text>
+  <text x="54" y="278" class="font sub">關鍵詞／思維鏈／流程</text>
+  <rect x="42" y="296" width="142" height="28" rx="5" fill="#E0F2FE"/>
+  <text x="113" y="314" text-anchor="middle" class="font" font-size="11.5" font-weight="700" fill="#0369A1">解決：不懂 AI 運作邏輯</text>
+
+  <line x1="196" y1="205" x2="213" y2="205" stroke="#64748B" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Stage 2 -->
+  <rect x="215" y="80" width="166" height="258" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="215" y="80" width="166" height="58" rx="8" fill="#0F2C59"/>
+  <text x="229" y="102" class="font stage-num">STAGE 02 · 互動引擎</text>
+  <text x="229" y="124" class="font stage-hd">提問升級與導師</text>
+  <text x="229" y="158" class="font ch-tag">第 2–4 章｜提問與實戰</text>
+  <text x="229" y="180" class="font item">• 提問四層次階梯</text>
+  <text x="229" y="200" class="font item">• 提示詞五要素骨架</text>
+  <text x="229" y="220" class="font item">• 點線面體網知識網</text>
+  <text x="229" y="240" class="font item">• 元敘事四步反思環</text>
+  <text x="229" y="260" class="font item">• 智能導師（布魯姆6層）</text>
+  <text x="229" y="278" class="font item">• 30天計劃／寫作／出題</text>
+  <rect x="227" y="296" width="142" height="28" rx="5" fill="#E0F2FE"/>
+  <text x="298" y="314" text-anchor="middle" class="font" font-size="11.5" font-weight="700" fill="#0369A1">解決：AI 回答空泛廢話</text>
+
+  <line x1="381" y1="205" x2="398" y2="205" stroke="#64748B" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Stage 3 -->
+  <rect x="400" y="80" width="166" height="258" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8"/>
+  <rect x="400" y="80" width="166" height="58" rx="8" fill="#1E3A8A"/>
+  <text x="414" y="102" class="font stage-num">STAGE 03 · 思維槓桿</text>
+  <text x="414" y="124" class="font stage-hd">四大經典模型</text>
+  <text x="414" y="158" class="font ch-tag" fill="#D97706">第 5 章｜核心方法論</text>
+  <text x="414" y="180" class="font item" font-weight="700">① 刻意練習（4 步驟）</text>
+  <text x="414" y="200" class="font item" font-weight="700">② SQ3R 閱讀法（5 步）</text>
+  <text x="414" y="220" class="font item" font-weight="700">③ POA 行動力公式</text>
+  <text x="424" y="238" class="font sub">P = (夥伴 × 方法) ÷ 目標</text>
+  <text x="414" y="258" class="font item" font-weight="700">④ 第一性原理（3 步）</text>
+  <text x="424" y="276" class="font sub">拆解 → 本質 → 重組</text>
+  <rect x="412" y="296" width="142" height="28" rx="5" fill="#FEF3C7"/>
+  <text x="483" y="314" text-anchor="middle" class="font" font-size="11.5" font-weight="700" fill="#B45309">核心：點名模型即刻調用</text>
+
+  <line x1="566" y1="205" x2="583" y2="205" stroke="#64748B" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Stage 4 -->
+  <rect x="585" y="80" width="166" height="258" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="585" y="80" width="166" height="58" rx="8" fill="#0F2C59"/>
+  <text x="599" y="102" class="font stage-num">STAGE 04 · 閉環執行</text>
+  <text x="599" y="124" class="font stage-hd">計劃・流程・自學</text>
+  <text x="599" y="158" class="font ch-tag">第 6–9 章｜全流程落地</text>
+  <text x="599" y="180" class="font item">• 最佳學習策略 5 步驟</text>
+  <text x="599" y="200" class="font item">• 聽課／作業／刷題優化</text>
+  <text x="599" y="220" class="font item">• NLP 六層考前心態解碼</text>
+  <text x="599" y="240" class="font item">• 錯題本 5 步＋頻率統計</text>
+  <text x="599" y="260" class="font item">• 陌生領域 3 步＆7 天法</text>
+  <text x="599" y="278" class="font item">• 跨界整合 5 步＆對標專家</text>
+  <rect x="597" y="296" width="142" height="28" rx="5" fill="#E0F2FE"/>
+  <text x="668" y="314" text-anchor="middle" class="font" font-size="11.5" font-weight="700" fill="#0369A1">解決：計劃落空與重複犯錯</text>
+
+  <line x1="751" y1="205" x2="768" y2="205" stroke="#64748B" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Stage 5 -->
+  <rect x="770" y="80" width="162" height="258" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="770" y="80" width="162" height="58" rx="8" fill="#051C2C"/>
+  <text x="784" y="102" class="font stage-num">STAGE 05 · 長期留存</text>
+  <text x="784" y="124" class="font stage-hd">記憶術與筆記法</text>
+  <text x="784" y="158" class="font ch-tag">第 10–11 章｜內化沉澱</text>
+  <text x="784" y="180" class="font item">• 左右腦分工與 5 忘因</text>
+  <text x="784" y="200" class="font item">• 連鎖／故事／記憶宮殿</text>
+  <text x="784" y="220" class="font item">• 語文／英文單詞導演法</text>
+  <text x="784" y="240" class="font item">• 康奈爾筆記三區結構</text>
+  <text x="784" y="260" class="font item">• 六類有效提問飛輪</text>
+  <text x="784" y="278" class="font item">• AI 賦能全學科筆記訓練</text>
+  <rect x="782" y="296" width="138" height="28" rx="5" fill="#E0F2FE"/>
+  <text x="851" y="314" text-anchor="middle" class="font" font-size="11.5" font-weight="700" fill="#0369A1">解決：背了就忘、抄而不思</text>
+
+  <!-- Foundation Bar: Appendix 40 Prompts -->
+  <rect x="30" y="356" width="902" height="50" rx="8" fill="#051C2C"/>
+  <rect x="30" y="356" width="10" height="50" rx="4" fill="#D97706"/>
+  <text x="58" y="386" class="font base-txt">底層武器庫（附錄）：40 組結構化即用提示詞彙總（適配 DeepSeek / ChatGPT / Kimi / AI Agent 搭建）</text>
+  <rect x="776" y="367" width="140" height="28" rx="14" fill="#D97706"/>
+  <text x="846" y="385" text-anchor="middle" class="font" font-size="12" font-weight="700" fill="#FFFFFF">可一鍵複製調用</text>
+
+  <text x="30" y="428" class="font foot">Source：依《學習助手：AI賦能學習詳解》全書 11 章與附錄邏輯關係重新繪製｜McKinsey Pyramid Blueprint</text>
+</svg>

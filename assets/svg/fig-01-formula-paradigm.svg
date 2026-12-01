@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="傳統學習模式與 AI 時代學習模式公式對照及三大痛點破局">
+  <defs>
+    <style>
+      .font { font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; fill: #0284C7; }
+      .title { font-size: 18px; font-weight: 700; fill: #051C2C; }
+      .sub { font-size: 13px; fill: #475569; }
+      .badge-txt { font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .formula { font-size: 19px; font-weight: 700; fill: #051C2C; }
+      .formula-hi { font-size: 19px; font-weight: 800; fill: #D97706; }
+      .card-hd { font-size: 14px; font-weight: 700; fill: #051C2C; }
+      .card-bd { font-size: 12.5px; fill: #334155; }
+      .num { font-size: 13px; font-weight: 800; fill: #FFFFFF; }
+      .foot { font-size: 11px; fill: #64748B; }
+    </style>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284C7"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="440" rx="12" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="440" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top Section: Core Formula Paradigm Shift (Redrawn from Preface Fig p.009) -->
+  <text x="36" y="34" class="font eyebrow">FIG 01 · PARADIGM SHIFT &amp; PAIN POINTS（重繪原書前言核心公式圖 ＋ 圖 1.1）</text>
+  <text x="36" y="60" class="font title">核心範式躍遷：AI 提示詞直接調用人類經典學習方法，省去多年試錯訓練</text>
+
+  <!-- Row 1: Traditional -->
+  <rect x="36" y="78" width="888" height="68" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="48" y="90" width="168" height="44" rx="8" fill="#64748B"/>
+  <text x="132" y="117" text-anchor="middle" class="font badge-txt">傳統學習模式</text>
+  <text x="240" y="119" class="font formula" fill="#475569">學習成績 ＝ 高效的學習方法 ＋ 最佳的學習態度</text>
+  <text x="896" y="117" text-anchor="end" class="font sub">需長期反覆訓練才掌握方法</text>
+
+  <!-- Arrow down -->
+  <line x1="132" y1="146" x2="132" y2="168" stroke="#0284C7" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <text x="150" y="162" class="font" font-size="12" font-weight="700" fill="#0284C7">AI 大模型革命性槓桿</text>
+
+  <!-- Row 2: AI Era -->
+  <rect x="36" y="172" width="888" height="74" rx="10" fill="#EFF6FF" stroke="#1E3A8A" stroke-width="2"/>
+  <rect x="48" y="185" width="168" height="48" rx="8" fill="#051C2C"/>
+  <text x="132" y="214" text-anchor="middle" class="font badge-txt">AI 時代學習模式</text>
+  <text x="240" y="216" class="font formula">
+    學習成績 ＝ <tspan class="formula-hi">AI 提示詞驅動的</tspan>高效學習方法 ＋ 最佳的學習態度
+  </text>
+  <rect x="814" y="193" width="94" height="32" rx="16" fill="#D97706"/>
+  <text x="861" y="214" text-anchor="middle" class="font badge-txt">超級工具箱</text>
+
+  <!-- Divider -->
+  <line x1="36" y1="268" x2="924" y2="268" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="36" y="294" class="font" font-size="14" font-weight="700" fill="#051C2C">重繪原書圖 1.1：沒有 DeepSeek 等 AI 工具時代的三大學習痛點 → AI 即時破局</text>
+
+  <!-- 3 Pain Point Cards -->
+  <!-- Card 1 -->
+  <rect x="36" y="308" width="282" height="102" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="36" y="308" width="282" height="5" rx="2" fill="#051C2C"/>
+  <circle cx="62" cy="336" r="13" fill="#051C2C"/>
+  <text x="62" y="341" text-anchor="middle" class="font num">01</text>
+  <text x="84" y="341" class="font card-hd">資訊檢索耗時過載</text>
+  <text x="50" y="366" class="font card-bd">過去上網搜尋需查閱大量資訊才能</text>
+  <text x="50" y="384" class="font card-bd">篩選所需內容 → <tspan font-weight="700" fill="#0284C7">AI 精準過濾直給核心</tspan></text>
+
+  <!-- Card 2 -->
+  <rect x="339" y="308" width="282" height="102" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="339" y="308" width="282" height="5" rx="2" fill="#1E3A8A"/>
+  <circle cx="365" cy="336" r="13" fill="#1E3A8A"/>
+  <text x="365" y="341" text-anchor="middle" class="font num">02</text>
+  <text x="387" y="341" class="font card-hd">專家求助等待期長</text>
+  <text x="353" y="366" class="font card-bd">遇複雜難題向專業人士求助往往需</text>
+  <text x="353" y="384" class="font card-bd">耗時等待 → <tspan font-weight="700" fill="#0284C7">24H 即時私人導師響應</tspan></text>
+
+  <!-- Card 3 -->
+  <rect x="642" y="308" width="282" height="102" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="642" y="308" width="282" height="5" rx="2" fill="#D97706"/>
+  <circle cx="668" cy="336" r="13" fill="#D97706"/>
+  <text x="668" y="341" text-anchor="middle" class="font num">03</text>
+  <text x="690" y="341" class="font card-hd">跨學科研究門檻高</text>
+  <text x="656" y="366" class="font card-bd">複雜或跨學科問題需大量研究學習</text>
+  <text x="656" y="384" class="font card-bd">才能求解 → <tspan font-weight="700" fill="#D97706">AI 迅速拆解並連結多領域</tspan></text>
+
+  <text x="36" y="428" class="font foot">Source：莊海湛《學習助手：AI賦能學習詳解》（北京大學出版社，2025）前言與第 1.2 節原圖重繪｜McKinsey Zero-Noise Style</text>
+</svg>

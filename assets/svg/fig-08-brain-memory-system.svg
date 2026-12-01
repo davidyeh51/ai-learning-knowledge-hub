@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" role="img" aria-label="左右腦分工、記不住五大真因與三大記憶法對照重繪圖">
+  <defs>
+    <style>
+      .font { font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; fill: #0284C7; }
+      .title { font-size: 15px; font-weight: 700; fill: #051C2C; }
+      .hd-w { font-size: 12.5px; font-weight: 700; fill: #FFFFFF; }
+      .hd-d { font-size: 12.5px; font-weight: 700; fill: #051C2C; }
+      .bd { font-size: 11px; fill: #334155; }
+      .foot { font-size: 11px; fill: #64748B; }
+    </style>
+  </defs>
+
+  <rect width="960" height="450" rx="12" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="450" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="32" y="30" class="font eyebrow">FIG 08 · LEFT/RIGHT BRAIN, 5 FORGETTING CAUSES &amp; 3 MEMORY SYSTEMS（重繪圖 10.1 / 10.2 / 10.4 / 10.5）</text>
+
+  <!-- Top Left: Left vs Right Brain (Fig 10.1) -->
+  <rect x="32" y="44" width="356" height="172" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="48" y="68" class="font title">左右腦協同分工（圖 10.1 重繪）</text>
+
+  <rect x="48" y="80" width="154" height="122" rx="7" fill="#FFFFFF" stroke="#64748B"/>
+  <rect x="48" y="80" width="154" height="24" rx="7" fill="#64748B"/>
+  <text x="125" y="96" text-anchor="middle" class="font hd-w" font-size="11.5">左腦｜邏輯抽象</text>
+  <text x="62" y="122" class="font bd">• 語言・文字・數學</text>
+  <text x="62" y="140" class="font bd">• 邏輯・推理・分析</text>
+  <text x="62" y="166" class="font" font-size="10.5" fill="#64748B">單靠左腦死記密集文字</text>
+  <text x="62" y="182" class="font" font-size="10.5" fill="#64748B">→ 易焦慮、記憶留存低</text>
+
+  <rect x="218" y="80" width="154" height="122" rx="7" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <rect x="218" y="80" width="154" height="24" rx="7" fill="#D97706"/>
+  <text x="295" y="96" text-anchor="middle" class="font hd-w" font-size="11.5">右腦｜形象記憶引擎</text>
+  <text x="232" y="122" class="font bd">• 圖畫・想像・創造</text>
+  <text x="232" y="140" class="font bd">• 情感・韻律・節奏</text>
+  <text x="232" y="166" class="font" font-size="10.5" font-weight="700" fill="#B45309">將文字轉化為圖像場景</text>
+  <text x="232" y="182" class="font" font-size="10.5" font-weight="700" fill="#B45309">→ AI 批量生成右腦鉤子</text>
+
+  <!-- Top Right: 5 Reasons You Forget (Fig 10.2) -->
+  <rect x="404" y="44" width="524" height="172" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="422" y="68" class="font title">為什麼總是記不住？五大真因與對策（圖 10.2 重繪）</text>
+
+  <g transform="translate(420,80)">
+    <rect x="0" y="0" width="94" height="122" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="47" y="22" text-anchor="middle" class="font" font-size="13" font-weight="800" fill="#051C2C">01 沒畫面</text>
+    <text x="47" y="42" text-anchor="middle" class="font bd" font-size="10.2">文字散落無圖</text>
+    <line x1="12" y1="54" x2="82" y2="54" stroke="#CBD5E1"/>
+    <text x="47" y="74" text-anchor="middle" class="font" font-size="10.5" font-weight="700" fill="#0284C7">腦內漫畫</text>
+    <text x="47" y="92" text-anchor="middle" class="font bd" font-size="10">抽象轉生動</text>
+    <text x="47" y="108" text-anchor="middle" class="font bd" font-size="10">具體圖像</text>
+
+    <rect x="100" y="0" width="94" height="122" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="147" y="22" text-anchor="middle" class="font" font-size="13" font-weight="800" fill="#051C2C">02 沒感覺</text>
+    <text x="147" y="42" text-anchor="middle" class="font bd" font-size="10.2">冰冷無共鳴</text>
+    <line x1="112" y1="54" x2="182" y2="54" stroke="#CBD5E1"/>
+    <text x="147" y="74" text-anchor="middle" class="font" font-size="10.5" font-weight="700" fill="#0284C7">注入溫度</text>
+    <text x="147" y="92" text-anchor="middle" class="font bd" font-size="10">角色代入與</text>
+    <text x="147" y="108" text-anchor="middle" class="font bd" font-size="10">情感體驗</text>
+
+    <rect x="200" y="0" width="94" height="122" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="247" y="22" text-anchor="middle" class="font" font-size="13" font-weight="800" fill="#051C2C">03 沒聯繫</text>
+    <text x="247" y="42" text-anchor="middle" class="font bd" font-size="10.2">孤立知識點</text>
+    <line x1="212" y1="54" x2="282" y2="54" stroke="#CBD5E1"/>
+    <text x="247" y="74" text-anchor="middle" class="font" font-size="10.5" font-weight="700" fill="#0284C7">知識蛛網</text>
+    <text x="247" y="92" text-anchor="middle" class="font bd" font-size="10">諧音／心智圖</text>
+    <text x="247" y="108" text-anchor="middle" class="font bd" font-size="10">掛鉤舊知識</text>
+
+    <rect x="300" y="0" width="94" height="122" rx="6" fill="#FFFBEB" stroke="#D97706"/>
+    <text x="347" y="22" text-anchor="middle" class="font" font-size="13" font-weight="800" fill="#B45309">04 沒複習</text>
+    <text x="347" y="42" text-anchor="middle" class="font bd" font-size="10.2">24H 忘 67%*</text>
+    <line x1="312" y1="54" x2="382" y2="54" stroke="#F59E0B"/>
+    <text x="347" y="74" text-anchor="middle" class="font" font-size="10.5" font-weight="700" fill="#B45309">防盜門節奏</text>
+    <text x="347" y="92" text-anchor="middle" class="font bd" font-size="10">課後5分＋睡前</text>
+    <text x="347" y="108" text-anchor="middle" class="font bd" font-size="10">過電影＋週末</text>
+
+    <rect x="400" y="0" width="94" height="122" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="447" y="22" text-anchor="middle" class="font" font-size="13" font-weight="800" fill="#051C2C">05 沒條理</text>
+    <text x="447" y="42" text-anchor="middle" class="font bd" font-size="10.2">表達混亂</text>
+    <line x1="412" y1="54" x2="482" y2="54" stroke="#CBD5E1"/>
+    <text x="447" y="74" text-anchor="middle" class="font" font-size="10.5" font-weight="700" fill="#0284C7">大腦收納櫃</text>
+    <text x="447" y="92" text-anchor="middle" class="font bd" font-size="10">三色標註與</text>
+    <text x="447" y="108" text-anchor="middle" class="font bd" font-size="10">主題卡片分區</text>
+  </g>
+
+  <!-- Bottom: 3 Major Memory Methods Comparison (Fig 10.3–10.6) -->
+  <rect x="32" y="232" width="896" height="182" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="50" y="256" class="font title">世界記憶大師三大核心記憶法 × AI 訓練方案（重繪圖 10.3–10.6）</text>
+
+  <!-- Method 1 -->
+  <rect x="50" y="270" width="276" height="130" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="50" y="270" width="276" height="28" rx="8" fill="#051C2C"/>
+  <text x="188" y="289" text-anchor="middle" class="font hd-w">① 連鎖記憶法（圖 10.3）</text>
+  <text x="64" y="316" class="font bd"><tspan font-weight="700">結構：</tspan>線性兩兩相連圖像鏈</text>
+  <text x="64" y="335" class="font bd"><tspan font-weight="700">步驟：</tspan>列資訊→造誇張圖→相連→複述</text>
+  <text x="64" y="354" class="font bd"><tspan font-weight="700">場景：</tspan>順序明確之簡易清單</text>
+  <text x="64" y="376" class="font" font-size="10.8" font-weight="700" fill="#0284C7">AI 賦能：按初中高級出 10 詞限時 5 分訓練</text>
+
+  <!-- Method 2 -->
+  <rect x="342" y="270" width="276" height="130" rx="8" fill="#EFF6FF" stroke="#1E3A8A" stroke-width="1.4"/>
+  <rect x="342" y="270" width="276" height="28" rx="8" fill="#1E3A8A"/>
+  <text x="480" y="289" text-anchor="middle" class="font hd-w">② 故事記憶法（圖 10.4 / 10.5）</text>
+  <text x="356" y="316" class="font bd"><tspan font-weight="700">結構：</tspan>內在邏輯＋情節發展故事框</text>
+  <text x="356" y="335" class="font bd"><tspan font-weight="700">步驟：</tspan>定資訊→建情境→諧音/聯想融入</text>
+  <text x="356" y="354" class="font bd"><tspan font-weight="700">場景：</tspan>複雜多維資訊（朝代／秦滅六國）</text>
+  <text x="356" y="376" class="font" font-size="10.8" font-weight="700" fill="#1E3A8A">AI 賦能：指定 5 要素自動生成無冗餘故事</text>
+
+  <!-- Method 3 -->
+  <rect x="634" y="270" width="276" height="130" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <rect x="634" y="270" width="276" height="28" rx="8" fill="#D97706"/>
+  <text x="772" y="289" text-anchor="middle" class="font hd-w">③ 記憶宮殿法（圖 10.6）</text>
+  <text x="648" y="316" class="font bd"><tspan font-weight="700">結構：</tspan>熟悉空間路徑＋定點特徵物抽屜</text>
+  <text x="648" y="335" class="font bd"><tspan font-weight="700">步驟：</tspan>選熟悉地→找特徵物→熟路線→創意聯想</text>
+  <text x="648" y="354" class="font bd"><tspan font-weight="700">場景：</tspan>大量有序條目（十大文豪／演講稿）</text>
+  <text x="648" y="376" class="font" font-size="10.8" font-weight="700" fill="#B45309">AI 賦能：3 要素檢測宮殿路徑並評分＋導演法</text>
+
+  <text x="32" y="436" class="font foot">Source：莊海湛《學習助手：AI賦能學習詳解》第 10 章圖 10.1–10.6 重繪（*艾賓浩斯無意義音節實驗 24 小時遺忘約 67% 引自原書第 10.1 節）</text>
+</svg>

@@ -1,0 +1,136 @@
+{
+  "hubTitle": "AI 學習知識庫",
+  "hubSubtitle": "麥肯錫結構化 10 分鐘導讀簡報 ✕ 原書圖表重繪 SVG ✕ 全域關鍵字檢索 ✕ 60 天輪替金鑰控管",
+  "audience": "個人與共學團隊專用",
+  "version": "v1.0.0",
+  "updatedAt": "2026-12-01",
+  "categories": [
+    { "id": "all", "label": "全部領域" },
+    { "id": "prompt-learning", "label": "AI 學習方法與提示工程" },
+    { "id": "llm-foundations", "label": "AI 底層原理與 Token" },
+    { "id": "leadership-agent", "label": "AI 領導力與 Agent 治理" },
+    { "id": "community-notes", "label": "共學專題與課程精選" }
+  ],
+  "books": [
+    {
+      "id": "ai-001",
+      "slug": "ai-learning-assistant",
+      "code": "AI-01",
+      "title": "《學習助手：AI賦能學習詳解》",
+      "subtitle": "從提問四層次、經典思維模型到康奈爾筆記法的 AI 學習全流程手冊",
+      "author": "莊海湛（世界記憶大師）｜北京大學出版社（2025-08）",
+      "sourceMeta": "ISBN 9787301314944・全書 146 千字・11 章＋附錄 40 組提示詞",
+      "category": "prompt-learning",
+      "categoryLabel": "AI 學習方法與提示工程",
+      "status": "published",
+      "badge": "首發完整上架",
+      "readingTime": "10 分鐘完整簡報",
+      "slidesCount": 15,
+      "svgCount": 10,
+      "promptsCount": 40,
+      "coverSvg": "assets/svg/fig-01-formula-paradigm.svg",
+      "deckUrl": "decks/ai-learning-assistant.html",
+      "publishedDate": "2026-12-01",
+      "coreThesis": "AI 時代的學習公式已從「高效方法＋態度」演進為「AI 提示詞驅動的高效方法＋態度」；透過提問四層次、限制條件、點名經典模型（刻意練習／SQ3R／POA／第一性原理）與「先作答後解析」檢驗，學習者無須多年訓練即可即刻調用大師級方法。",
+      "keyPillars": [
+        "提問四層次階梯 × 通用五要素 × 元敘事四步反思",
+        "四大經典思維模型（刻意練習・SQ3R・POA・第一性原理）直接寫入提示詞",
+        "聽課・作業・刷題・NLP 六層考前心態 × 錯題五步統計 × 跨界五步整合",
+        "世界記憶大師三大記憶術（連鎖・故事・宮殿）× AI 賦能康奈爾筆記六類提問"
+      ],
+      "teamActions": [
+        {
+          "action": "撰寫團隊工作／學習提示詞時，強制補上「身份＋現況＋做不到什麼（限制條件）」，消除 AI 泛泛空話。",
+          "owner": "個人＆全體成員"
+        },
+        {
+          "action": "每週挑選 1 項關鍵問題實測「元敘事四步法（初始→反思→多方案→最優解）」，並由人依據原始證據驗收。",
+          "owner": "團隊共學實作"
+        },
+        {
+          "action": "以「錯題本五步＋頻率排序」或「康奈爾六類提問」作為團隊覆盤模板，將單次經驗沉澱為可檢索資產。",
+          "owner": "知識管理升級"
+        }
+      ],
+      "modules": [
+        { "range": "P01–P02", "name": "封面・核心公式・全書五階架構", "desc": "傳統 vs AI 時代學習公式躍遷、三大痛點與 11 章邏輯骨架", "slide": 1 },
+        { "range": "P03–P05", "name": "原理・提問四層・元敘事與導師", "desc": "Token 拆解與框架三支柱、五要素、元敘事四步反思與布魯姆六層導師", "slide": 3 },
+        { "range": "P06–P08", "name": "實戰運用・四大經典思維模型", "desc": "30天路線圖、先答後解析、刻意練習、SQ3R、POA 公式與第一性原理", "slide": 6 },
+        { "range": "P09–P11", "name": "規劃・全流程・錯題與跨界自學", "desc": "三段規劃模板、限制條件法、NLP 六層解碼、錯題統計與 7 天自學跨界", "slide": 9 },
+        { "range": "P12–P15", "name": "記憶術・康奈爾筆記・脈絡與行動", "desc": "左右腦與 5 大忘因、三大記憶術、康奈爾三區六問、論證鏈與 40 組提示詞", "slide": 12 }
+      ]
+    },
+    {
+      "id": "ai-002",
+      "slug": "understand-token-wang-pingfan",
+      "code": "AI-02",
+      "title": "《一本書讀懂 Token：人人都要懂的 AI 使用方法》",
+      "subtitle": "預留擴充席位｜深入理解大模型計價、上下文視窗與高效協作底層邏輯",
+      "author": "王平凡（原書 PDF 已備妥於工作區參考書籍目錄）",
+      "sourceMeta": "預留擴充槽位（可依 docs/EXPANSION.md 三步快速上架）",
+      "category": "llm-foundations",
+      "categoryLabel": "AI 底層原理與 Token",
+      "status": "planned",
+      "badge": "預留擴充席位",
+      "readingTime": "待製作 10 分鐘簡報",
+      "slidesCount": 0,
+      "svgCount": 0,
+      "promptsCount": 0,
+      "coverSvg": "",
+      "deckUrl": "#",
+      "publishedDate": "預留中",
+      "coreThesis": "此席位預留予工作區既有新書《一本書讀懂 Token》，未來將以麥肯錫架構拆解 Token 分詞原理、上下文注意力衰減、成本優化與提示詞結構精簡策略，與 AI-01 形成底層原理與應用方法閉環。",
+      "keyPillars": [],
+      "teamActions": [],
+      "modules": []
+    },
+    {
+      "id": "ai-003",
+      "slug": "ai-leadership-agent-governance",
+      "code": "AI-03",
+      "title": "《AI 時代領導力・人才轉型與 Agent 治理專題》",
+      "subtitle": "預留擴充席位｜整合 A2.9.2 既有 5 篇深度洞見（VISTA、80/20、FDE、李宏毅三能力）",
+      "author": "孫憶明・AIA 陳伶志・精誠・李宏毅・一天一AI 調查彙整",
+      "sourceMeta": "預留擴充槽位（對應工作區 A2.9.2 AI學習知識庫.md #001–#005）",
+      "category": "leadership-agent",
+      "categoryLabel": "AI 領導力與 Agent 治理",
+      "status": "planned",
+      "badge": "預留擴充席位",
+      "readingTime": "待製作 10 分鐘簡報",
+      "slidesCount": 0,
+      "svgCount": 0,
+      "promptsCount": 0,
+      "coverSvg": "",
+      "deckUrl": "#",
+      "publishedDate": "預留中",
+      "coreThesis": "此席位預留予團隊 AI 轉型與管理專題，聚焦「會用 AI 只是 80 分，最後 20 分在定義問題與判斷」、「帶 AI Agent 要會出題・驗收・監督」及「從天天用到建立固定工作流（16% 門檻）」。",
+      "keyPillars": [],
+      "teamActions": [],
+      "modules": []
+    },
+    {
+      "id": "ai-004",
+      "slug": "dedao-ai-learning-circle",
+      "code": "AI-04",
+      "title": "《得到：AI 學習圈》實戰案例與工作流合輯",
+      "subtitle": "預留擴充席位｜工作區「得到：AI學習圈」課程精華與團隊落地劇本",
+      "author": "待匯入課程筆記與實戰案例",
+      "sourceMeta": "預留擴充槽位（對應工作區「得到：AI學習圈」目錄）",
+      "category": "community-notes",
+      "categoryLabel": "共學專題與課程精選",
+      "status": "planned",
+      "badge": "預留擴充席位",
+      "readingTime": "待製作 10 分鐘簡報",
+      "slidesCount": 0,
+      "svgCount": 0,
+      "promptsCount": 0,
+      "coverSvg": "",
+      "deckUrl": "#",
+      "publishedDate": "預留中",
+      "coreThesis": "此席位預留予「得到：AI學習圈」專題整理，將零散課程萃取為麥肯錫結構化導讀與團隊標準作業流程（SOP）提示模板。",
+      "keyPillars": [],
+      "teamActions": [],
+      "modules": []
+    }
+  ]
+}

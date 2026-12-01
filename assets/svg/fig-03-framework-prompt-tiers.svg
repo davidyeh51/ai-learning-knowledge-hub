@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="框架思維三支柱與提問四層次階梯重繪圖">
+  <defs>
+    <style>
+      .font { font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; fill: #0284C7; }
+      .title { font-size: 17px; font-weight: 700; fill: #051C2C; }
+      .hd-w { font-size: 13.5px; font-weight: 700; fill: #FFFFFF; }
+      .hd-d { font-size: 13.5px; font-weight: 700; fill: #051C2C; }
+      .bd { font-size: 11.8px; fill: #334155; }
+      .lv { font-size: 11px; font-weight: 700; fill: #64748B; }
+      .foot { font-size: 11px; fill: #64748B; }
+    </style>
+  </defs>
+
+  <rect width="960" height="440" rx="12" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="440" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="32" y="32" class="font eyebrow">FIG 03 · FRAMEWORK THINKING &amp; 4-TIER PROMPT LADDER（重繪原書圖 1.2 ＋ 圖 2.1 ＋ 圖 2.3）</text>
+
+  <!-- Left Panel: Framework Thinking (Fig 1.2) + Entry Prompts (Fig 2.1) -->
+  <rect x="32" y="48" width="332" height="356" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="48" y="74" class="font title" font-size="15">框架思維三支柱（圖 1.2 重繪）</text>
+
+  <!-- Triangle / 3 Connected Pillars -->
+  <rect x="116" y="88" width="164" height="32" rx="6" fill="#051C2C"/>
+  <text x="198" y="109" text-anchor="middle" class="font hd-w">掌握框架思維</text>
+  <line x1="198" y1="120" x2="90" y2="146" stroke="#1E3A8A" stroke-width="1.8"/>
+  <line x1="198" y1="120" x2="198" y2="146" stroke="#1E3A8A" stroke-width="1.8"/>
+  <line x1="198" y1="120" x2="306" y2="146" stroke="#1E3A8A" stroke-width="1.8"/>
+
+  <rect x="44" y="148" width="92" height="58" rx="6" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.3"/>
+  <text x="90" y="170" text-anchor="middle" class="font hd-d" font-size="12.5">1. 關鍵詞</text>
+  <text x="90" y="189" text-anchor="middle" class="font bd" font-size="11">鎖定核心概念</text>
+
+  <rect x="152" y="148" width="92" height="58" rx="6" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.3"/>
+  <text x="198" y="170" text-anchor="middle" class="font hd-d" font-size="12.5">2. 思維鏈</text>
+  <text x="198" y="189" text-anchor="middle" class="font bd" font-size="11">串聯邏輯路徑</text>
+
+  <rect x="260" y="148" width="92" height="58" rx="6" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.3"/>
+  <text x="306" y="170" text-anchor="middle" class="font hd-d" font-size="12.5">3. 流程步驟</text>
+  <text x="306" y="189" text-anchor="middle" class="font bd" font-size="11">拆解可執行序</text>
+
+  <line x1="48" y1="224" x2="348" y2="224" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="48" y="248" class="font title" font-size="14.5">入門提問三維度（圖 2.1 重繪）</text>
+
+  <rect x="48" y="260" width="300" height="40" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="48" y="260" width="6" height="40" rx="2" fill="#0284C7"/>
+  <text x="64" y="278" class="font hd-d" font-size="12">三種基本問型</text>
+  <text x="156" y="278" class="font bd">WHAT（是什麼）/ WHY（為何）/ HOW</text>
+  <text x="64" y="294" class="font bd" font-size="11" fill="#64748B">快速打開陌生主題的全局輪廓</text>
+
+  <rect x="48" y="308" width="300" height="40" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="48" y="308" width="6" height="40" rx="2" fill="#1E3A8A"/>
+  <text x="64" y="326" class="font hd-d" font-size="12">核心詞鎖定重點</text>
+  <text x="166" y="326" class="font bd">加入「核心 / 關鍵 / 不可替代」</text>
+  <text x="64" y="342" class="font bd" font-size="11" fill="#64748B">壓縮冗長廢話、聚焦 20% 高價值資訊</text>
+
+  <rect x="48" y="356" width="300" height="40" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="48" y="356" width="6" height="40" rx="2" fill="#D97706"/>
+  <text x="64" y="374" class="font hd-d" font-size="12">多輪微調指令</text>
+  <text x="156" y="374" class="font bd">展開第×條 / 詳細講解 / 擴寫</text>
+  <text x="64" y="390" class="font bd" font-size="11" fill="#64748B">迭代逼近最貼合自身需求的輸出</text>
+
+  <!-- Right Panel: 4-Tier Questioning Ladder (Fig 2.3) -->
+  <rect x="382" y="48" width="546" height="356" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="402" y="74" class="font title" font-size="15">提問四層次進階階梯（圖 2.3 重繪）＋ 通用五要素</text>
+
+  <!-- Tier 1 -->
+  <rect x="402" y="274" width="122" height="114" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.2"/>
+  <rect x="402" y="274" width="122" height="24" rx="6" fill="#64748B"/>
+  <text x="463" y="290" text-anchor="middle" class="font hd-w" font-size="11.5">第一層 · 泛提問</text>
+  <text x="412" y="316" class="font bd" font-weight="700">僅問基本問題</text>
+  <text x="412" y="335" class="font bd" font-size="11">例：「我該怎</text>
+  <text x="412" y="351" class="font bd" font-size="11">麼學習？」</text>
+  <text x="412" y="375" class="font" font-size="10.5" fill="#64748B">輸出：籠統通論</text>
+
+  <!-- Tier 2 -->
+  <rect x="532" y="218" width="122" height="170" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3"/>
+  <rect x="532" y="218" width="122" height="24" rx="6" fill="#1D4ED8"/>
+  <text x="593" y="234" text-anchor="middle" class="font hd-w" font-size="11.5">第二層 · 精準提問</text>
+  <text x="542" y="260" class="font bd" font-weight="700">補上現況與卡點</text>
+  <text x="542" y="280" class="font bd" font-size="11">說明身份、目標</text>
+  <text x="542" y="296" class="font bd" font-size="11">與實際痛點</text>
+  <text x="542" y="318" class="font bd" font-size="11">例：「高一寫作</text>
+  <text x="542" y="334" class="font bd" font-size="11">常成流水帳…」</text>
+  <text x="542" y="375" class="font" font-size="10.5" fill="#1D4ED8">輸出：具針對性</text>
+
+  <!-- Tier 3 -->
+  <rect x="662" y="156" width="122" height="232" rx="6" fill="#EFF6FF" stroke="#1E3A8A" stroke-width="1.6"/>
+  <rect x="662" y="156" width="122" height="24" rx="6" fill="#1E3A8A"/>
+  <text x="723" y="172" text-anchor="middle" class="font hd-w" font-size="11.5">第三層 · 結構提問</text>
+  <text x="672" y="200" class="font bd" font-weight="700">嵌入模型／結構</text>
+  <text x="672" y="220" class="font bd" font-size="11">指定輸出骨架或</text>
+  <text x="672" y="236" class="font bd" font-size="11">點名經典模型</text>
+  <text x="672" y="256" class="font bd" font-size="11">（SWOT、SQ3R、</text>
+  <text x="672" y="272" class="font bd" font-size="11">刻意練習、POA）</text>
+  <text x="672" y="298" class="font bd" font-size="11">或指定敘事結構</text>
+  <text x="672" y="375" class="font" font-size="10.5" font-weight="700" fill="#1E3A8A">輸出：系統解方</text>
+
+  <!-- Tier 4 -->
+  <rect x="792" y="96" width="122" height="292" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <rect x="792" y="96" width="122" height="26" rx="6" fill="#D97706"/>
+  <text x="853" y="113" text-anchor="middle" class="font hd-w" font-size="11.5">第四層 · 角色扮演</text>
+  <text x="802" y="142" class="font bd" font-weight="700" fill="#92400E">賦予專家視角</text>
+  <text x="802" y="164" class="font bd" font-size="11">指定 AI 扮演名</text>
+  <text x="802" y="180" class="font bd" font-size="11">師、狀元、莊子</text>
+  <text x="802" y="196" class="font bd" font-size="11">或認知心理教練</text>
+  <text x="802" y="222" class="font bd" font-size="11">限定語氣、規則</text>
+  <text x="802" y="238" class="font bd" font-size="11">與禁止事項</text>
+  <rect x="800" y="264" width="106" height="44" rx="5" fill="#FEF3C7"/>
+  <text x="853" y="283" text-anchor="middle" class="font" font-size="11" font-weight="700" fill="#B45309">精準度最高</text>
+  <text x="853" y="299" text-anchor="middle" class="font" font-size="10.5" fill="#92400E">免反覆大幅修改</text>
+  <text x="802" y="375" class="font" font-size="10.5" font-weight="700" fill="#B45309">輸出：專家級指導</text>
+
+  <!-- Five elements pill box floating upper-left of ladder -->
+  <rect x="402" y="92" width="374" height="52" rx="8" fill="#051C2C"/>
+  <text x="416" y="112" class="font" font-size="11" font-weight="700" fill="#38BDF8">通用提示詞五要素（第 2.3 節）</text>
+  <text x="416" y="132" class="font" font-size="12.5" font-weight="700" fill="#FFFFFF">① 指令 ＋ ② 背景信息 ＋ ③ 輸入數據 ＋ ④ 輸出指示 ＋ ⑤ 示例</text>
+
+  <text x="32" y="428" class="font foot">Source：莊海湛《學習助手：AI賦能學習詳解》第 1.6 節圖 1.2、第 2.2 節圖 2.1/2.3 與第 2.3 節重繪</text>
+</svg>

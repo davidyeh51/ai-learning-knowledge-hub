@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="元敘事四步反思循環與智能導師布魯姆六層認知架構圖">
+  <defs>
+    <style>
+      .font { font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; fill: #0284C7; }
+      .title { font-size: 16px; font-weight: 700; fill: #051C2C; }
+      .hd-w { font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .hd-d { font-size: 13px; font-weight: 700; fill: #051C2C; }
+      .bd { font-size: 11.8px; fill: #334155; }
+      .foot { font-size: 11px; fill: #64748B; }
+    </style>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E3A8A"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="440" rx="12" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="440" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="32" y="32" class="font eyebrow">FIG 04 · META-NARRATIVE REFLECTION &amp; AI TUTOR BLOOM PYRAMID（第 2.5 節 ＋ 第 3.2 節深度重構）</text>
+
+  <!-- LEFT: Meta-narrative 4-Step Reflection -->
+  <rect x="32" y="48" width="444" height="356" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="50" y="76" class="font title">元敘事提示詞：讓 AI 自我反思的 4 步引擎</text>
+  <text x="50" y="96" class="font bd" fill="#475569">適用情境：複雜決策、深度寫作、避免單一思維盲點</text>
+
+  <!-- Step 1 -->
+  <rect x="52" y="112" width="404" height="54" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <rect x="52" y="112" width="84" height="54" rx="8" fill="#64748B"/>
+  <text x="94" y="144" text-anchor="middle" class="font hd-w">STEP 01</text>
+  <text x="150" y="134" class="font hd-d">提出初始答案／構思</text>
+  <text x="150" y="154" class="font bd">明確任務：「我需要××，想要結果××，但擔心××」</text>
+
+  <line x1="254" y1="166" x2="254" y2="180" stroke="#1E3A8A" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+  <!-- Step 2 -->
+  <rect x="52" y="182" width="404" height="54" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+  <rect x="52" y="182" width="84" height="54" rx="8" fill="#1D4ED8"/>
+  <text x="94" y="214" text-anchor="middle" class="font hd-w">STEP 02</text>
+  <text x="150" y="204" class="font hd-d">自我反思與優缺點剖析</text>
+  <text x="150" y="224" class="font bd">追問：「為何做此選擇？有哪些邏輯漏洞與限制？」</text>
+
+  <line x1="254" y1="236" x2="254" y2="250" stroke="#1E3A8A" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+  <!-- Step 3 -->
+  <rect x="52" y="252" width="404" height="54" rx="8" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.6"/>
+  <rect x="52" y="252" width="84" height="54" rx="8" fill="#051C2C"/>
+  <text x="94" y="284" text-anchor="middle" class="font hd-w">STEP 03</text>
+  <text x="150" y="274" class="font hd-d">多選擇替代方案比較</text>
+  <text x="150" y="294" class="font bd">提出 3 種以上替代路徑，逐一評估可行性與潛在問題</text>
+
+  <line x1="254" y1="306" x2="254" y2="320" stroke="#1E3A8A" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+  <!-- Step 4 -->
+  <rect x="52" y="322" width="404" height="62" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <rect x="52" y="322" width="84" height="62" rx="8" fill="#D97706"/>
+  <text x="94" y="358" text-anchor="middle" class="font hd-w">STEP 04</text>
+  <text x="150" y="346" class="font hd-d" fill="#92400E">總結並論證最優解</text>
+  <text x="150" y="368" class="font bd" fill="#78350F">收斂前三步推理，提出最終推薦方案並解釋依據</text>
+
+  <!-- RIGHT: AI Tutor Bloom's Taxonomy 6-Layer Pyramid -->
+  <rect x="494" y="48" width="434" height="356" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="514" y="76" class="font title">智能導師 Prompt：布魯姆六層認知 AI 化</text>
+  <text x="514" y="96" class="font bd" fill="#475569">鐵律：一次只問一題、不直接給答案、用自己話講通才結束</text>
+
+  <!-- 6 Pyramid Tiers from Top (L6) to Bottom (L1) -->
+  <!-- L6 -->
+  <polygon points="711,114 786,154 636,154" fill="#D97706"/>
+  <text x="711" y="144" text-anchor="middle" class="font hd-w" font-size="12">6. 創造</text>
+  <text x="798" y="142" class="font bd" font-weight="700" fill="#B45309">鼓勵提出新視角</text>
+
+  <!-- L5 -->
+  <polygon points="634,158 788,158 818,196 604,196" fill="#051C2C"/>
+  <text x="711" y="182" text-anchor="middle" class="font hd-w" font-size="12">5. 評價層</text>
+  <text x="826" y="182" class="font bd">判斷論點合理性</text>
+
+  <!-- L4 -->
+  <polygon points="602,200 820,200 848,238 574,238" fill="#0F2C59"/>
+  <text x="711" y="224" text-anchor="middle" class="font hd-w" font-size="12">4. 分析層</text>
+  <text x="854" y="224" class="font bd" font-size="11">解構錯誤邏輯</text>
+
+  <!-- L3 -->
+  <polygon points="572,242 850,242 878,280 544,280" fill="#1E3A8A"/>
+  <text x="711" y="266" text-anchor="middle" class="font hd-w" font-size="12">3. 應用層 · 舉例解新題</text>
+
+  <!-- L2 -->
+  <polygon points="542,284 880,284 904,322 518,322" fill="#2563EB"/>
+  <text x="711" y="308" text-anchor="middle" class="font hd-w" font-size="12">2. 理解層 · 蘇格拉底問答驗證消化</text>
+
+  <!-- L1 -->
+  <polygon points="516,326 906,326 916,364 506,364" fill="#64748B"/>
+  <text x="711" y="350" text-anchor="middle" class="font hd-w" font-size="12">1. 記憶層 · 透過生活比喻具象化概念</text>
+
+  <text x="711" y="390" text-anchor="middle" class="font" font-size="11.5" font-weight="700" fill="#0284C7">
+    對話終點：學習者能獨立用一句話精準複述本質
+  </text>
+
+  <text x="32" y="428" class="font foot">Source：莊海湛《學習助手：AI賦能學習詳解》第 2.5 節元敘事提示詞與第 3.2 節智能導師（布魯姆認知層次）</text>
+</svg>
