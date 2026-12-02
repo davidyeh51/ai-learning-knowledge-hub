@@ -101,7 +101,7 @@
             <input
               id="globalSearchInput"
               type="search"
-              placeholder="全域關鍵字搜尋（Ctrl+K）：例如 Token、BPE、上下文窗口、AI幻覺、元敘事、POA、康奈爾…"
+              placeholder="全域關鍵字搜尋（Ctrl+K）：例如 AGENTS.md、安全沙箱、Skill、Obsidian、Token、BPE、元敘事…"
               aria-label="全域關鍵字搜尋"
             >
             <button id="globalSearchBtn" type="button" class="btn btn-primary">搜尋內容</button>
@@ -109,28 +109,29 @@
 
           <div class="search-hints">
             <span>熱門關鍵字：</span>
+            <button type="button" class="hint-chip" data-search-chip="AGENTS.md">AGENTS.md</button>
+            <button type="button" class="hint-chip" data-search-chip="安全沙箱">安全沙箱</button>
+            <button type="button" class="hint-chip" data-search-chip="Skill">Skill 封裝</button>
+            <button type="button" class="hint-chip" data-search-chip="Obsidian">Obsidian</button>
             <button type="button" class="hint-chip" data-search-chip="Token">Token</button>
             <button type="button" class="hint-chip" data-search-chip="BPE">BPE 分詞</button>
-            <button type="button" class="hint-chip" data-search-chip="上下文窗口">上下文窗口</button>
             <button type="button" class="hint-chip" data-search-chip="幻覺">AI 幻覺</button>
-            <button type="button" class="hint-chip" data-search-chip="Agent">Agent 控費</button>
             <button type="button" class="hint-chip" data-search-chip="提問四層次">提問四層次</button>
             <button type="button" class="hint-chip" data-search-chip="元敘事">元敘事</button>
-            <button type="button" class="hint-chip" data-search-chip="康奈爾">康奈爾筆記</button>
           </div>
         </div>
 
         <div class="hero-metrics">
           <div class="metric-card">
-            <div id="metricBooks" class="metric-val">2 <span>/ 4 席</span></div>
+            <div id="metricBooks" class="metric-val">3 <span>/ 5 席</span></div>
             <div class="metric-lbl">知識書目與預留擴充席位</div>
           </div>
           <div class="metric-card">
-            <div id="metricSlides" class="metric-val">30 <span>頁</span></div>
+            <div id="metricSlides" class="metric-val">45 <span>頁</span></div>
             <div class="metric-lbl">麥肯錫 10 分鐘導讀投影片</div>
           </div>
           <div class="metric-card">
-            <div id="metricSvgs" class="metric-val">18 <span>張</span></div>
+            <div id="metricSvgs" class="metric-val">26 <span>張</span></div>
             <div class="metric-lbl">零雜訊重繪 SVG 結構圖解</div>
           </div>
           <div class="metric-card">
@@ -167,12 +168,12 @@
         <div id="booksGrid" class="books-grid"></div>
       </section>
 
-      <!-- Section 2: 18 Redrawn McKinsey SVG Diagrams -->
+      <!-- Section 2: 26 Redrawn McKinsey SVG Diagrams -->
       <section id="svg-gallery" class="section">
         <div class="section-head">
           <div>
             <div class="section-eyebrow">02 · REDRAWN CONSULTING SVG GALLERY</div>
-            <h2 class="section-title">原書核心圖表重繪藝廊（18 張麥肯錫零雜訊 SVG）</h2>
+            <h2 class="section-title">原書核心圖表重繪藝廊（26 張麥肯錫零雜訊 SVG）</h2>
           </div>
           <div id="svgBookTabs" class="filter-tabs"></div>
         </div>

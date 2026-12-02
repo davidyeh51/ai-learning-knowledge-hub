@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 04 · 三色資料分級 × 安全沙箱三層隔離機制（第 5 章 圖5-1 &amp; 第 7 章 圖7-1 重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">給 AI 看之前先做「三色分級」，執行時再用「沙箱三道閘門」鎖住風險</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top: Three-Layer Sandbox Isolation (Fig 7-1) -->
+  <text x="48" y="124" font-size="14" font-weight="800" fill="#051C2C">一、安全沙箱三層隔離（圖 7-1）：把 Codex 的能力關在你允許的範圍內</text>
+
+  <rect x="48" y="138" width="276" height="160" rx="10" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.8"/>
+  <circle cx="80" cy="168" r="14" fill="#0284C7"/>
+  <text x="80" y="173" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">1</text>
+  <text x="104" y="173" font-size="15" font-weight="800" fill="#051C2C">文件隔離（改動邊界）</text>
+  <text x="64" y="204" font-size="12" fill="#334155">• 預設只能<tspan font-weight="700" fill="#0284C7">修改</tspan>指定工作目錄內檔案</text>
+  <text x="64" y="226" font-size="12" fill="#334155">• 越界改動目錄外檔案必須先審批</text>
+  <text x="64" y="252" font-size="11.5" font-weight="700" fill="#B45309">⚠️ 注意：默認能「讀」的範圍＞能「改」</text>
+  <text x="64" y="272" font-size="11.5" fill="#78350F">不能讓它看的涉密資料，請提前收走！</text>
+
+  <rect x="342" y="138" width="276" height="160" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8"/>
+  <circle cx="374" cy="168" r="14" fill="#D97706"/>
+  <text x="374" y="173" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">2</text>
+  <text x="398" y="173" font-size="15" font-weight="800" fill="#051C2C">命令隔離（高危審批）</text>
+  <text x="358" y="204" font-size="12" fill="#78350F">• 刪除檔案、系統部署、批量遷移等</text>
+  <text x="358" y="226" font-size="12" fill="#78350F">  不可逆高危指令，不會擅自執行</text>
+  <text x="358" y="252" font-size="11.5" font-weight="700" fill="#92400E">⏸️ 自動暫停並彈出操作授權視窗</text>
+  <text x="358" y="272" font-size="11.5" fill="#78350F">入門堅持最小權限，切勿開完全訪問</text>
+
+  <rect x="636" y="138" width="276" height="160" rx="10" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.8"/>
+  <circle cx="668" cy="168" r="14" fill="#B91C1C"/>
+  <text x="668" y="173" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">3</text>
+  <text x="692" y="173" font-size="15" font-weight="800" fill="#051C2C">網絡隔離（防私自外聯）</text>
+  <text x="652" y="204" font-size="12" fill="#7F1D1D">• 任務執行中預設禁止擅自聯網抓資、</text>
+  <text x="652" y="226" font-size="12" fill="#7F1D1D">  調外部 API 或向外傳輸資料</text>
+  <text x="652" y="252" font-size="11.5" font-weight="700" fill="#991B1B">⚠️ 關鍵盲點釐清：</text>
+  <text x="652" y="272" font-size="11.5" fill="#7F1D1D">雲端模型推理仍需上傳你主動提交的文件</text>
+
+  <!-- Bottom: 3-Color Data Classification (Fig 5-1) -->
+  <text x="48" y="330" font-size="14" font-weight="800" fill="#051C2C">二、哪些資料能給 AI？三色分級紅綠燈（圖 5-1）—— 主動投餵前必看！</text>
+
+  <rect x="48" y="344" width="276" height="156" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="68" y="370" font-size="13.5" font-weight="800" fill="#047857">● 可以給（公開 / 已脫敏 / 不敏感）</text>
+  <text x="68" y="396" font-size="12" fill="#064E3B">• 公開資料、已發布文章與制度</text>
+  <text x="68" y="418" font-size="12" fill="#064E3B">• 個人學習筆記、空白標準模板</text>
+  <text x="68" y="440" font-size="12" fill="#064E3B">• 已脫敏的業務數據與季度小結</text>
+  <text x="68" y="468" font-size="11.5" font-weight="700" fill="#047857">✅ 可放心納入工作目錄讓 Codex 處理</text>
+
+  <rect x="342" y="344" width="276" height="156" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="362" y="370" font-size="13.5" font-weight="800" fill="#B45309">● 謹慎給（先脫敏 / 先匿名化）</text>
+  <text x="362" y="396" font-size="12" fill="#78350F">• 含客戶名稱或聯絡方式的表格</text>
+  <text x="362" y="418" font-size="12" fill="#78350F">• 內部非機密流程檔與草擬合同</text>
+  <text x="362" y="440" font-size="12" fill="#78350F">• 帶少量個人資訊的專案紀錄</text>
+  <text x="362" y="468" font-size="11.5" font-weight="700" fill="#92400E">⚠️ 先將敏感欄位換成代號再交給 AI</text>
+
+  <rect x="636" y="344" width="276" height="156" rx="10" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.5"/>
+  <text x="656" y="370" font-size="13.5" font-weight="800" fill="#B91C1C">● 禁止給（涉密 / 踩合規紅線）</text>
+  <text x="656" y="396" font-size="12" fill="#7F1D1D">• 帳號密碼、API 密鑰、存取 Token</text>
+  <text x="656" y="418" font-size="12" fill="#7F1D1D">• 身份證、銀行卡與員工隱私個資</text>
+  <text x="656" y="440" font-size="12" fill="#7F1D1D">• 商業機密、未公開財報、受限客戶檔</text>
+  <text x="656" y="468" font-size="11.5" font-weight="800" fill="#B91C1C">✖ 一律不交給雲端 AI、除非全離線本地模型</text>
+
+  <text x="48" y="526" font-size="11" fill="#94A3B8">資料來源：孫潮洋《Codex實戰100例》（2026）第 5 章 圖5-1 與第 7 章 圖7-1 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 06 · 插件・Skill・MCP 三層擴展架構 × 雙瀏覽器安全策略（第 11 &amp; 20 章重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">Skill 封流程、MCP 接外部工具、插件打包成套；瀏覽器按「是否登入」二選一</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Half: Plugin = Package of Skill + MCP (Fig 11-1) -->
+  <rect x="48" y="114" width="430" height="388" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="68" y="142" font-size="14" font-weight="800" fill="#051C2C">一、三類擴展能力分工（圖 11-1）：非三選一，而是兩層組合</text>
+
+  <!-- Outer Package: Plugin -->
+  <rect x="68" y="158" width="390" height="236" rx="10" fill="#051C2C"/>
+  <text x="88" y="186" font-size="14" font-weight="800" fill="#38BDF8">📦 插件（Plugins）＝ 一鍵安裝的「成品包裝」</text>
+  <text x="88" y="206" font-size="11.5" fill="#CBD5E1">把 Skill ＋ 應用連接 ＋ MCP 配置打包，開箱即用（如郵箱／做PPT／部署）</text>
+
+  <!-- Inner 2 Raw Materials -->
+  <rect x="88" y="224" width="168" height="150" rx="8" fill="#0F3554" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="104" y="248" font-size="13.5" font-weight="800" fill="#FBBF24">📋 Skill（技能卡）</text>
+  <text x="104" y="272" font-size="11.5" font-weight="700" fill="#FFFFFF">核心：固化重複流程</text>
+  <text x="104" y="294" font-size="11" fill="#E2E8F0">• 寫明場景、步驟、規範</text>
+  <text x="104" y="314" font-size="11" fill="#E2E8F0">• 一句話調用即可執行</text>
+  <text x="104" y="334" font-size="11" fill="#E2E8F0">• 如文檔一鍵轉 PPT</text>
+  <text x="104" y="360" font-size="10.5" font-weight="700" fill="#38BDF8">痛點解法：不必每次重講 10 步</text>
+
+  <rect x="270" y="224" width="168" height="150" rx="8" fill="#0F3554" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="286" y="248" font-size="13.5" font-weight="800" fill="#FBBF24">🔌 MCP（數據橋）</text>
+  <text x="286" y="272" font-size="11.5" font-weight="700" fill="#FFFFFF">核心：連通外部工具</text>
+  <text x="286" y="294" font-size="11" fill="#E2E8F0">• 對接線上文檔／資料庫</text>
+  <text x="286" y="314" font-size="11" fill="#E2E8F0">• 接通設計軟件／瀏覽器</text>
+  <text x="286" y="334" font-size="11" fill="#E2E8F0">• 直讀直寫免手動複製</text>
+  <text x="286" y="360" font-size="10.5" font-weight="700" fill="#38BDF8">痛點解法：打破本機資料孤島</text>
+
+  <rect x="68" y="408" width="390" height="76" rx="8" fill="#E0F2FE"/>
+  <text x="84" y="432" font-size="12.5" font-weight="800" fill="#0369A1">選型三秒決策：</text>
+  <text x="84" y="452" font-size="11.5" fill="#051C2C">• 有現成能力 → 先裝 <tspan font-weight="700">插件</tspan>（最穩最省事）</text>
+  <text x="84" y="471" font-size="11.5" fill="#051C2C">• 連自建系統／資料庫 → 配 <tspan font-weight="700">MCP</tspan>；固化專屬流程 → 寫 <tspan font-weight="700">Skill</tspan></text>
+
+  <!-- Right Half: Two Browsers & Security Principles (Ch 20) -->
+  <rect x="496" y="114" width="416" height="388" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="516" y="142" font-size="14" font-weight="800" fill="#051C2C">二、網頁自動化雙瀏覽器架構（第 20 章圖重繪）</text>
+  <text x="516" y="162" font-size="11.5" fill="#64748B">核心判準只有一句：「這件事需不需要用你已登入的帳號身份？」</text>
+
+  <rect x="516" y="178" width="182" height="156" rx="8" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="532" y="204" font-size="13.5" font-weight="800" fill="#0284C7">🌐 內置瀏覽器</text>
+  <text x="532" y="226" font-size="11.5" font-weight="700" fill="#051C2C">場景：不用登入／公開頁</text>
+  <text x="532" y="248" font-size="11.5" fill="#334155">• 公開資料批量抓取</text>
+  <text x="532" y="268" font-size="11.5" fill="#334155">• 本地 HTML 預覽驗證</text>
+  <text x="532" y="294" font-size="11.5" font-weight="700" fill="#047857">✓ 不碰帳號，乾淨隔離</text>
+  <text x="532" y="316" font-size="10.5" fill="#0369A1">預設優先走這一條！</text>
+
+  <rect x="710" y="178" width="182" height="156" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="726" y="204" font-size="13.5" font-weight="800" fill="#B45309">🧩 Chrome 擴展</text>
+  <text x="726" y="226" font-size="11.5" font-weight="700" fill="#051C2C">場景：需登入內部系統</text>
+  <text x="726" y="248" font-size="11.5" fill="#78350F">• 單位內部後台填表</text>
+  <text x="726" y="268" font-size="11.5" fill="#78350F">• 需身份權限之網頁App</text>
+  <text x="726" y="294" font-size="11.5" font-weight="700" fill="#B45309">↻ 借用已登入 Chrome</text>
+  <text x="726" y="316" font-size="10.5" fill="#92400E">須嚴格管控授權域名！</text>
+
+  <!-- Browser Security Rules -->
+  <rect x="516" y="348" width="376" height="136" rx="8" fill="#051C2C"/>
+  <text x="534" y="374" font-size="13" font-weight="800" fill="#FBBF24">🛡️ 網頁操作權限 3 檔管控原則（20.4–20.5 節）</text>
+  <text x="534" y="398" font-size="11.5" fill="#E2E8F0">1. <tspan font-weight="700" fill="#38BDF8">本次對話允許</tspan>：低頻／敏感站點，結束即收回權限</text>
+  <text x="534" y="420" font-size="11.5" fill="#E2E8F0">2. <tspan font-weight="700" fill="#38BDF8">始終允許該域名</tspan>：高頻可信之辦公內部系統</text>
+  <text x="534" y="442" font-size="11.5" fill="#E2E8F0">3. <tspan font-weight="700" fill="#EF4444">拒絕</tspan>：財務付款／關鍵帳號設定頁，嚴禁 AI 觸碰</text>
+  <text x="534" y="468" font-size="11" font-weight="700" fill="#FBBF24">★ 提交前必暫停待人確認；不可逆操作人工點最後一下</text>
+
+  <text x="48" y="526" font-size="11" fill="#94A3B8">資料來源：孫潮洋《Codex實戰100例》（2026）第 11 章 圖11-1 與第 20 章 圖20-13 / 雙瀏覽器分流圖 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

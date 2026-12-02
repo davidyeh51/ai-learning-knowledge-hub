@@ -21,6 +21,14 @@
   };
 
   const SVG_GALLERY = [
+    { book: 'AI-03', file: 'assets/svg/codex-fig-01-positioning-architecture.svg', code: 'AI-03 · FIG 01', title: 'Codex「AI 工程師」定位 × 主線案例 6 部曲價值鏈', ref: '前言 ＋ 圖1-1 重繪', slide: 'decks/codex-100-cases.html#slide-1' },
+    { book: 'AI-03', file: 'assets/svg/codex-fig-02-boundary-project-structure.svg', code: 'AI-03 · FIG 02', title: '能力邊界三類紅綠燈 × 項目對話目錄三層歸檔', ref: '表2-1 ＋ 圖1-8 重繪', slide: 'decks/codex-100-cases.html#slide-2' },
+    { book: 'AI-03', file: 'assets/svg/codex-fig-03-instruction-agentsmd.svg', code: 'AI-03 · FIG 03', title: '一條高效指令 5 要素 × AGENTS.md 雙層記憶架構', ref: '圖4-1 ＋ 圖6-1/6-2 重繪', slide: 'decks/codex-100-cases.html#slide-4' },
+    { book: 'AI-03', file: 'assets/svg/codex-fig-04-sandbox-data-security.svg', code: 'AI-03 · FIG 04', title: '三色資料分級紅綠燈 × 安全沙箱三層隔離機制', ref: '圖5-1 ＋ 圖7-1 重繪', slide: 'decks/codex-100-cases.html#slide-5' },
+    { book: 'AI-03', file: 'assets/svg/codex-fig-05-local-cloud-multiagent.svg', code: 'AI-03 · FIG 05', title: '本地 vs 雲端決策 × 多智能體並行 × 斷點落盤', ref: '圖8-1 ＋ 圖9-1 ＋ 圖10-1 重繪', slide: 'decks/codex-100-cases.html#slide-6' },
+    { book: 'AI-03', file: 'assets/svg/codex-fig-06-plugins-skill-mcp.svg', code: 'AI-03 · FIG 06', title: '插件・Skill・MCP 三層生態 × 雙瀏覽器安全分流', ref: '圖11-1 ＋ Ch20 雙瀏覽器圖', slide: 'decks/codex-100-cases.html#slide-7' },
+    { book: 'AI-03', file: 'assets/svg/codex-fig-07-knowledge-skill-anatomy.svg', code: 'AI-03 · FIG 07', title: 'Obsidian 知識庫後臺 × SKILL.md 漸進式加載剖析', ref: '圖21-1 ＋ 圖23-1/23-2/23-3 重繪', slide: 'decks/codex-100-cases.html#slide-12' },
+    { book: 'AI-03', file: 'assets/svg/codex-fig-08-pro-dev-triggers.svg', code: 'AI-03 · FIG 08', title: '接活開發閉環 × 測試驅動 × GitHub @codex & Triggers', ref: 'Ch24–25 開發流程整理', slide: 'decks/codex-100-cases.html#slide-14' },
     { book: 'AI-02', file: 'assets/svg/token-fig-01-energy-chain.svg', code: 'AI-02 · FIG 01', title: '能源→Token→智能價值鏈 × 三個 Token 本質對照', ref: '前言 圖0-1 ＋ 表0-1 重繪', slide: 'decks/understand-token.html#slide-1' },
     { book: 'AI-02', file: 'assets/svg/token-fig-02-book-architecture.svg', code: 'AI-02 · FIG 02', title: '《一本書讀懂Token》全書 9 章五階段邏輯骨架圖', ref: '全書邏輯總覽', slide: 'decks/understand-token.html#slide-2' },
     { book: 'AI-02', file: 'assets/svg/token-fig-03-bpe-multimodal.svg', code: 'AI-02 · FIG 03', title: 'BPE 分詞實例 × 多模態消耗量級 × 自迴歸接龍', ref: '第 2 章 圖2-1 ＋ 圖2-2 重繪', slide: 'decks/understand-token.html#slide-4' },
@@ -238,7 +246,7 @@
               <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
                 <span class="pill pill-blue">${b.slidesCount} 頁麥肯錫簡報</span>
                 <span class="pill pill-gold">${b.svgCount} 張原創重繪 SVG</span>
-                <span class="pill pill-green">${b.promptsCount} 組即用提示詞</span>
+                ${b.promptsCount > 0 ? `<span class="pill pill-green">${b.promptsCount} 組即用提示詞</span>` : ''}
               </div>
             </div>
             <div class="book-body">
@@ -252,8 +260,8 @@
               <div class="module-chips">${modsHtml}</div>
               <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px;">
                 <a class="btn btn-primary" href="${esc(b.deckUrl)}">開啟 10 分鐘麥肯錫簡報 →</a>
-                <a class="btn btn-outline" href="#prompts-section">檢索 40 組提示詞</a>
-                <a class="btn btn-outline" href="#svg-gallery">瀏覽 10 張重繪 SVG</a>
+                ${b.promptsCount > 0 ? `<a class="btn btn-outline" href="#prompts-section">檢索 ${b.promptsCount} 組提示詞</a>` : ''}
+                <a class="btn btn-outline" href="#svg-gallery" data-filter-svg="${esc(b.code)}">瀏覽 ${b.svgCount} 張重繪 SVG</a>
               </div>
             </div>
           </article>
@@ -281,14 +289,21 @@
     }).join('');
 
     bindSvgZoomTriggers(grid);
+    grid.querySelectorAll('[data-filter-svg]').forEach((a) => {
+      a.addEventListener('click', () => {
+        state.activeSvgBook = a.getAttribute('data-filter-svg') || 'all';
+        renderSvgGallery();
+      });
+    });
   }
 
-  /* ---------------- 18 Redrawn SVG Gallery ---------------- */
+  /* ---------------- 26 Redrawn SVG Gallery ---------------- */
   function renderSvgBookTabs() {
     const wrap = document.getElementById('svgBookTabs');
     if (!wrap) return;
     const tabs = [
       { id: 'all', label: `全部圖解 (${SVG_GALLERY.length})` },
+      { id: 'AI-03', label: 'AI-03 Codex實戰 (8)' },
       { id: 'AI-02', label: 'AI-02 讀懂 Token (8)' },
       { id: 'AI-01', label: 'AI-01 學習助手 (10)' },
     ];
@@ -318,7 +333,7 @@
         </div>
         <div class="svg-info">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
-            <span class="pill ${item.book === 'AI-02' ? 'pill-blue' : 'pill-navy'}">${esc(item.code)}</span>
+            <span class="pill ${item.book === 'AI-03' ? 'pill-gold' : item.book === 'AI-02' ? 'pill-blue' : 'pill-navy'}">${esc(item.code)}</span>
             <span style="font-size:11px;color:#64748B;">${esc(item.ref)}</span>
           </div>
           <div style="font-weight:800;font-size:14px;color:#051C2C;">${esc(item.title)}</div>

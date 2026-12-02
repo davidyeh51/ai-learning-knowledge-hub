@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 07 · Obsidian 知識庫後臺 × Skill 標準解剖與漸進式加載（第 21 &amp; 23 章重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">把文檔沉澱成「知識庫資料後臺」，再把重複手順封裝為「一句話 Skill」</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Half: Knowledge Base (Ch 21) -->
+  <rect x="48" y="114" width="420" height="388" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="68" y="142" font-size="14" font-weight="800" fill="#051C2C">一、知識庫＝「結構清晰的本機資料夾」（第 21 章）</text>
+  <text x="68" y="162" font-size="11.5" fill="#64748B">搭配 Obsidian 管理，讓 Codex 從「失憶助手」變「熟悉部門的老同事」</text>
+
+  <rect x="68" y="180" width="380" height="68" rx="8" fill="#E0F2FE"/>
+  <text x="84" y="204" font-size="12.5" font-weight="800" fill="#0369A1">1. 基於資料回答同事問題（案例 76）</text>
+  <text x="84" y="226" font-size="11.5" fill="#051C2C">不再翻找與口頭重講，直接查閱制度／舊案產出標準回覆</text>
+
+  <rect x="68" y="258" width="380" height="68" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="84" y="282" font-size="12.5" font-weight="800" fill="#051C2C">2. 照著優質舊方案生成新稿（案例 77）</text>
+  <text x="84" y="304" font-size="11.5" fill="#475569">複用歷史結構、口徑與文風出初稿，人專注修關鍵決策</text>
+
+  <rect x="68" y="336" width="380" height="68" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="84" y="360" font-size="12.5" font-weight="800" fill="#051C2C">3. 會議紀要與成果持續沉澱（案例 78–80）</text>
+  <text x="84" y="382" font-size="11.5" fill="#475569">每次季度總結後回寫歸檔，形成越用越懂團隊的資料複利</text>
+
+  <rect x="68" y="416" width="380" height="68" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="84" y="440" font-size="12" font-weight="800" fill="#B91C1C">⚠️ 維護鐵律：精準勝於數量（21.7 節）</text>
+  <text x="84" y="460" font-size="11.5" fill="#7F1D1D">嚴禁過期／衝突舊檔堆入汙染！定期更新、去重、標註涉密級別</text>
+
+  <!-- Right Half: Skill Anatomy & Progressive Loading (Ch 23) -->
+  <rect x="488" y="114" width="424" height="388" rx="10" fill="#051C2C"/>
+  <text x="508" y="142" font-size="14" font-weight="800" fill="#38BDF8">二、Skill 資料夾結構 × 漸進式加載（圖 23-2 &amp; 23-3）</text>
+  <text x="508" y="162" font-size="11.5" fill="#CBD5E1">滿足「重複執行＋步驟固定＋交代煩瑣」三條件，就封裝成 Skill！</text>
+
+  <!-- Folder Tree Box -->
+  <rect x="508" y="178" width="384" height="176" rx="8" fill="#0F3554" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="524" y="202" font-size="13" font-weight="800" fill="#FBBF24">📁 my-skill-folder/（Skill 本質就是一個資料夾）</text>
+  <text x="524" y="226" font-size="12" font-weight="700" fill="#FFFFFF">├── SKILL.md（必備核心說明書）</text>
+  <text x="546" y="246" font-size="11" fill="#38BDF8">• 身份頭（name ＋ description 一句話觸發條件）</text>
+  <text x="546" y="264" font-size="11" fill="#CBD5E1">• 大白話操作步驟＋驗收規範（純文字即可用，無須會寫程式）</text>
+  <text x="524" y="290" font-size="11.5" fill="#E2E8F0">├── scripts/     （選配）固定算式／確定性小腳本</text>
+  <text x="524" y="312" font-size="11.5" fill="#E2E8F0">├── references/  （選配）部門術語口徑、文風規範</text>
+  <text x="524" y="334" font-size="11.5" fill="#E2E8F0">└── assets/      （選配）PPT 母版、固定報表版式模板</text>
+
+  <!-- Progressive Loading Box -->
+  <rect x="508" y="368" width="384" height="116" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="524" y="392" font-size="13" font-weight="800" fill="#FBBF24">⚡ 為什麼 description 這一行最關鍵？（漸進式加載）</text>
+  <text x="524" y="416" font-size="11.5" fill="#E2E8F0">1. 平時僅掃描各 Skill 的 <tspan font-weight="700" fill="#38BDF8">name ＋ description</tspan>（省 Token、不混亂）</text>
+  <text x="524" y="438" font-size="11.5" fill="#E2E8F0">2. 任務匹配成功才加載完整 SKILL.md；也可用 <tspan font-weight="700" fill="#FFFFFF">@Skill名</tspan> 強制點名</text>
+  <text x="524" y="464" font-size="11.5" font-weight="700" fill="#38BDF8">🎬 案例 85 絕招：不會寫步驟？螢幕錄影示範 1 次讓 Codex 自編 Skill！</text>
+
+  <text x="48" y="526" font-size="11" fill="#94A3B8">資料來源：孫潮洋《Codex實戰100例》（2026）第 21 章 圖21-1 與第 23 章 圖23-1/23-2/23-3 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>《Codex實戰100例：寫給普通人的全案例實操》10 分鐘麥肯錫導讀簡報｜AI 學習知識庫</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/portal.css">
+  <link rel="stylesheet" href="../assets/css/deck.css">
+</head>
+<body class="deck-page">
+
+  <!-- ==================== 60 天強制輪替金鑰門禁畫面 ==================== -->
+  <div id="authGateOverlay" class="gate-overlay">
+    <div class="gate-card">
+      <div class="gate-header">
+        <div class="gate-eyebrow">AI LEARNING HUB · PROTECTED 10-MIN BRIEFING DECK</div>
+        <h1 class="gate-title">《Codex實戰100例》</h1>
+        <p class="gate-sub">請輸入有效之 60 天存取金鑰以開啟麥肯錫 10 分鐘導讀簡報</p>
+      </div>
+      <div class="gate-body">
+        <form id="gateUnlockForm" autocomplete="off">
+          <label class="form-label" for="gateKeyInput">存取金鑰（Access Key）</label>
+          <input id="gateKeyInput" type="password" class="form-input key-input" placeholder="AILR-XXXX-XXXX 或 TEAM-XXXX-XXXX" required>
+          <div id="gateErrorMsg" class="gate-error hidden"></div>
+          <button id="gateSubmitBtn" type="submit" class="btn btn-primary btn-full">驗證金鑰並開啟簡報 →</button>
+        </form>
+        <div class="gate-footer-note">
+          <a href="../index.html" style="color:#0284C7;text-decoration:none;font-weight:700;">← 返回知識庫首頁</a>
+          <span>60 天輪替保護</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 授權後 15 頁麥肯錫 10 分鐘簡報 ==================== -->
+  <div id="protectedAppRoot" class="hidden" style="display:flex;flex-direction:column;min-height:100vh;">
+
+    <header class="deck-toolbar">
+      <div class="deck-toolbar-left">
+        <a href="../index.html" class="deck-back-link">← 返回 AI 學習知識庫</a>
+        <span class="deck-doc-title">AI-03｜《Codex實戰100例：寫給普通人的全案例實操》10 分鐘麥肯錫導讀</span>
+        <span id="slideCounter" class="pill pill-gold">第 1 / 15 頁</span>
+      </div>
+      <div class="deck-toolbar-right">
+        <span id="keyRotationPill" class="rotation-pill">金鑰有效</span>
+        <button id="deckTimerBtn" type="button" class="timer-badge" title="點擊開始／暫停 10 分鐘簡報計時（每頁約 40 秒）">▶ 10分簡報 10:00</button>
+        <button id="deckTimerResetBtn" type="button" class="deck-btn" title="重設計時器">↺</button>
+        <button id="openDeckSearchBtn" type="button" class="deck-btn" title="簡報內關鍵字搜尋（快捷鍵 /）">🔍 搜尋 (/)</button>
+        <button id="openOverviewBtn" type="button" class="deck-btn" title="15 頁總覽跳頁（快捷鍵 G）">⊞ 總覽 (G)</button>
+        <button id="toggleNotesBtn" type="button" class="deck-btn deck-btn--active" title="開關三段式講稿（快捷鍵 N）">📝 講稿 (N)</button>
+        <button id="fullscreenBtn" type="button" class="deck-btn">⛶ 全螢幕</button>
+      </div>
+    </header>
+    <div class="progress-track"><div id="deckProgressFill" class="progress-fill" style="width:6.67%;"></div></div>
+
+    <main class="deck-workspace">
+      <div class="slide-stage">
+
+        <!-- ==================== SLIDE 01: COVER ==================== -->
+        <section class="slide slide--cover active"
+          data-note-conclusion="Codex 不是聊天機器人，而是能進資料夾讀檔、跑流程、交付真實成品的「AI 工程師」；學會它關鍵在拿一個真實任務邊做邊學。"
+          data-note-detail="孫潮洋《Codex實戰100例：寫給普通人的全案例實操》由電子工業出版社 2026 年 11 月出版（ISBN 9787121537431，182 千字）。書中將 AI 工具分為工作流平臺（Coze/Dify）、AI 代碼編輯器（TRAE）與通用執行智能體（Codex/Claude Code/WorkBuddy），並以「業務部門負責人完成季度工作總結（銷售/運營/客服三組小結）」貫穿 6 大部分、25 章、100 個實戰案例。"
+          data-note-transition="接下來我們看懂第 1–2 章最基礎卻最關鍵的能力邊界：什麼任務放心交給 Codex，什麼任務必須由人把關？">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 01 · EXECUTIVE COVER BRIEFING｜10 分鐘精華導讀</span>
+              <span class="archetype-tag">封面・核心主張</span>
+            </div>
+            <h1 class="action-title">《Codex實戰100例》—— 從只給建議的「聊天助手」，躍升為進資料夾交付成品的「AI 工程師」</h1>
+          </div>
+          <div class="slide-body">
+            <div class="grid-split">
+              <div class="svg-frame" style="background:#FFFFFF;">
+                <img src="../assets/svg/codex-fig-01-positioning-architecture.svg" alt="FIG 01 Codex AI 工程師定位與全書六部曲主線架構重繪圖">
+              </div>
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div class="card card--navy" style="border:1px solid rgba(255,255,255,0.18);">
+                  <h4>書籍基本資料</h4>
+                  <ul>
+                    <li><strong>作者</strong>：孫潮洋</li>
+                    <li><strong>出版</strong>：電子工業出版社（2026-11）</li>
+                    <li><strong>ISBN</strong>：9787121537431（182 千字・6 部 25 章 100 例）</li>
+                    <li><strong>主線案例</strong>：部門季度工作總結（銷售 1200 萬 / 運營 12 場 / 客服 5400 單）</li>
+                  </ul>
+                </div>
+                <div class="card" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.18);color:#E2E8F0;">
+                  <h4 style="color:#FDE68A;">本書破除的兩大迷思</h4>
+                  <p style="color:#E2E8F0;">① <strong>「功能全學會才敢用」</strong>→ 錯！先拿手邊一份季度總結練手，缺什麼再補什麼；② <strong>「只學一個工具就夠」</strong>→ 錯！造客服應用選 Coze/Dify，單純寫程式選 TRAE，跨辦公自動化交付成品就用 Codex。</p>
+                </div>
+                <div style="font-size:12px;color:#93C5FD;">
+                  ⚡ <strong>圖 1-1 實測效果</strong>：讀三份小組小結、統一格式並改稿，純手工需 <strong>一下午</strong>，交給 Codex 只需 <strong>十幾分鐘</strong>。
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例：寫給普通人的全案例實操》前言、第 1 章 圖1-1</span>
+            <span>P01 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 02: BOUNDARIES & PROJECT STRUCTURE ==================== -->
+        <section class="slide"
+          data-note-conclusion="用好 Codex 的第一條鐵律不是記按鈕，而是分清能力邊界「放心交／要把關／別指望」，並用項目綁定三層歸檔目錄。"
+          data-note-detail="第 2.1 節將 Codex 核心能力濃縮為『理解一組文件，執行有邊界的任務，產出可複核的結果』。交活前先自檢三問：手頭有無材料？目標邊界清晰？產出可複核？第 1.5–1.6 節區分「對話（臨時獨立問答）」與「項目（綁定工作目錄、全對話共享文件）」，並建議建立 01_輸入素材、02_過程稿、03_最終成果三層資料夾。"
+          data-note-transition="理解能力邊界與項目結構後，第 1.7、2.2–2.3 與第 3 章還幫新手掃平五大入口選擇、套餐挑選與 8 個必踩地雷。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 02 · CHAPTER 01–02｜能力邊界判斷與項目目錄結構</span>
+              <span class="archetype-tag">版型 3：結合論法</span>
+            </div>
+            <h2 class="action-title">交活前三問「材料・目標・可複核」：用三類紅綠燈劃清人機分工，再用項目鎖定三層目錄</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/codex-fig-02-boundary-project-structure.svg" alt="FIG 02 能力邊界三類紅綠燈與項目對話目錄分層重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例》第 1 章 1.5–1.6 節 &amp; 第 2 章 2.1 節 表2-1</span>
+            <span>P02 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 03: CH1.7, CH2.2-2.3 & CH3 SETUP & PITFALLS ==================== -->
+        <section class="slide"
+          data-note-conclusion="普通辦公人首選桌面端與 Plus 套餐測兩週即可；開工前務必避開中文空格路徑、放開全權限、不驗收就交付等 8 大新手坑。"
+          data-note-detail="第 2.2 節盤點五大入口（桌面端、命令行 CLI、網頁長任務、IDE 插件、移動端監控），數據全端互通；第 2.3 節指出套餐只影響額度與並行數，不影響聰明度——Plus 性價比最高，測試兩週再決定是否升 Pro 或 Team；第 1.7 節整理新手最常踩的 8 個坑（含表 1-5 速查清單與第 3 章安裝排錯表 3-1）。"
+          data-note-transition="環境準備妥當、踩坑清單貼在手邊後，接下來進入第 4 章與第 6 章：怎麼寫指令讓它一次做對，並用 AGENTS.md 固化長期記憶？">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 03 · CHAPTER 01.7, 02–03｜多端入口、訂閱規劃與新手 8 坑排雷</span>
+              <span class="archetype-tag">版型 6：對比矩陣型</span>
+            </div>
+            <h2 class="action-title">90% 辦公用「桌面端＋Plus 套餐」足矣：避開中文路徑與全權限放飛等新手 8 大地雷</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card">
+                <h4>📱 五大入口與訂閱策略（2.2–2.3 節）</h4>
+                <table class="mini-table">
+                  <thead>
+                    <tr>
+                      <th>使用場景</th>
+                      <th>首選入口</th>
+                      <th>備註</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>職場辦公／PPT／整理</strong></td>
+                      <td>桌面端（零門檻）</td>
+                      <td>支持 Skill、多智能體與沙箱</td>
+                    </tr>
+                    <tr>
+                      <td><strong>程式調試／自動化</strong></td>
+                      <td>本地 CLI / IDE 插件</td>
+                      <td>Win 跑 CLI 需搭配 WSL2</td>
+                    </tr>
+                    <tr>
+                      <td><strong>超長跑批／多人協作</strong></td>
+                      <td>網頁端（雲端任務）</td>
+                      <td>關電腦照跑、不佔本地算力</td>
+                    </tr>
+                    <tr>
+                      <td><strong>通勤查看／遠程微調</strong></td>
+                      <td>移動端 App</td>
+                      <td>多端歷史紀錄完全同步</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <div style="margin-top:10px;font-size:12px;color:#0369A1;background:#F0F9FF;padding:8px 10px;border-radius:6px;">
+                  <strong>訂閱鐵則（2.3 節）</strong>：貴的套餐不會讓 AI 更聰明，只給你更大額度與並行度。先用 <strong>Plus</strong> 實測兩週再決定是否升 Pro／Team。
+                </div>
+              </div>
+              <div class="card card--gold">
+                <h4>⚠️ 新手第一波必避的 8 個坑（表 1-5 速查）</h4>
+                <ul style="font-size:12.5px;line-height:1.58;">
+                  <li><strong>坑 1｜路徑含中文空格</strong> → 工作目錄名儘量全英文（如 <code>quarterly-report</code>）。</li>
+                  <li><strong>坑 2｜誤用「對話」跑多步活</strong> → 凡操作本地文件一律建「項目」。</li>
+                  <li><strong>坑 3｜一上來開「完全訪問」</strong> → 堅持最小權限，高危操作逐一審批。</li>
+                  <li><strong>坑 4｜拿正式原檔練手</strong> → 先複製副本到測試資料夾再跑流程。</li>
+                  <li><strong>坑 5｜一個對話從頭聊到尾卡死</strong> → 同項目下開新對話即可（文件共享）。</li>
+                  <li><strong>坑 6｜指令太籠統讓 AI 亂猜</strong> → 必寫材料、結構、約束與節奏。</li>
+                  <li><strong>坑 7｜沒細看大綱就點確認</strong> → 大綱是最低成本糾偏點，省下重寫！</li>
+                  <li><strong>坑 8｜不驗收直接交付</strong> → 對照指令要求逐項核實關鍵數據。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例》第 1.7 節 表1-5、第 2.2–2.3 節 與 第 3 章 安裝排錯</span>
+            <span>P03 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 04: CH4 & CH6 INSTRUCTIONS & AGENTS.MD ==================== -->
+        <section class="slide"
+          data-note-conclusion="單次任務靠「目標・材料・結構・約束・節奏」五要素一次做對；高頻規則寫進項目根目錄的 AGENTS.md，徹底根治每次新對話都失憶的痛點。"
+          data-note-detail="第 4.1 節指出最常漏掉『材料』與『節奏（先發大綱確認再寫正文）』，精簡指令應刪冗詞而非關鍵約束。第 6 章示範將個人通用偏好（3–5 條）寫入桌面端全局設定，而將部門結構、口徑、版式與禁止事項寫入項目級 AGENTS.md，兩者疊加生效且可用一句話驗收。"
+          data-note-transition="指令與記憶搞定後，進入第二部分全書核心獨家功能！首先第 5.4 與第 7 章解決團隊最擔心的資料外洩與高危誤操作問題。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 04 · CHAPTER 04 &amp; 06｜精準指令 5 要素與 AGENTS.md 記憶卡</span>
+              <span class="archetype-tag">版型 7：實戰模板型</span>
+            </div>
+            <h2 class="action-title">用「五要素填空模板」消除猜測，再用全局＋項目級「AGENTS.md」讓 Codex 永不失憶</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/codex-fig-03-instruction-agentsmd.svg" alt="FIG 03 一條好指令 5 要素與 AGENTS.md 雙層記憶重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例》第 4 章 圖4-1、第 6 章 圖6-1/6-2/6-3 與案例 6–12</span>
+            <span>P04 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 05: CH5.4 & CH7 SANDBOX & DATA SECURITY ==================== -->
+        <section class="slide"
+          data-note-conclusion="安全沙箱透過「文件・命令・網絡」三層隔離守住執行底線，但更前提的是先用「三色分級」管住自己不把密碼與機密丟上雲端。"
+          data-note-detail="第 5.4 節提出三色資料分級：綠燈（公開／已脫敏）、黃燈（先脫敏替換客戶代號再給）、紅燈（帳密、密鑰、個資、未公開財報一律禁給）。第 7.1 節剖析三層沙箱：文件隔離（改動限工作區，但默認讀取範圍較廣故涉密須提前移出）、命令隔離（刪檔部署須人批）、網絡隔離（執行期禁私自外聯，但模型推理本身仍需上傳你提交的文件）。"
+          data-note-transition="安全護欄架好後，接下來看第 8–10 章三大效率倍增器：本地與雲端怎麼切？何時該開多智能體並行？百份文件跑幾小時如何不斷線？">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 05 · CHAPTER 05.4 &amp; 07｜三色資料分級與安全沙箱三層隔離</span>
+              <span class="archetype-tag">版型 2：並列型</span>
+            </div>
+            <h2 class="action-title">防外洩先過「三色資料分級」，再靠安全沙箱「文件・命令・網絡」三道閘門守住執行邊界</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/codex-fig-04-sandbox-data-security.svg" alt="FIG 04 三色資料分級與安全沙箱三層隔離機制重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例》第 5.4 節 圖5-1 與 第 7 章 圖7-1、案例 13–16</span>
+            <span>P05 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 06: CH8-10 LOCAL/CLOUD, MULTI-AGENT & LONG TASKS ==================== -->
+        <section class="slide"
+          data-note-conclusion="合理搭配本地／雲端執行模式，對可獨立拆分的重任務啟用多智能體並行，並用「進度清單＋按批落盤」讓跨小時長任務隨時斷點續傳。"
+          data-note-detail="第 8 章釐清本地模式只代表檔案留本機、非「完全斷網」，真要求數據不出門須配本地離線模型。第 9 章介紹內置子智能體角色（default/worker/explorer），並警告小任務強開多線程反而更慢更燒額度。第 10 章示範 App 後臺線程、雲端常駐與定時任務三形態，配合進步清單逐項打勾與分批存檔，絕對禁止無人值守時開啟「完全訪問」全權限。"
+          data-note-transition="掌握裸機執行與並行調度後，第 11 章帶 Codex 突破最後一道限制：透過插件、Skill 與 MCP 連接整個外部工具生態！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 06 · CHAPTER 08–10｜運行模式、多智能體並行與無人值守長任務</span>
+              <span class="archetype-tag">版型 4：因果流程型</span>
+            </div>
+            <h2 class="action-title">只對「可獨立拆分的重活」開多智能體並行，配合「進度清單＋按批落盤」穩跑跨小時長任務</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/codex-fig-05-local-cloud-multiagent.svg" alt="FIG 05 本地與雲端選擇、多智能體並行與長時任務斷點落盤重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例》第 8–10 章 圖8-1、圖9-1、圖10-1 與案例 17–30</span>
+            <span>P06 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 07: CH11 PLUGINS, SKILL, MCP ==================== -->
+        <section class="slide"
+          data-note-conclusion="插件、Skill 與 MCP 不是三選一，而是「成品包裝 vs 流程卡 vs 外部連接」的兩層關係；網頁自動化則按「是否需登入」切換內置或 Chrome 擴展。"
+          data-note-detail="第 11.1 節用『成品包裝 vs 原材料』徹底講透三大擴展：Skill 固化重複操作步驟、MCP 打通在線文檔／數據庫／設計工具、插件（Plugins）則是把 Skill＋MCP 打包成一鍵安裝的成品。日常缺現成能力優先去插件市場找；無現成資源才自配 MCP 或寫 Skill。右半部同步整合第 20 章雙瀏覽器分流原則與 3 檔域名安全管控。"
+          data-note-transition="核心能力武裝完畢，接下來進入全書最吸睛的第三部分（第 12–18 章）：直接看 Codex 如何在內容創作與職場辦公交付各種成品！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 07 · CHAPTER 11 &amp; 20｜插件・Skill・MCP 生態 × 雙瀏覽器安全架構</span>
+              <span class="archetype-tag">版型 6：對比矩陣型</span>
+            </div>
+            <h2 class="action-title">有成品先裝「插件」，缺固定流程找「Skill」、連外部系統靠「MCP」；瀏覽器操作嚴守三檔授權</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/codex-fig-06-plugins-skill-mcp.svg" alt="FIG 06 插件、Skill、MCP 分工與雙瀏覽器安全架構重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例》第 11 章 圖11-1（案例 31–34）與 第 20 章 雙瀏覽器圖</span>
+            <span>P07 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 08: CH12-14 PPT, WEB, CHARTS ==================== -->
+        <section class="slide"
+          data-note-conclusion="圍繞季度工作總結初稿，Codex 能一鍵延伸出高品質彙報 PPT、可預覽的部門宣傳落地頁，以及帶動態互動的業務可視化圖表。"
+          data-note-detail="第 12 章利用 codex-ppt Skill（案例 35–39）實現文檔轉 PPT、字體配色定製、點哪改哪局部精修與套用公司自有母版，並給出『固化個人默認參數』、『風格入庫 references/』及『精簡文字解決圖片頁發虛』三大提速技。第 13 章一句話生成可打開的成果展示頁（案例 40–42）；第 14 章將銷售/運營/客服數據轉成動態圖表與概念拆解動畫（案例 43–47）。"
+          data-note-transition="PPT、網頁和數據圖表都一鍵產出後，如果還需要短視頻彙報片和公眾號／小紅書全套海報呢？第 15–16 章接手！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 08 · CHAPTER 12–14｜爆款交付 I：PPT、落地頁與動態可視化</span>
+              <span class="archetype-tag">版型 2：並列型</span>
+            </div>
+            <h2 class="action-title">一稿多用三連擊：從季度總結直出「公司模板 PPT＋成果展示落地頁＋動態數據圖表」</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-3">
+              <div class="card card--navy">
+                <h4>📊 一鍵高品質 PPT（Ch 12）</h4>
+                <ul>
+                  <li><strong>案例 35–39</strong>：文檔直轉簡報、點哪改哪局部精修、套用企業自有母版。</li>
+                  <li><strong>提速絕招（12.5 節）</strong>：固化 <code>codex-ppt</code> 默認頁數與輸出路徑；風格庫存入 <code>references/</code>。</li>
+                  <li><strong>防發虛解法</strong>：文字密集頁精簡字數、放大字號，必要時切換高清出圖 Skill。</li>
+                </ul>
+              </div>
+              <div class="card card--blue">
+                <h4>🌐 快速搭建落地頁（Ch 13）</h4>
+                <ul>
+                  <li><strong>案例 40–42</strong>：零代碼一句話生成單檔 HTML，雙擊瀏覽器即可檢視。</li>
+                  <li><strong>點對點修改</strong>：按「頁面感受與功能需求」快速調整文案、配色與按鈕佈局。</li>
+                  <li><strong>主線產出</strong>：把季度數據變成管理層與跨部門可直接點開看的成果展示頁。</li>
+                </ul>
+              </div>
+              <div class="card card--gold">
+                <h4>📈 動態動畫與圖表（Ch 14）</h4>
+                <ul>
+                  <li><strong>案例 43–47</strong>：把銷售營收 1200 萬、運營轉化率 4.8%、客服滿意度 96% 等枯燥表格轉為互動動態圖。</li>
+                  <li><strong>科普與概念動畫</strong>：一句話統一視覺風格，用動態演示把複雜流程講透。</li>
+                </ul>
+              </div>
+            </div>
+            <div class="callout-strip">
+              <strong>📌 視覺交付關鍵習慣（12.5 節）：</strong> 不滿意某頁時只下令「單獨重做第 X 頁」，絕對不要為了一頁瑕疵推倒重做整套簡報！
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例》第 12–14 章（案例 35–47）與 12.5 節覆盤</span>
+            <span>P08 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 09: CH15-16 SHORT VIDEO & POSTERS ==================== -->
+        <section class="slide"
+          data-note-conclusion="結合腳本分鏡自動生成與視覺風格參考鎖定，普通職場人也能用 Codex 跑通彙報短視頻與全平臺海報配圖的批量生產線。"
+          data-note-detail="第 15 章（案例 48–52）將季度總結轉成腳本、分鏡與字幕一體化的彙報短視頻，並支持批量產出口播素材與導出優化。第 16 章（案例 53–56）教導先找一張高水準參考圖讓 Codex 拆解風格再改為己用，進而批量統一出圖、直接適配公眾號封面與小紅書全套尺寸配圖，省去反覆微調版面的苦工。"
+          data-note-transition="除了做內容，當遇到日常報表統計、檔案校對或重複手動活時，第 17–18 章教你怎麼在 3 分鐘內自己造出專屬小工具！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 09 · CHAPTER 15–16｜爆款交付 II：短視頻全流程與批量海報</span>
+              <span class="archetype-tag">版型 2：並列型</span>
+            </div>
+            <h2 class="action-title">內容生產工廠：短視頻「腳本→分鏡→字幕→成片」一條龍 ＋ 參考圖鎖定全平臺統一配圖</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--navy">
+                <h4>🎬 短視頻全流程製作（Ch 15 · 案例 48–52）</h4>
+                <ul>
+                  <li><strong>一體化生成</strong>：輸入季度總結文稿 → 自動輸出結構化口播腳本、鏡頭分鏡與時間軸字幕。</li>
+                  <li><strong>批量口播素材</strong>：一次將多組選題批量改寫為 60 秒內節奏緊湊的口播詞。</li>
+                  <li><strong>成片優化導出</strong>：對接剪輯腳本與合成規則，產出可直接上會播放的季度彙報短片。</li>
+                </ul>
+              </div>
+              <div class="card card--blue">
+                <h4>🎨 海報與配圖批量產出（Ch 16 · 案例 53–56）</h4>
+                <ul>
+                  <li><strong>風格對齊心法（案例 54）</strong>：別空想描述風格——直接丟一張標竿參考圖給 Codex 複製配色與版式！</li>
+                  <li><strong>一圖多平臺適配（案例 56）</strong>：把季度戰報一次轉出公眾號首圖、長圖與小紅書多圖滑動全套配圖。</li>
+                  <li><strong>出圖避坑指南（16.5 節）</strong>：中文小字防亂碼應預留大字區或後製貼字；批量出圖先鎖色碼與比例。</li>
+                </ul>
+              </div>
+            </div>
+            <div class="callout-strip">
+              <strong>💡 為什麼要鎖定「參考圖＋品牌色碼」？</strong> 視覺產出最怕每次抽卡風格飄移；把色值、字體與版式寫死在模板參數裡，批量出圖才能像專業設計團隊！
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例》第 15–16 章（案例 48–56）與 16.5 節避坑指南</span>
+            <span>P09 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 10: CH17-18 MINI-TOOLS & CREATIVE PLAY ==================== -->
+        <section class="slide"
+          data-note-conclusion="別再用來路不明的網頁線上小工具傳公司文字！用自然語言花 3 分鐘讓 Codex 造一個單頁本地小工具，資料絕不外洩且完全貼合自己手感。"
+          data-note-detail="第 17 章定義小工具三大原則：功能單一、只給自己用、單個文件雙擊即開（不聯網保安全）。並提供零技術基礎也能迭代好工具的 5 條黃金法則：案例 59 修 Bug 寫『現在現象＋期望結果』；案例 60 加功能『一次只加一個』；案例 61 改樣式『說感受不說術語』；17.7 節『留好後悔藥（備份版本與有效提示詞）』。第 18 章更示範桌面電子寵物與手機遠程玩法（案例 62–65）。"
+          data-note-transition="看完了個人提效與創意玩法，第 19–20 章進入第四部分「自動化辦公與網頁實操」，看 Codex 怎麼一口氣搞定上百份文件與跨系統填表。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 10 · CHAPTER 17–18｜3 分鐘自制本地小工具與迭代 5 原則</span>
+              <span class="archetype-tag">版型 1：展開型</span>
+            </div>
+            <h2 class="action-title">零程式基礎 3 分鐘造本地專屬小工具：掌握「單一功能・只貼感受・一次加一項」5 鐵則</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--blue">
+                <h4>🛠️ 為什麼團隊該自造「單頁本地小工具」？（17.1–17.3）</h4>
+                <ul>
+                  <li><strong>資料完全不落地外網</strong>：算提成、驗檔名、統計字數、倒數計時全部跑在本地單一 HTML，告別免費線上網站外洩風險。</li>
+                  <li><strong>案例 57–58</strong>：3 分鐘做出字數統計器，進而為銷售、運營、客服各造一個每日高頻專屬工作台。</li>
+                  <li><strong>再往前一步（17.8 節）</strong>：把天天用的小工具釘選進系統或快捷指令，做到隨叫隨到。</li>
+                </ul>
+              </div>
+              <div class="card card--navy">
+                <h4>🔧 非技術人的小工具迭代 5 條黃金法（案例 59–61）</h4>
+                <ol style="margin:0;padding-left:18px;font-size:12.5px;line-height:1.65;">
+                  <li><strong>修 Bug 說「現象＋期望」</strong>：別猜原因，直接告訴它「點按鈕沒反應，我期望點擊後複製到剪貼簿」。</li>
+                  <li><strong>加功能「一次只加一個」</strong>：同時提五個改動極易改壞舊功能，小步快跑最穩。</li>
+                  <li><strong>改樣式「說感受不說術語」</strong>：說「字太擠、希望像報告一樣清爽留白」，勝過亂講 CSS。</li>
+                  <li><strong>永遠留好「後悔藥」（17.7 節）</strong>：每版改對就留備份檔與那句成功的提示詞。</li>
+                  <li><strong>創意延伸（Ch 18）</strong>：學會邏輯後也能做出桌面電子寵物、手機遠程控制等趣味應用。</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例》第 17 章（案例 57–61）與 第 18 章（案例 62–65）</span>
+            <span>P10 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 11: CH19-20 BATCH FILES & BROWSER AUTOMATION ==================== -->
+        <section class="slide"
+          data-note-conclusion="面對成百上千份零散報表與需要重複複製貼上的網頁表單，Codex 透過本地批處理腳本與「內置／Chrome 擴展」雙瀏覽器徹底代勞重複勞動。"
+          data-note-detail="第 19 章（案例 66–69）示範批量改名、格式轉換、多份 Excel 自動合併總表，並在最後彙總全員分項小結為部門總報告（強調涉密批處理前必先備份）。第 20 章（案例 70–73）示範網頁抓取去重歸檔與自動填表，並堅持安全紅線：抓公開資訊用乾淨隔離的內置瀏覽器；登入內部後臺才借用 Chrome 擴展，且提交關鍵操作前必須先暫停等人工點「確認」。"
+          data-note-transition="每次處理完這麼多報表與資料，怎麼讓這些寶貴經驗不會散落各處？第 21–22 章教你用 Obsidian 打造 Codex 專屬團隊知識庫！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 11 · CHAPTER 19–20｜文件批處理與瀏覽器自動化實戰</span>
+              <span class="archetype-tag">版型 6：對比矩陣型</span>
+            </div>
+            <h2 class="action-title">消滅「複製貼上」重複體力活：百份文件與 Excel 一鍵合併總表，網頁填表嚴守確認紅線</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card">
+                <h4>📂 文件與 Excel 批量自動化（Ch 19 · 案例 66–69）</h4>
+                <table class="mini-table">
+                  <thead>
+                    <tr>
+                      <th>高頻痛點</th>
+                      <th>Codex 批處理方案</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>檔案命名混亂／格式不一</strong></td>
+                      <td>案例 66：寫清規則一次完成數百份改名、分類與轉檔</td>
+                    </tr>
+                    <tr>
+                      <td><strong>各部門交來幾十張 Excel</strong></td>
+                      <td>案例 67：自動對齊欄位、過濾空行並彙總成一張總表</td>
+                    </tr>
+                    <tr>
+                      <td><strong>批處理中途遇壞檔卡住</strong></td>
+                      <td>案例 68：跳過異常檔並另存異常清單，完成後逐一覆核</td>
+                    </tr>
+                    <tr>
+                      <td><strong>全員彙報整合成總報告</strong></td>
+                      <td>案例 69：彙總各崗位分項總結，自動對齊口徑產出總報告</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <div style="margin-top:8px;font-size:12px;color:#B45309;">⚠️ <strong>19.4 安全鐵律</strong>：執行任何批量改名／覆蓋前，務必先將原資料夾複製備份一份！</div>
+              </div>
+              <div class="card card--navy">
+                <h4>🤖 瀏覽器自動化四道安全底線（Ch 20 · 案例 70–73）</h4>
+                <ul>
+                  <li><strong>分流明確</strong>：免登入抓公開榜單／名篇 → <strong>內置瀏覽器</strong>（不碰帳號）；需登入公司後臺填表 → <strong>Chrome 擴展</strong>。</li>
+                  <li><strong>規則寫死防止亂填（案例 71）</strong>：明確指定「唯一去重鍵、空值處理、無法抓取跳過且不準編造數據」。</li>
+                  <li><strong>先預覽再落手（20.3 節）</strong>：下令先抓 2 筆並回傳執行計畫，確認「對應欄位無誤」後再批量跑完。</li>
+                  <li><strong>帳號零風險紅線（20.5 節）</strong>：高頻敏感域名嚴禁用 AI 自動送出付款或不可逆核准操作。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例》第 19–20 章（案例 66–73）與 19.4 / 20.5 安全原則</span>
+            <span>P11 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 12: CH21-22 KNOWLEDGE BASE & CONTENT PIPELINE ==================== -->
+        <section class="slide"
+          data-note-conclusion="知識庫不是高深軟體，就是一個「結構清晰、供 Codex 長期讀取的本地資料夾（搭配 Obsidian）」；僅存入可信且在用的資料，才能讓新舊成果滾雪球。"
+          data-note-detail="第 21 章打破向量資料庫迷思，教導用 Obsidian 開啟管理本地知識庫資料夾（案例 74–80）：讓 Codex 替你回答同事標準提問、參照優質舊方案生成新稿、將會議紀要轉出日報並回寫沉澱。並嚴格警告『知識庫價值在精不在多』，過期與衝突檔案會汙染輸出。第 22 章（案例 81–83）展示結合知識庫建立熱點蒐集與多平臺內容生產線。"
+          data-note-transition="資料後臺沉澱好了，下一步也是本書非技術人最能拉開 10 倍差距的絕招——第 23 章把重複工作流徹底封裝成專屬 Skill！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 12 · CHAPTER 21–22｜Obsidian 團隊知識庫與內容生產線</span>
+              <span class="archetype-tag">版型 3：結合論法</span>
+            </div>
+            <h2 class="action-title">把檔案整理成 Obsidian「知識庫資料後臺」：替你答同事提問、照舊案生新稿，嚴防舊檔汙染</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-split">
+              <div class="svg-frame">
+                <img src="../assets/svg/codex-fig-07-knowledge-skill-anatomy.svg" alt="FIG 07 Obsidian 知識庫架構與 Skill 標準解剖重繪圖">
+              </div>
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div class="card card--blue">
+                  <h4>📚 知識庫讓 Codex 升級「資深老同事」</h4>
+                  <ul>
+                    <li><strong>案例 74–75</strong>：用 Obsidian 視覺化瀏覽與建立「制度／舊案／會議紀要／成果庫」清晰目錄。</li>
+                    <li><strong>案例 76–78</strong>：秒答同事流程詢問、複用歷史結構出新方案、會後紀要順手出日報。</li>
+                    <li><strong>案例 79–80</strong>：定期更新、去重、清理過期檔案並標註涉密分級；三組總結自動回存。</li>
+                  </ul>
+                </div>
+                <div class="card card--gold">
+                  <h4>📰 上內容生產線（Ch 22 · 案例 81–83）</h4>
+                  <p style="margin:0;font-size:12.5px;color:#78350F;">結合知識庫口徑＋外部熱點蒐集，自動產出選題清單、一稿多發適配多平臺，並透過反覆去 AI 味與風格微調守住內容原創度。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例》第 21–22 章（案例 74–83）與 圖21-1</span>
+            <span>P12 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 13: CH23 SKILL ENCAPSULATION ==================== -->
+        <section class="slide"
+          data-note-conclusion="把「重複執行・步驟固定・交代煩瑣」的工作流封裝為專屬 Skill，不必會寫程式，寫好 SKILL.md 或錄屏演示 1 次即可實現「一句話一鍵完成季度總結」。"
+          data-note-detail="第 23 章徹底拆解 Skill 資料夾（見上頁 FIG 07 右側）：核心是 SKILL.md（兩行身份資訊 name + description，加上大白話步驟與驗收規則），可選配 scripts/、references/、assets/。平時 Codex 透過『漸進式加載』只掃描所有 Skill 的 name 與 description，因此 description 寫準何時觸發最關鍵；不會寫步驟還可用案例 85『錄屏演示』讓 Codex 看完自動寫出 SKILL.md。"
+          data-note-transition="普通職場辦公到第 23 章已經全部打通，最後第 24–25 章進入第六部分程序員專區，看看寫程式與對接 GitHub 的開發全流程怎麼運作！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 13 · CHAPTER 23｜Skill 進階：一鍵封裝專屬工作流</span>
+              <span class="archetype-tag">版型 7：實戰模板型</span>
+            </div>
+            <h2 class="action-title">從「每次說 15 句」變成「@Skill 一鍵跑完」：SKILL.md 兩大要素、錄屏教學與案例 86 模板</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--navy">
+                <h4>📋 案例 86 實戰：一鍵「季度總結」Skill 標準結構</h4>
+                <div style="background:#0F3554;padding:12px;border-radius:8px;font-size:12px;color:#E2E8F0;line-height:1.65;">
+                  <div><strong style="color:#38BDF8;">name:</strong> 季度總結</div>
+                  <div><strong style="color:#FBBF24;">description:</strong> 當用戶要把銷售、運營、客服三組的季度小結整理成對比表並生成總結初稿時使用本 Skill。（★ 決定能否自動精準觸發！）</div>
+                  <hr style="border-color:rgba(255,255,255,0.12);margin:8px 0;">
+                  <div><strong>## 何時使用</strong>：每季末彙總三組回報時</div>
+                  <div><strong>## 操作步驟</strong>：1. 讀 <code>01_輸入素材</code> 三份檔 → 2. 提取核心數據製對比表 → 3. 先給大綱待確認 → 4. 依 <code>assets/</code> 模板出初稿</div>
+                  <div><strong>## 規則</strong>：數字必須取自原文禁止編造；存疑標紅待人工確認</div>
+                </div>
+              </div>
+              <div class="card card--blue">
+                <h4>🚀 非技術人封裝與管理 Skill 的 4 條捷徑</h4>
+                <ul>
+                  <li><strong>不必寫程式碼（23.1 節）</strong>：純大白話寫清楚的 <code>SKILL.md</code> 就是官方推薦形態，腳本交給 Codex 視需求代寫即可。</li>
+                  <li><strong>邊學邊拆（實操提示）</strong>：先叫 Codex 讀取一個現成優秀 Skill 的 <code>SKILL.md</code> 解說給你看，馬上學會結構。</li>
+                  <li><strong>不會寫就「錄屏演示」（案例 85）</strong>：做一次示範錄屏，讓 Codex 觀察你的點擊與操作順序自動轉寫為 Skill！</li>
+                  <li><strong>點名執行最穩妥（案例 87）</strong>：用 <code>@Skill名</code>（桌面）或 <code>$Skill名</code>（CLI）強制精準調用，避免模糊匹配出錯，並定期隨流程迭代更新。</li>
+                </ul>
+              </div>
+            </div>
+            <div class="callout-strip">
+              <strong>🔍 知識庫 vs Skill 附件的黃金分工：</strong> <strong>知識庫</strong>用來「解答問題與參考舊稿」；<strong>Skill（<code>scripts/</code>＋<code>references/</code>＋<code>assets/</code>）</strong>用來「執行固定 SOP 並產出穩定成品」。
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例》第 23 章（案例 84–87）與 圖23-1/23-2/23-3</span>
+            <span>P13 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 14: CH24-25 PROGRAMMER & GITHUB WORKFLOW ==================== -->
+        <section class="slide"
+          data-note-conclusion="在工程開發領域，Codex 顛覆傳統「代碼補全」，直接接活設計方案、寫完測試再改碼，並在 GitHub 上實現 @codex PR 審查與 Triggers Issue 自動接單。"
+          data-note-detail="第 24 章（案例 88–92）以美妝電商展示頁為例，展示「先出方案再寫碼」、「以可運行可驗證為驗收準則」、自動修 Bug 與跨文件重構。第 25 章（案例 93–100）進一步接上 GitHub：開啟 Code review 後在 PR 留言 @codex 即可產出 P0–P3 嚴重程度審查報告並一鍵自修；設定 Triggers 後新建 Issue 即自動觸發實作並開 PR；搭配先寫測試、動態維護文檔與版本里程碑快照，同時強調人類工程師必須把好最後 Merge 大關。"
+          data-note-transition="最後一頁，我們統整全書 100 例的精髓與三書聯動藍圖，列出團隊今天就能啟動的落地行動！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 14 · CHAPTER 24–25｜程序員專區：接活開發 × GitHub 自動化閉環</span>
+              <span class="archetype-tag">版型 4：因果流程型</span>
+            </div>
+            <h2 class="action-title">開發全流程接管：先寫測試再改碼 → @codex PR 分級審查 → Triggers 讓 Issue 自動變 PR</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/codex-fig-08-pro-dev-triggers.svg" alt="FIG 08 AI 工程師開發閉環：接活寫碼、測試驅動與 GitHub Triggers 重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例》第 24–25 章（案例 88–100）圖25-4、圖25-5</span>
+            <span>P14 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 15: SYNTHESIS & TEAM ACTION PLAN ==================== -->
+        <section class="slide"
+          data-note-conclusion="《Codex實戰100例》與《學習助手》、《一本書讀懂Token》正好構成完整鐵三角：先問對問題、看懂成本與幻覺，再用 Codex 把流程固化並交付真實成果。"
+          data-note-detail="全書 100 例反覆驗證同一個核心公式：人類負責『目標、材料、約束、節奏（先方案後執行）、安全分級與終審驗收』；Codex 負責『跨檔案讀取、多智能體並行、批次生成、網頁／工具製作與自動化執行』。建議團隊本週立刻執行三項行動：① 建好標準項目目錄＋AGENTS.md；② 嚴格落實三色資料分級＋沙箱保護；③ 挑選一個每月重複 2 次以上的團隊流程，錄屏或寫大白話封裝成團隊第一個共享 Skill。"
+          data-note-transition="感謝聆聽！您現在可回到首頁全域搜尋任一關鍵字，或在團隊雲端筆記區記錄您試跑第一個 Codex 案例的心得。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 15 · SYNTHESIS &amp; TEAM ACTION PLAN｜全書總結與團隊落地藍圖</span>
+              <span class="archetype-tag">版型 8：趨勢與行動收斂</span>
+            </div>
+            <h2 class="action-title">知識庫三書合體：「問對問題（AI-01）× 懂底層算力（AI-02）× 交付成品（AI-03）」團隊即刻開工</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-3">
+              <div class="card card--blue">
+                <h4>1️⃣ AI-01《學習助手》</h4>
+                <p style="font-size:12.5px;color:#334155;"><strong>解決「怎麼問才準」</strong>：掌握提問四層次、元敘事四步反思與經典思維模型，讓指令結構清晰有邏輯。</p>
+              </div>
+              <div class="card card--gold">
+                <h4>2️⃣ AI-02《讀懂 Token》</h4>
+                <p style="font-size:12.5px;color:#78350F;"><strong>解決「為何忘、怎麼省」</strong>：看懂 BPE、工作臺面、歷史稅與 3 問幻覺濾網，管好 Agent 預算與品質。</p>
+              </div>
+              <div class="card card--navy">
+                <h4>3️⃣ AI-03《Codex實戰100例》</h4>
+                <p style="font-size:12.5px;color:#E2E8F0;"><strong>解決「真正交出成品」</strong>：用 <code>AGENTS.md</code>＋沙箱＋多智能體＋知識庫＋<code>Skill</code>，把個人手藝沉澱為團隊自動化產線。</p>
+              </div>
+            </div>
+            <div class="card" style="margin-top:14px;border-left:5px solid #0284C7;">
+              <h4>🚀 個人與團隊本週立刻啟動的 3 項落地行動</h4>
+              <ol style="margin:6px 0 0;padding-left:20px;font-size:13px;line-height:1.7;">
+                <li><strong>建立第一個標準項目目錄與 <code>AGENTS.md</code></strong>：拿本週一份真實報告或小結練手，建立 <code>01_輸入素材 / 02_過程稿 / 03_最終成果</code>，寫入 4 條產出與禁止規範。</li>
+                <li><strong>發佈團隊「三色資料分級」紅線</strong>：帳密、Token 金鑰與客戶個資禁止上雲；工作區維持最小可寫權限，高風險與對外發送一律先確認大綱與成果。</li>
+                <li><strong>封裝團隊第一個共享 <code>SKILL.md</code></strong>：挑出團隊每週／每季重複執行的繁瑣彙總任務（如週報整理、會議紀要轉日報、PPT 模板輸出），寫成大白話流程卡共學複用。</li>
+              </ol>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孫潮洋《Codex實戰100例：寫給普通人的全案例實操》全書 1–25 章總結</span>
+            <span>P15 / 15 · END OF BRIEFING</span>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 3-Part McKinsey Presenter Notes Panel -->
+      <aside id="presenterNotesPanel" class="notes-panel">
+        <div class="notes-panel-title">🎤 麥肯錫逐頁三段式講稿備忘錄（按 N 開關｜建議每頁 40 秒）</div>
+        <div class="notes-grid">
+          <div class="notes-block">
+            <strong>① 本頁結論</strong>
+            <span id="noteConclusion">—</span>
+          </div>
+          <div class="notes-block">
+            <strong>② 補充說明（忠於原文）</strong>
+            <span id="noteDetail">—</span>
+          </div>
+          <div class="notes-block">
+            <strong>③ 下一頁轉場</strong>
+            <span id="noteTransition">—</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Bottom Slide Controls -->
+      <nav class="deck-nav" aria-label="投影片切換控制">
+        <button id="prevSlideBtn" type="button" class="btn btn-ghost btn-sm">← 上一頁</button>
+        <div id="slideDots" class="slide-dots"></div>
+        <button id="nextSlideBtn" type="button" class="btn btn-accent btn-sm">下一頁 →</button>
+      </nav>
+    </main>
+  </div>
+
+  <!-- Overview Grid Modal -->
+  <div id="overviewModal" class="deck-modal hidden">
+    <div class="deck-modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h3 style="margin:0;color:#051C2C;">15 頁投影片快速總覽（點擊跳轉）</h3>
+        <button id="closeOverviewBtn" type="button" class="btn btn-outline btn-sm">關閉 ✕</button>
+      </div>
+      <div id="overviewGrid" class="overview-grid"></div>
+    </div>
+  </div>
+
+  <!-- In-Deck Keyword Search Modal -->
+  <div id="deckSearchModal" class="deck-modal hidden">
+    <div class="deck-modal-box" style="max-width:660px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3 style="margin:0;color:#051C2C;">🔍 簡報內關鍵字即時搜尋</h3>
+        <button id="closeDeckSearchBtn" type="button" class="btn btn-outline btn-sm">關閉 ✕</button>
+      </div>
+      <input id="deckSearchInput" type="search" class="form-input" placeholder="輸入關鍵字（含投影片內文與講稿）：例如 AGENTS.md、沙箱、Skill、MCP、Obsidian、Triggers…">
+      <div id="deckSearchResults"></div>
+    </div>
+  </div>
+
+  <!-- SVG Zoom Modal -->
+  <div id="svgZoomModal" class="modal-backdrop hidden">
+    <div class="modal-box modal-box--svg">
+      <div class="modal-header">
+        <h3 id="svgZoomTitle">SVG 圖解放大檢視</h3>
+        <button id="closeSvgZoomBtn" type="button" class="btn btn-ghost btn-sm">關閉 ✕</button>
+      </div>
+      <div class="modal-body" style="background:#F8FAFC;text-align:center;">
+        <img id="svgZoomImg" src="" alt="" style="width:100%;height:auto;border-radius:8px;border:1px solid #CBD5E1;background:#FFFFFF;">
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../assets/js/auth-gate.js"></script>
+  <script src="../assets/js/deck.js"></script>
+</body>
+</html>

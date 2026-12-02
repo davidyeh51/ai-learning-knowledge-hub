@@ -1027,6 +1027,485 @@
         "操作層"
       ],
       "url": "decks/understand-token.html#slide-15"
+    },
+    {
+      "id": "c01",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P01",
+      "archetype": "封面・核心主張",
+      "title": "Codex 是進資料夾交付成品的「AI 工程師」，先拿真實任務練手邊做邊學",
+      "summary": "孫潮洋（電子工業出版社 2026-11，18.2 萬字，100 例）比較工作流平臺（Coze/Dify）、AI 代碼編輯器（TRAE）與通用執行智能體（Codex），並以「部門季度工作總結」主線貫穿 6 部 25 章。圖 1-1 實測從一下午縮短至十幾分鐘。",
+      "keywords": [
+        "Codex",
+        "孫潮洋",
+        "100例",
+        "AI工程師",
+        "Coze",
+        "Dify",
+        "TRAE",
+        "Claude Code",
+        "WorkBuddy",
+        "部門季度工作總結"
+      ],
+      "url": "decks/codex-100-cases.html#slide-1"
+    },
+    {
+      "id": "c02",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P02",
+      "archetype": "版型 3：結合論法",
+      "title": "交活前三問「材料・目標・可複核」：三類紅綠燈劃清邊界，項目鎖定三層目錄",
+      "summary": "第 1.5–1.6 & 2.1 節將任務分為放心交、要把關、別指望三類（表 2-1），區分單次獨立對話與綁定目錄的項目，並規範建立 01_輸入素材、02_過程稿、03_最終成果三層分層資料夾。",
+      "keywords": [
+        "能力邊界",
+        "放心交",
+        "要把關",
+        "別指望",
+        "項目",
+        "對話",
+        "目錄分層",
+        "表2-1",
+        "案例4"
+      ],
+      "url": "decks/codex-100-cases.html#slide-2"
+    },
+    {
+      "id": "c03",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P03",
+      "archetype": "版型 6：對比矩陣型",
+      "title": "90% 辦公用「桌面端＋Plus 套餐」足矣：避開中文路徑與全權限放飛等新手 8 大地雷",
+      "summary": "第 1.7、2.2–2.3 與第 3 章梳理桌面端、CLI、網頁端、IDE 插件與移動端五大入口，指出套餐只影響額度不影響智商，建議先買 Plus 測兩週，並列出新手 8 大踩坑速查表（表 1-5）。",
+      "keywords": [
+        "桌面端",
+        "CLI",
+        "網頁端",
+        "Plus套餐",
+        "五大入口",
+        "新手踩坑",
+        "表1-5",
+        "WSL2"
+      ],
+      "url": "decks/codex-100-cases.html#slide-3"
+    },
+    {
+      "id": "c04",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P04",
+      "archetype": "版型 7：實戰模板型",
+      "title": "用「五要素填空模板」消除猜測，再用全局＋項目級「AGENTS.md」讓 Codex 永不失憶",
+      "summary": "第 4 章解析好指令 5 要素（目標、材料、結構、約束、節奏＝先發大綱確認再寫正文）；第 6 章示範桌面端全局偏好與項目根目錄 AGENTS.md 雙層配置及一句話驗收法。",
+      "keywords": [
+        "AGENTS.md",
+        "五要素",
+        "目標",
+        "材料",
+        "結構",
+        "約束",
+        "節奏",
+        "記憶卡",
+        "案例6",
+        "案例11",
+        "案例12"
+      ],
+      "url": "decks/codex-100-cases.html#slide-4"
+    },
+    {
+      "id": "c05",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P05",
+      "archetype": "版型 2：並列型",
+      "title": "防外洩先過「三色資料分級」，再靠安全沙箱「文件・命令・網絡」三道閘門守住邊界",
+      "summary": "第 5.4 節提出可以給／謹慎給（先脫敏）／禁止給（帳密、Token、個資、未公開財報）三色分級；第 7 章拆解文件、命令、網絡三層隔離沙箱，提醒勿誤以為預設本地跑就不聯網。",
+      "keywords": [
+        "安全沙箱",
+        "三層隔離",
+        "三色分級",
+        "資料安全",
+        "脫敏",
+        "文件隔離",
+        "命令隔離",
+        "網絡隔離",
+        "案例13",
+        "案例14"
+      ],
+      "url": "decks/codex-100-cases.html#slide-5"
+    },
+    {
+      "id": "c06",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P06",
+      "archetype": "版型 4：因果流程型",
+      "title": "只對「可獨立拆分的重活」開多智能體並行，配合「進度清單＋按批落盤」跑長任務",
+      "summary": "第 8–10 章對比本地 CLI 與雲端任務、default/worker/explorer 子智能體並行分工規則，以及 App 後臺／雲端常駐結合進度清單.md 逐批存檔的斷點續傳做法，嚴禁無人值守開完全訪問。",
+      "keywords": [
+        "多智能體",
+        "並行協作",
+        "本地CLI",
+        "雲端任務",
+        "長時任務",
+        "無人值守",
+        "斷點續傳",
+        "進度清單",
+        "worker",
+        "explorer"
+      ],
+      "url": "decks/codex-100-cases.html#slide-6"
+    },
+    {
+      "id": "c07",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P07",
+      "archetype": "版型 6：對比矩陣型",
+      "title": "有成品先裝「插件」，缺固定流程找「Skill」、連外部系統靠「MCP」；瀏覽器嚴守三檔授權",
+      "summary": "第 11 章釐清 Skill 與 MCP 是原材料、插件是成品包裝的三層生態關係（圖 11-1）；並整合第 20 章內置瀏覽器（公開免登入）與 Chrome 擴展（需登入內部系統）分流及三檔授權原則。",
+      "keywords": [
+        "插件",
+        "Plugins",
+        "Skill",
+        "MCP",
+        "雙瀏覽器",
+        "Chrome擴展",
+        "內置瀏覽器",
+        "案例31",
+        "案例33"
+      ],
+      "url": "decks/codex-100-cases.html#slide-7"
+    },
+    {
+      "id": "c08",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P08",
+      "archetype": "版型 2：並列型",
+      "title": "一稿多用三連擊：從季度總結直出「公司模板 PPT＋成果展示落地頁＋動態數據圖表」",
+      "summary": "第 12–14 章（案例 35–47）展示 codex-ppt Skill 固化默認參數、點哪改哪精修與防發虛技巧，以及一句話生成 HTML 成果展示頁與互動數據可視化動畫。",
+      "keywords": [
+        "PPT",
+        "codex-ppt",
+        "落地頁",
+        "HTML",
+        "數據可視化",
+        "動態圖表",
+        "案例35",
+        "案例40",
+        "案例43"
+      ],
+      "url": "decks/codex-100-cases.html#slide-8"
+    },
+    {
+      "id": "c09",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P09",
+      "archetype": "版型 2：並列型",
+      "title": "內容生產工廠：短視頻「腳本→分鏡→字幕→成片」一條龍 ＋ 參考圖鎖定全平臺配圖",
+      "summary": "第 15–16 章（案例 48–56）將季度總結轉成短視頻腳本分鏡與批量口播素材，並透過標竿參考圖鎖定視覺色碼與版式，一次產出公眾號、小紅書全套統一風格配圖。",
+      "keywords": [
+        "短視頻",
+        "分鏡",
+        "字幕",
+        "口播",
+        "海報",
+        "配圖",
+        "公眾號",
+        "小紅書",
+        "參考圖",
+        "案例48",
+        "案例54"
+      ],
+      "url": "decks/codex-100-cases.html#slide-9"
+    },
+    {
+      "id": "c10",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P10",
+      "archetype": "版型 1：展開型",
+      "title": "零程式基礎 3 分鐘造本地專屬小工具：掌握「單一功能・只貼感受・一次加一項」5 鐵則",
+      "summary": "第 17–18 章（案例 57–65）倡導用單頁本地 HTML 工具取代外網工具保護資料安全，總結修 Bug 說「現象＋期望」、一次只加一個功能、改樣式說感受不說術語與留「後悔藥」備份。",
+      "keywords": [
+        "小工具",
+        "字數統計器",
+        "現象+期望",
+        "後悔藥",
+        "電子寵物",
+        "案例57",
+        "案例59",
+        "案例62"
+      ],
+      "url": "decks/codex-100-cases.html#slide-10"
+    },
+    {
+      "id": "c11",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P11",
+      "archetype": "版型 6：對比矩陣型",
+      "title": "消滅「複製貼上」體力活：百份文件與 Excel 一鍵合併總表，網頁填表嚴守確認紅線",
+      "summary": "第 19–20 章（案例 66–73）涵蓋百份檔案批量改名分類、多張 Excel 自動彙總成總表（批處理前必備份），以及網頁抓數去重歸檔與自動填表先預覽 2 筆再放行的安全規範。",
+      "keywords": [
+        "批量處理",
+        "Excel彙總",
+        "批量改名",
+        "網頁抓取",
+        "自動填表",
+        "Chrome擴展",
+        "案例66",
+        "案例67",
+        "案例71"
+      ],
+      "url": "decks/codex-100-cases.html#slide-11"
+    },
+    {
+      "id": "c12",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P12",
+      "archetype": "版型 3：結合論法",
+      "title": "把檔案整理成 Obsidian「知識庫資料後臺」：替你答同事提問、照舊案生新稿，嚴防舊檔汙染",
+      "summary": "第 21–22 章（案例 74–83）破除向量庫迷思，示範以 Obsidian 管理本地知識庫資料夾完成答疑、複用舊方案、會後紀要出日報與內容產線選題，並強調去重清理過期檔。",
+      "keywords": [
+        "Obsidian",
+        "知識庫",
+        "資料後臺",
+        "會議紀要",
+        "日報",
+        "內容生產線",
+        "去重",
+        "案例74",
+        "案例80"
+      ],
+      "url": "decks/codex-100-cases.html#slide-12"
+    },
+    {
+      "id": "c13",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P13",
+      "archetype": "版型 7：實戰模板型",
+      "title": "從「每次說 15 句」變成「@Skill 一鍵跑完」：SKILL.md 兩大要素、錄屏教學與案例 86 模板",
+      "summary": "第 23 章（案例 84–87）解剖 Skill 資料夾（SKILL.md＋scripts/references/assets）、漸進式加載與 description 觸發關鍵，並提供案例 85 錄屏示範與案例 86「一鍵生成季度總結」標準結構。",
+      "keywords": [
+        "SKILL.md",
+        "漸進式加載",
+        "description",
+        "錄屏",
+        "工作流封裝",
+        "@Skill",
+        "案例84",
+        "案例85",
+        "案例86"
+      ],
+      "url": "decks/codex-100-cases.html#slide-13"
+    },
+    {
+      "id": "c14",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P14",
+      "archetype": "版型 4：因果流程型",
+      "title": "開發全流程接管：先寫測試再改碼 → @codex PR 分級審查 → Triggers 讓 Issue 自動變 PR",
+      "summary": "第 24–25 章（案例 88–100）從接活寫碼、跨文件重構與可運行驗收，推進至 GitHub PR 留言 @codex P0–P3 審查、Triggers Issue 自動接單迭代與動態文檔里程碑歸檔。",
+      "keywords": [
+        "GitHub",
+        "@codex",
+        "PR審查",
+        "Triggers",
+        "自動化測試",
+        "TDD",
+        "里程碑",
+        "案例88",
+        "案例93",
+        "案例94",
+        "案例100"
+      ],
+      "url": "decks/codex-100-cases.html#slide-14"
+    },
+    {
+      "id": "c15",
+      "type": "slide",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "P15",
+      "archetype": "版型 8：趨勢與行動收斂",
+      "title": "知識庫三書合體：「問對問題（AI-01）× 懂底層算力（AI-02）× 交付成品（AI-03）」團隊即刻開工",
+      "summary": "總結全書 100 例貫穿架構與三書聯動鐵三角，給出個人與團隊本週啟動三步：建分層目錄與 AGENTS.md、落地三色資料分級＋沙箱、封裝第一個共享 SKILL.md。",
+      "keywords": [
+        "三書合體",
+        "行動藍圖",
+        "AGENTS.md",
+        "三色分級",
+        "SKILL.md",
+        "團隊落地"
+      ],
+      "url": "decks/codex-100-cases.html#slide-15"
+    },
+    {
+      "id": "csvg01",
+      "type": "svg",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "FIG 01",
+      "archetype": "SVG 重繪圖",
+      "title": "Codex「AI 工程師」定位 × 主線案例 6 部曲價值鏈",
+      "summary": "重繪前言三大 AI 工具分類與圖 1-1 手工 vs Codex 效率對比，並串聯 Part 1–6 全書部門季度工作總結主線。",
+      "keywords": [
+        "SVG",
+        "Codex定位",
+        "六部曲",
+        "圖1-1"
+      ],
+      "url": "decks/codex-100-cases.html#slide-1"
+    },
+    {
+      "id": "csvg02",
+      "type": "svg",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "FIG 02",
+      "archetype": "SVG 重繪圖",
+      "title": "能力邊界三類紅綠燈 × 項目對話目錄三層歸檔",
+      "summary": "重繪表 2-1 放心交／要把關／別指望判斷矩陣，與對話／項目差別及 01_輸入素材、02_過程稿、03_最終成果目錄設計。",
+      "keywords": [
+        "SVG",
+        "表2-1",
+        "能力邊界",
+        "目錄分層"
+      ],
+      "url": "decks/codex-100-cases.html#slide-2"
+    },
+    {
+      "id": "csvg03",
+      "type": "svg",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "FIG 03",
+      "archetype": "SVG 重繪圖",
+      "title": "一條高效指令 5 要素 × AGENTS.md 雙層記憶架構",
+      "summary": "重繪圖 4-1 目標/材料/結構/約束/節奏五要素與圖 6-1/6-2 全局＋項目級 AGENTS.md 四區塊標準寫法。",
+      "keywords": [
+        "SVG",
+        "圖4-1",
+        "圖6-1",
+        "五要素",
+        "AGENTS.md"
+      ],
+      "url": "decks/codex-100-cases.html#slide-4"
+    },
+    {
+      "id": "csvg04",
+      "type": "svg",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "FIG 04",
+      "archetype": "SVG 重繪圖",
+      "title": "三色資料分級紅綠燈 × 安全沙箱三層隔離機制",
+      "summary": "重繪圖 5-1 可以給／謹慎給／禁止給三色分級，與圖 7-1 文件／命令／網絡三層沙箱防護邊界。",
+      "keywords": [
+        "SVG",
+        "圖5-1",
+        "圖7-1",
+        "安全沙箱",
+        "三色分級"
+      ],
+      "url": "decks/codex-100-cases.html#slide-5"
+    },
+    {
+      "id": "csvg05",
+      "type": "svg",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "FIG 05",
+      "archetype": "SVG 重繪圖",
+      "title": "本地 vs 雲端決策 × 多智能體並行 × 斷點落盤",
+      "summary": "重繪圖 8-1 本地/雲端決策、圖 9-1 default/worker/explorer 多智能體並行與第 10 章進度清單.md 斷點落盤機制。",
+      "keywords": [
+        "SVG",
+        "圖8-1",
+        "圖9-1",
+        "多智能體",
+        "斷點續傳"
+      ],
+      "url": "decks/codex-100-cases.html#slide-6"
+    },
+    {
+      "id": "csvg06",
+      "type": "svg",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "FIG 06",
+      "archetype": "SVG 重繪圖",
+      "title": "插件・Skill・MCP 三層生態 × 雙瀏覽器安全分流",
+      "summary": "重繪圖 11-1 插件成品包＝Skill＋MCP＋連接器，與第 20 章內置瀏覽器／Chrome 擴展分流及三檔授權原則。",
+      "keywords": [
+        "SVG",
+        "圖11-1",
+        "插件",
+        "Skill",
+        "MCP",
+        "雙瀏覽器"
+      ],
+      "url": "decks/codex-100-cases.html#slide-7"
+    },
+    {
+      "id": "csvg07",
+      "type": "svg",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "FIG 07",
+      "archetype": "SVG 重繪圖",
+      "title": "Obsidian 知識庫後臺 × SKILL.md 漸進式加載剖析",
+      "summary": "重繪圖 21-1 Obsidian 知識庫三能力與去重原則，及圖 23-2/23-3 SKILL.md 身份頭與 scripts/references/assets 資料夾解剖。",
+      "keywords": [
+        "SVG",
+        "圖21-1",
+        "圖23-2",
+        "Obsidian",
+        "SKILL.md",
+        "漸進式加載"
+      ],
+      "url": "decks/codex-100-cases.html#slide-12"
+    },
+    {
+      "id": "csvg08",
+      "type": "svg",
+      "bookCode": "AI-03",
+      "bookTitle": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "page": "FIG 08",
+      "archetype": "SVG 重繪圖",
+      "title": "接活開發閉環 × 測試驅動 × GitHub @codex & Triggers",
+      "summary": "整合第 24–25 章接活寫碼、先寫測試、PR @codex P0–P3 分級審查、Triggers Issue 自動接單與最後一道 Merge 人工關。",
+      "keywords": [
+        "SVG",
+        "@codex",
+        "Triggers",
+        "GitHub",
+        "自動化測試",
+        "三書聯動"
+      ],
+      "url": "decks/codex-100-cases.html#slide-14"
     }
   ]
 }

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 08 · AI 工程師開發閉環：接活寫碼 × 測試驅動 × GitHub @codex &amp; Triggers（第 24–25 章重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">寫代碼不是「補全」而是「接活」：從先寫測試到 GitHub Issue 自動迭代交付</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- 4-Step Pipeline -->
+  <!-- Step 1 -->
+  <rect x="48" y="120" width="204" height="220" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="48" y="120" width="204" height="36" rx="8" fill="#051C2C"/>
+  <text x="150" y="143" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">1. 接活式開發（Ch 24）</text>
+  <text x="64" y="182" font-size="12" font-weight="700" fill="#0284C7">不是逐行補全，是整包交付</text>
+  <text x="64" y="208" font-size="11.5" fill="#334155">• 照五要素寫清業務需求</text>
+  <text x="64" y="230" font-size="11.5" fill="#334155">• 複雜功能先出技術方案確認</text>
+  <text x="64" y="252" font-size="11.5" fill="#334155">• 沙箱內實跑除錯並自檢</text>
+  <text x="64" y="284" font-size="11.5" font-weight="700" fill="#051C2C">驗收準則（案例 90）：</text>
+  <text x="64" y="304" font-size="11.5" font-weight="700" fill="#047857">以「可運行・可驗證」為準！</text>
+
+  <polygon points="256,225 270,225 270,219 280,228 270,237 270,231 256,231" fill="#0284C7"/>
+
+  <!-- Step 2 -->
+  <rect x="284" y="120" width="204" height="220" rx="10" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5"/>
+  <rect x="284" y="120" width="204" height="36" rx="8" fill="#0284C7"/>
+  <text x="386" y="143" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">2. 測試驅動防歪（Ch 25）</text>
+  <text x="300" y="182" font-size="12" font-weight="700" fill="#0369A1">先寫測試用例，再改代碼</text>
+  <text x="300" y="208" font-size="11.5" fill="#334155">• 案例 95：全自動搭建測試體系</text>
+  <text x="300" y="230" font-size="11.5" fill="#334155">• 案例 96：先定輸入與預期結果</text>
+  <text x="300" y="252" font-size="11.5" fill="#334155">• 案例 97：報紅直接讓 AI 自修</text>
+  <text x="300" y="284" font-size="11.5" font-weight="700" fill="#051C2C">核心價值：</text>
+  <text x="300" y="304" font-size="11.5" fill="#0369A1">把文字驗收變自動化守護網</text>
+
+  <polygon points="492,225 506,225 506,219 516,228 506,237 506,231 492,231" fill="#0284C7"/>
+
+  <!-- Step 3 -->
+  <rect x="520" y="120" width="196" height="220" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="520" y="120" width="196" height="36" rx="8" fill="#D97706"/>
+  <text x="618" y="143" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">3. @codex 審查員</text>
+  <text x="536" y="182" font-size="12" font-weight="700" fill="#92400E">GitHub PR 隨叫隨到</text>
+  <text x="536" y="208" font-size="11.5" fill="#78350F">• 留言 @codex 逐行批註</text>
+  <text x="536" y="230" font-size="11.5" fill="#78350F">• 嚴重程度分級：P0 ＞ P1 ＞ P2</text>
+  <text x="536" y="252" font-size="11.5" fill="#78350F">• AGENTS.md 寫入審查紅線</text>
+  <text x="536" y="284" font-size="11.5" font-weight="700" fill="#B45309">閉環修復：</text>
+  <text x="536" y="304" font-size="11.5" fill="#78350F">PR 評論區一句話自動修好重推</text>
+
+  <polygon points="720,225 734,225 734,219 744,228 734,237 734,231 720,231" fill="#0284C7"/>
+
+  <!-- Step 4 -->
+  <rect x="748" y="120" width="164" height="220" rx="10" fill="#051C2C"/>
+  <rect x="748" y="120" width="164" height="36" rx="8" fill="#0284C7"/>
+  <text x="830" y="143" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">4. Triggers 自動接單</text>
+  <text x="762" y="182" font-size="12" font-weight="700" fill="#38BDF8">事件驅動無人開發</text>
+  <text x="762" y="208" font-size="11.5" fill="#E2E8F0">• 新建 GitHub Issue</text>
+  <text x="762" y="230" font-size="11.5" fill="#E2E8F0">• 自動分析實作開 PR</text>
+  <text x="762" y="252" font-size="11.5" fill="#E2E8F0">• 同步更新項目文檔</text>
+  <text x="762" y="284" font-size="11.5" font-weight="700" fill="#FBBF24">案例 98–100：</text>
+  <text x="762" y="304" font-size="11.5" fill="#CBD5E1">文檔動態迭代＋里程碑快照</text>
+
+  <!-- Bottom Strip: Human Final Gate -->
+  <rect x="48" y="362" width="864" height="134" rx="10" fill="#F8FAFC" stroke="#051C2C" stroke-width="1.5"/>
+  <text x="68" y="392" font-size="14" font-weight="800" fill="#051C2C">🛡️ 團隊導入最關鍵的「最後一道關」（25.4 節）：自動化越強，人類驗收越不可省！</text>
+  <text x="68" y="420" font-size="12.5" fill="#334155">1. <tspan font-weight="700" fill="#051C2C">把好合併關</tspan>：Triggers 開出來的 PR 仍由工程負責人或業務負責人人工審查再 Merge 至 main。</text>
+  <text x="68" y="446" font-size="12.5" fill="#334155">2. <tspan font-weight="700" fill="#051C2C">重構與跨文件改造</tspan>：涉及多檔案修改前先備份快照（案例 91/100），改完立刻跑全套相容性與邏輯自查。</text>
+  <text x="68" y="472" font-size="12.5" font-weight="700" fill="#0284C7">3. 三書聯動定位：AI-01（學提問框架）＋ AI-02（懂 Token 成本）＋ AI-03（Codex 100 例落地交付成果）＝ 完整團隊實戰體系！</text>
+
+  <text x="48" y="526" font-size="11" fill="#94A3B8">資料來源：孫潮洋《Codex實戰100例》（2026）第 24–25 章 案例88–100 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

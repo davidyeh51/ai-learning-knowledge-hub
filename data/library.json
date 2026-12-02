@@ -2,12 +2,13 @@
   "hubTitle": "AI 學習知識庫",
   "hubSubtitle": "麥肯錫結構化 10 分鐘導讀簡報 ✕ 原書圖表重繪 SVG ✕ 全域關鍵字檢索 ✕ 60 天輪替金鑰控管",
   "audience": "個人與共學團隊專用",
-  "version": "v1.1.0",
+  "version": "v1.2.0",
   "updatedAt": "2026-12-02",
   "categories": [
     { "id": "all", "label": "全部領域" },
     { "id": "prompt-learning", "label": "AI 學習方法與提示工程" },
     { "id": "llm-foundations", "label": "AI 底層原理與 Token" },
+    { "id": "agent-practice", "label": "AI 工具實戰與自動化" },
     { "id": "leadership-agent", "label": "AI 領導力與 Agent 治理" },
     { "id": "community-notes", "label": "共學專題與課程精選" }
   ],
@@ -31,7 +32,7 @@
       "coverSvg": "assets/svg/fig-01-formula-paradigm.svg",
       "deckUrl": "decks/ai-learning-assistant.html",
       "publishedDate": "2026-12-01",
-      "coreThesis": "AI 時代的學習公式已從「高效方法＋態度」演進為「AI 提示詞驅動的高效方法＋態度」；透過提問四層次、限制條件、點名經典模型（刻意練習／SQ3R／POA／第一性原理）與「先作答後解析」檢驗，學習者無須多年訓練即可即刻調用大師級方法。",
+      "coreThesis": "AI 時代的學習公式已從「高效方法＋態度」演進為「AI 提示詞驅動的高效學習方法＋態度」；透過提問四層次、限制條件、點名經典模型（刻意練習／SQ3R／POA／第一性原理）與「先作答後解析」檢驗，學習者無須多年訓練即可即刻調用大師級方法。",
       "keyPillars": [
         "提問四層次階梯 × 通用五要素 × 元敘事四步反思",
         "四大經典思維模型（刻意練習・SQ3R・POA・第一性原理）直接寫入提示詞",
@@ -71,7 +72,7 @@
       "category": "llm-foundations",
       "categoryLabel": "AI 底層原理與 Token",
       "status": "published",
-      "badge": "最新上架",
+      "badge": "已完整上架",
       "readingTime": "10 分鐘完整簡報",
       "slidesCount": 15,
       "svgCount": 8,
@@ -110,8 +111,56 @@
     },
     {
       "id": "ai-003",
-      "slug": "ai-leadership-agent-governance",
+      "slug": "codex-100-cases-sun-chaoyang",
       "code": "AI-03",
+      "title": "《Codex實戰100例：寫給普通人的全案例實操》",
+      "subtitle": "從能力邊界、AGENTS.md、安全沙箱、多智能體並行到 Skill 封裝與 GitHub 自動化的 AI 工程師實操手冊",
+      "author": "孫潮洋｜電子工業出版社（2026-11）",
+      "sourceMeta": "ISBN 9787121537431・全書 182 千字・6 部 25 章 100 個實戰案例・8 張原書重繪 SVG",
+      "category": "agent-practice",
+      "categoryLabel": "AI 工具實戰與自動化",
+      "status": "published",
+      "badge": "最新上架",
+      "readingTime": "10 分鐘完整簡報",
+      "slidesCount": 15,
+      "svgCount": 8,
+      "promptsCount": 0,
+      "coverSvg": "assets/svg/codex-fig-01-positioning-architecture.svg",
+      "deckUrl": "decks/codex-100-cases.html",
+      "publishedDate": "2026-12-02",
+      "coreThesis": "Codex 不是只給建議的聊天機器人，而是能進資料夾讀寫檔案、執行任務並交付成品的「AI 工程師」。以「部門季度工作總結」為主線貫穿 100 例，從五要素指令與 AGENTS.md 固化記憶出發，疊加安全沙箱、多智能體、PPT／網頁／工具生成、Obsidian 知識庫與 Skill 封裝，讓個人與團隊真正把經驗沉澱為自動化產線。",
+      "keyPillars": [
+        "能力邊界三類紅綠燈（放心交／要把關／別指望）× 五要素指令與 AGENTS.md 雙層記憶",
+        "三色資料分級＋安全沙箱三層隔離 × 本地/雲端切換 × 多智能體並行與斷點落盤",
+        "插件・Skill・MCP 三層生態 × 一鍵 PPT／落地頁／短視頻／海報／3 分鐘本地小工具",
+        "百份文件與雙瀏覽器自動化 × Obsidian 團隊知識庫 × SKILL.md 封裝與 GitHub Triggers"
+      ],
+      "teamActions": [
+        {
+          "action": "為核心工作流建立「01_輸入素材／02_過程稿／03_最終成果」目錄並撰寫項目級 AGENTS.md，消除重複交代。",
+          "owner": "個人＆全體成員"
+        },
+        {
+          "action": "落實「三色資料分級＋安全沙箱最小權限」：密碼、金鑰與客戶個資禁止上雲，對外及不可逆動作必先確認大綱與成果。",
+          "owner": "團隊資安紅線"
+        },
+        {
+          "action": "挑選 1 項團隊每月重複 2 次以上的多步驟交付（如週報／季報／簡報製作），寫成 SKILL.md 並搭配 Obsidian 知識庫沉澱複用。",
+          "owner": "流程自動化升級"
+        }
+      ],
+      "modules": [
+        { "range": "P01–P04", "name": "定位邊界・入口避坑・指令與記憶", "desc": "AI 工程師定位、三類紅綠燈、新手 8 坑清單、5 要素指令與 AGENTS.md", "slide": 1 },
+        { "range": "P05–P07", "name": "安全沙箱・並行長任務・擴展生態", "desc": "三色資料分級、三層沙箱、本地/雲端、多智能體並行、插件/Skill/MCP", "slide": 5 },
+        { "range": "P08–P10", "name": "爆款交付：PPT・網頁・視頻・小工具", "desc": "PPT/落地頁/動態圖表、短視頻與海報批量產出、3 分鐘本地專屬小工具", "slide": 8 },
+        { "range": "P11–P13", "name": "批處理・雙瀏覽器・知識庫與 Skill", "desc": "Excel 合併、雙瀏覽器分流、Obsidian 知識庫、SKILL.md 漸進式加載封裝", "slide": 11 },
+        { "range": "P14–P15", "name": "GitHub 開發閉環與三書聯動行動", "desc": "接活寫碼、測試驅動、@codex 審查與 Triggers 自動接單、三書合體行動", "slide": 14 }
+      ]
+    },
+    {
+      "id": "ai-004",
+      "slug": "ai-leadership-agent-governance",
+      "code": "AI-04",
       "title": "《AI 時代領導力・人才轉型與 Agent 治理專題》",
       "subtitle": "預留擴充席位｜整合 A2.9.2 既有 5 篇深度洞見（VISTA、80/20、FDE、李宏毅三能力）",
       "author": "孫憶明・AIA 陳伶志・精誠・李宏毅・一天一AI 調查彙整",
@@ -133,9 +182,9 @@
       "modules": []
     },
     {
-      "id": "ai-004",
+      "id": "ai-005",
       "slug": "dedao-ai-learning-circle",
-      "code": "AI-04",
+      "code": "AI-05",
       "title": "《得到：AI 學習圈》實戰案例與工作流合輯",
       "subtitle": "預留擴充席位｜工作區「得到：AI學習圈」課程精華與團隊落地劇本",
       "author": "待匯入課程筆記與實戰案例",

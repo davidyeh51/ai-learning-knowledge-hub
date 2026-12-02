@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 05 · 本地 CLI vs 雲端任務 × 多智能體並行 × 長時斷點落盤（第 8–10 章重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">善用「主負責人＋子智能體並行」與「進度清單按批落盤」，安全跑完長任務</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Top: Local vs Cloud Decision (Ch 8) -->
+  <rect x="48" y="114" width="420" height="190" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="68" y="142" font-size="14" font-weight="800" fill="#051C2C">一、運行模式怎麼選：本地 CLI／桌面端 vs 雲端（圖 8-1）</text>
+  <text x="68" y="170" font-size="12" font-weight="700" fill="#0284C7">• 本地（桌面端 / CLI）</text>
+  <text x="208" y="170" font-size="11.5" fill="#334155">檔案留在本地、僅讀寫授權目錄（注意：預設仍連雲端模型）</text>
+  <text x="68" y="196" font-size="12" font-weight="700" fill="#051C2C">• 雲端任務（Cloud）</text>
+  <text x="208" y="196" font-size="11.5" fill="#334155">整體進雲端容器、關電腦照樣跑、適合跨小時與團隊協作</text>
+  <text x="68" y="222" font-size="12" font-weight="700" fill="#B91C1C">• 絕對涉密紅線</text>
+  <text x="208" y="222" font-size="11.5" fill="#7F1D1D">僅「本地 CLI ＋ 本地離線模型」才真正不出內網</text>
+  <rect x="68" y="240" width="380" height="48" rx="6" fill="#E0F2FE"/>
+  <text x="82" y="261" font-size="11.5" font-weight="800" fill="#0369A1">日常決策準則：</text>
+  <text x="82" y="279" font-size="11.5" fill="#051C2C">90% 辦公用「桌面端」足夠；超長跑批／多人協作用「雲端任務」</text>
+
+  <!-- Right Top: Single vs Multi-Agent (Ch 9) -->
+  <rect x="488" y="114" width="424" height="190" rx="10" fill="#051C2C"/>
+  <text x="508" y="142" font-size="14" font-weight="800" fill="#38BDF8">二、單智能體串行 vs 多智能體並行（圖 9-1）</text>
+  <text x="508" y="170" font-size="12" fill="#94A3B8">單智能體：A → B → C 排隊等待，且同一對話上下文越聊越混亂</text>
+  <rect x="508" y="182" width="384" height="62" rx="6" fill="#0F3554" stroke="#38BDF8"/>
+  <text x="522" y="204" font-size="12" font-weight="800" fill="#FBBF24">多智能體模式（主負責人統籌 ＋ 子成員獨立執行）：</text>
+  <text x="522" y="224" font-size="11.5" fill="#FFFFFF">① default 通用 ｜ ② worker 動手改檔 ｜ ③ explorer 唯讀查資料</text>
+  <text x="522" y="238" font-size="10.5" fill="#38BDF8">總耗時＝最慢分支，各分支上下文乾淨不汙染！</text>
+  <text x="508" y="268" font-size="11.5" font-weight="700" fill="#FBBF24">⚠️ 黃金規則：僅「可拆成彼此無依賴、體量夠大」才開並行</text>
+  <text x="508" y="287" font-size="11" fill="#CBD5E1">小任務強開多線程反而更慢、且額度按子智能體數量倍數消耗！</text>
+
+  <!-- Bottom Section: Long-running Checkpointing & Unattended Rules (Ch 10) -->
+  <text x="48" y="336" font-size="14" font-weight="800" fill="#051C2C">三、長時任務「進度清單＋按批落盤」斷點續傳架構（第 10 章重繪）</text>
+
+  <rect x="48" y="352" width="268" height="148" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="68" y="378" font-size="13" font-weight="800" fill="#0284C7">進度清單.md（防遺漏）</text>
+  <text x="68" y="404" font-size="12" fill="#047857">✓ 第 1 批（01–10）已完成</text>
+  <text x="68" y="426" font-size="12" fill="#047857">✓ 第 2 批（11–20）已完成</text>
+  <text x="68" y="448" font-size="12" font-weight="700" fill="#0284C7">▶ 第 3 批（21–30）進行中</text>
+  <text x="68" y="470" font-size="12" fill="#94A3B8">□ 第 4 批（31–40）待辦</text>
+  <text x="68" y="490" font-size="11" font-weight="700" fill="#051C2C">中斷不怕：開新對話讀清單接續！</text>
+
+  <polygon points="326,422 344,422 344,416 358,425 344,434 344,428 326,428" fill="#0284C7"/>
+
+  <rect x="364" y="352" width="268" height="148" rx="10" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="384" y="378" font-size="13" font-weight="800" fill="#0369A1">按批落盤成果（不丟進度）</text>
+  <text x="384" y="404" font-size="12" fill="#051C2C">• 要點卡片-第1批.docx（已存）</text>
+  <text x="384" y="426" font-size="12" fill="#051C2C">• 要點卡片-第2批.docx（已存）</text>
+  <text x="384" y="448" font-size="12" fill="#0284C7">• 要點卡片-第3批.docx（寫入中）</text>
+  <text x="384" y="482" font-size="11.5" font-weight="700" fill="#0369A1">每批做完即存檔，絕不全部塞記憶體</text>
+
+  <rect x="648" y="352" width="264" height="148" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="668" y="378" font-size="13" font-weight="800" fill="#B45309">無人值守 3 原則（10.1 節）</text>
+  <text x="668" y="404" font-size="11.5" fill="#78350F">1. 檔案集中放工作目錄，免跨界彈窗</text>
+  <text x="668" y="428" font-size="11.5" fill="#78350F">2. 僅開啟「工作區內可寫」權限</text>
+  <text x="668" y="452" font-size="11.5" font-weight="800" fill="#B91C1C">3. 嚴禁圖省事開啟「完全訪問」</text>
+  <text x="668" y="480" font-size="11.5" fill="#92400E">沒人盯著＋無限權限＝拆光安全網！</text>
+
+  <text x="48" y="526" font-size="11" fill="#94A3B8">資料來源：孫潮洋《Codex實戰100例》（2026）第 8–10 章 圖8-1、圖9-1、圖10-1 及斷點清單圖 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

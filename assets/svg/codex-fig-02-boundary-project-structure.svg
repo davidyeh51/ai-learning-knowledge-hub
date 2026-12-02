@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 02 · Codex 能力邊界三類紅綠燈 × 三大核心概念 × 目錄分層（第 1–2 章 表2-1 &amp; 圖1-8 重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">先辨別「放心交／要把關／別指望」，再用項目綁定分層目錄執行</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Panel: 3-Traffic-Light Capability Boundary (Table 2-1) -->
+  <text x="48" y="124" font-size="14" font-weight="800" fill="#051C2C">一、能力邊界判斷：Codex 負責執行，你負責拍板和擔責（表 2-1）</text>
+
+  <!-- Green Card -->
+  <rect x="48" y="138" width="276" height="186" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="48" y="138" width="276" height="32" rx="8" fill="#047857"/>
+  <text x="186" y="159" text-anchor="middle" font-size="13.5" font-weight="800" fill="#FFFFFF">🟢 放心交（強項執行區）</text>
+  <text x="64" y="192" font-size="12" font-weight="700" fill="#065F46">判準：材料齊・目標清・產出可複核</text>
+  <text x="64" y="218" font-size="12" fill="#064E3B">• 三份小組小結彙總成初稿</text>
+  <text x="64" y="240" font-size="12" fill="#064E3B">• 100 個文件按規則批量重命名</text>
+  <text x="64" y="262" font-size="12" fill="#064E3B">• 依據源文檔產出彙報 PPT／網頁</text>
+  <text x="64" y="284" font-size="12" fill="#064E3B">• 多張 Excel 合併為標準總表</text>
+  <text x="64" y="308" font-size="11.5" font-weight="700" fill="#047857">交活前 3 問：材料全？要求清？可複核？</text>
+
+  <!-- Yellow Card -->
+  <rect x="342" y="138" width="276" height="186" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="342" y="138" width="276" height="32" rx="8" fill="#D97706"/>
+  <text x="480" y="159" text-anchor="middle" font-size="13.5" font-weight="800" fill="#FFFFFF">🟡 要把關（高風險複核區）</text>
+  <text x="358" y="192" font-size="12" font-weight="700" fill="#92400E">判準：關鍵數據／不可逆對外動作</text>
+  <text x="358" y="218" font-size="12" fill="#78350F">• 匯報給管理層的營收與增長數字</text>
+  <text x="358" y="240" font-size="12" fill="#78350F">• 直接發送對外郵件或公開發佈</text>
+  <text x="358" y="262" font-size="12" fill="#78350F">• 刪除、覆蓋原始文件與系統部署</text>
+  <text x="358" y="284" font-size="12" fill="#78350F">• 含客戶名稱的半敏感內部資料</text>
+  <text x="358" y="308" font-size="11.5" font-weight="700" fill="#B45309">鐵律：先出草稿／清單，最後你按確認</text>
+
+  <!-- Red Card -->
+  <rect x="636" y="138" width="276" height="186" rx="10" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.5"/>
+  <rect x="636" y="138" width="276" height="32" rx="8" fill="#B91C1C"/>
+  <text x="774" y="159" text-anchor="middle" font-size="13.5" font-weight="800" fill="#FFFFFF">🔴 別指望（紅線禁用區）</text>
+  <text x="652" y="192" font-size="12" font-weight="700" fill="#991B1B">判準：沒給的資訊／主觀審美拍板</text>
+  <text x="652" y="218" font-size="12" fill="#7F1D1D">• 「競品上季真實營收」→ 必靠猜</text>
+  <text x="652" y="240" font-size="12" fill="#7F1D1D">• 替你拍板主觀視覺配色或品牌調性</text>
+  <text x="652" y="262" font-size="12" fill="#7F1D1D">• 帳號密碼／密鑰／身份證／未公開財報</text>
+  <text x="652" y="284" font-size="12" fill="#7F1D1D">• 無法驗收或涉合規紅線的決策擔責</text>
+  <text x="652" y="308" font-size="11.5" font-weight="700" fill="#B91C1C">原則：沒給素材別硬問；審美由人拍板</text>
+
+  <!-- Bottom Section: Project / Conversation / Folder Architecture -->
+  <text x="48" y="358" font-size="14" font-weight="800" fill="#051C2C">二、三大核心概念與目錄分層歸檔（1.5–1.6 節）</text>
+
+  <rect x="48" y="374" width="416" height="128" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="68" y="400" font-size="13" font-weight="800" fill="#051C2C">對話（Conversation）vs 項目（Project）</text>
+  <text x="68" y="424" font-size="12" fill="#475569">• <tspan font-weight="700" fill="#051C2C">對話</tspan>：單次臨時問答、不綁目錄，換新對話上下文即清空</text>
+  <text x="68" y="446" font-size="12" fill="#475569">• <tspan font-weight="700" fill="#0284C7">項目</tspan>：綁定專屬工作目錄，項目下所有對話共享全部檔案</text>
+  <text x="68" y="468" font-size="12" font-weight="700" fill="#0369A1">★ 技巧：對話變卡變長時，在「同項目下開新對話」→ 文件零遺失！</text>
+  <text x="68" y="490" font-size="11.5" fill="#B45309">避坑：工作目錄路徑儘量使用純英文無空格（如 quarterly-report）</text>
+
+  <rect x="484" y="374" width="428" height="128" rx="10" fill="#051C2C"/>
+  <text x="504" y="400" font-size="13" font-weight="800" fill="#38BDF8">推薦項目資料夾三層歸檔結構（案例 4）</text>
+  <rect x="504" y="414" width="122" height="72" rx="6" fill="#0F3554" stroke="#38BDF8"/>
+  <text x="565" y="438" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">01_輸入素材</text>
+  <text x="565" y="460" text-anchor="middle" font-size="11" fill="#CBD5E1">原始小結／源數據</text>
+  <text x="565" y="476" text-anchor="middle" font-size="10.5" fill="#FBBF24">禁止覆蓋刪除</text>
+
+  <rect x="637" y="414" width="122" height="72" rx="6" fill="#0F3554"/>
+  <text x="698" y="438" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">02_過程稿</text>
+  <text x="698" y="460" text-anchor="middle" font-size="11" fill="#CBD5E1">大綱／v1／v2 草稿</text>
+  <text x="698" y="476" text-anchor="middle" font-size="10.5" fill="#38BDF8">留版本便於回退</text>
+
+  <rect x="770" y="414" width="122" height="72" rx="6" fill="#0284C7"/>
+  <text x="831" y="438" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">03_最終成果</text>
+  <text x="831" y="460" text-anchor="middle" font-size="11" fill="#E0F2FE">終稿／PPT／圖表</text>
+  <text x="831" y="476" text-anchor="middle" font-size="10.5" fill="#FFFFFF">交付與知識庫歸檔</text>
+
+  <text x="48" y="526" font-size="11" fill="#94A3B8">資料來源：孫潮洋《Codex實戰100例》（2026）第 1–2 章 1.5–1.7 節、表2-1、圖5-1 ｜ 麥肯錫零雜訊重繪</text>
+</svg>
