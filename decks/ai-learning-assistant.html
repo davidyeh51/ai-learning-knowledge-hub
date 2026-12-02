@@ -13,31 +13,8 @@
 </head>
 <body class="deck-page">
 
-  <!-- ==================== 60 天強制輪替金鑰門禁畫面 ==================== -->
-  <div id="authGateOverlay" class="gate-overlay">
-    <div class="gate-card">
-      <div class="gate-header">
-        <div class="gate-eyebrow">AI LEARNING HUB · PROTECTED 10-MIN BRIEFING DECK</div>
-        <h1 class="gate-title">《學習助手：AI賦能學習詳解》</h1>
-        <p class="gate-sub">請輸入有效之 60 天存取金鑰以開啟麥肯錫 10 分鐘導讀簡報</p>
-      </div>
-      <div class="gate-body">
-        <form id="gateUnlockForm" autocomplete="off">
-          <label class="form-label" for="gateKeyInput">存取金鑰（Access Key）</label>
-          <input id="gateKeyInput" type="password" class="form-input key-input" placeholder="AILR-XXXX-XXXX 或 TEAM-XXXX-XXXX" required>
-          <div id="gateErrorMsg" class="gate-error hidden"></div>
-          <button id="gateSubmitBtn" type="submit" class="btn btn-primary btn-full">驗證金鑰並開啟簡報 →</button>
-        </form>
-        <div class="gate-footer-note">
-          <a href="../index.html" style="color:#0284C7;text-decoration:none;font-weight:700;">← 返回知識庫首頁</a>
-          <span>60 天輪替保護</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ==================== 授權後 15 頁麥肯錫 10 分鐘簡報 ==================== -->
-  <div id="protectedAppRoot" class="hidden" style="display:flex;flex-direction:column;min-height:100vh;">
+  <!-- ==================== 15 頁麥肯錫 10 分鐘簡報（免金鑰直接開啟） ==================== -->
+  <div id="protectedAppRoot" style="display:flex;flex-direction:column;min-height:100vh;">
 
     <header class="deck-toolbar">
       <div class="deck-toolbar-left">
@@ -46,7 +23,6 @@
         <span id="slideCounter" class="pill pill-gold">第 1 / 15 頁</span>
       </div>
       <div class="deck-toolbar-right">
-        <span id="keyRotationPill" class="rotation-pill">金鑰有效</span>
         <button id="deckTimerBtn" type="button" class="timer-badge" title="點擊開始／暫停 10 分鐘簡報計時（每頁約 40 秒）">▶ 10分簡報 10:00</button>
         <button id="deckTimerResetBtn" type="button" class="deck-btn" title="重設計時器">↺</button>
         <button id="openDeckSearchBtn" type="button" class="deck-btn" title="簡報內關鍵字搜尋（快捷鍵 /）">🔍 搜尋 (/)</button>

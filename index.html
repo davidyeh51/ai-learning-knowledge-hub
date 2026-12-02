@@ -12,43 +12,8 @@
 </head>
 <body>
 
-  <!-- ==================== 60 天強制輪替金鑰門禁畫面 ==================== -->
-  <div id="authGateOverlay" class="gate-overlay">
-    <div class="gate-card">
-      <div class="gate-header">
-        <div class="gate-eyebrow">AI LEARNING KNOWLEDGE HUB · 60-DAY KEY GATE</div>
-        <h1 class="gate-title">AI 學習知識庫</h1>
-        <p class="gate-sub">個人與共學團隊專用｜麥肯錫結構化導讀・原創重繪 SVG・全域檢索</p>
-      </div>
-      <div class="gate-body">
-        <div class="gate-policy-box">
-          <strong>🔐 60 天金鑰輪替安全機制</strong><br>
-          本知識庫採雲端 <strong>Salted SHA-256 雜湊驗證</strong>與 <strong>60 天強制更換週期</strong>。金鑰到期後將自動鎖定，持有有效金鑰之成員可隨時於系統內執行輪替或由管理員簽發新鑰。
-        </div>
-        <form id="gateUnlockForm" autocomplete="off">
-          <label class="form-label" for="gateKeyInput">請輸入存取金鑰（Access Key）</label>
-          <input
-            id="gateKeyInput"
-            type="password"
-            class="form-input key-input"
-            placeholder="例如：AILR-XXXX-XXXX 或 TEAM-XXXX-XXXX"
-            required
-          >
-          <div id="gateErrorMsg" class="gate-error hidden"></div>
-          <button id="gateSubmitBtn" type="submit" class="btn btn-primary btn-full">
-            驗證金鑰並進入知識庫 →
-          </button>
-        </form>
-        <div class="gate-footer-note">
-          <span>Supabase Edge Function ＋ RLS 保護</span>
-          <span>60 天強制輪替</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ==================== 授權後主知識庫內容 ==================== -->
-  <div id="protectedAppRoot" class="hidden">
+  <!-- ==================== 主知識庫內容（免金鑰直接瀏覽） ==================== -->
+  <div id="protectedAppRoot">
 
     <!-- Top Navbar -->
     <header class="topbar">
@@ -69,21 +34,10 @@
         </nav>
 
         <div class="auth-controls">
-          <span id="keyRotationPill" class="rotation-pill">金鑰驗證中…</span>
-          <button id="openRotateKeyModalBtn" type="button" class="btn btn-ghost btn-sm">更換 60 天金鑰</button>
-          <button id="openAdminKeyConsoleBtn" type="button" class="btn btn-accent btn-sm hidden">金鑰管理台</button>
-          <button id="btnLockLogout" type="button" class="btn btn-ghost btn-sm">鎖定登出</button>
+          <span class="pill pill-green">開放共學・免金鑰直接瀏覽</span>
         </div>
       </div>
     </header>
-
-    <!-- 14-Day Rotation Reminder Banner -->
-    <div id="keyRotationBanner" class="rotation-banner hidden">
-      <div class="rotation-banner-inner">
-        <span id="keyRotationBannerText"></span>
-        <button id="bannerRotateBtn" type="button" class="btn btn-primary btn-sm">立即更換 60 天新金鑰</button>
-      </div>
-    </div>
 
     <!-- Hero & Global Keyword Search -->
     <section class="hero">
@@ -251,10 +205,10 @@
     <footer class="site-footer">
       <div class="site-footer-inner">
         <div>
-          <strong style="color:#FFFFFF;">AI 學習知識庫 (ai-learning-knowledge-hub)</strong>｜麥肯錫結構化導讀 ✕ 零雜訊 SVG ✕ 全域檢索 ✕ 60 天強制輪替金鑰
+          <strong style="color:#FFFFFF;">AI 學習知識庫 (ai-learning-knowledge-hub)</strong>｜麥肯錫結構化導讀 ✕ 零雜訊 SVG ✕ 全域檢索 ✕ 團隊雲端共筆
         </div>
         <div>
-          預留擴充架構：依 <code>docs/EXPANSION.md</code> 3 步驟即可上架新書簡報（如《一本書讀懂 Token》）
+          預留擴充架構：依 <code>docs/EXPANSION.md</code> 3 步驟即可上架新書簡報（目前預留 AI-05 / AI-06 擴充席位）
         </div>
       </div>
     </footer>
@@ -269,129 +223,6 @@
       </div>
       <div class="modal-body" style="background:#F8FAFC;text-align:center;">
         <img id="svgZoomImg" src="" alt="" style="width:100%;height:auto;border-radius:8px;border:1px solid #CBD5E1;background:#FFFFFF;">
-      </div>
-    </div>
-  </div>
-
-  <!-- ==================== Modal 2: 個人 60 天金鑰輪替 ==================== -->
-  <div id="rotateKeyModal" class="modal-backdrop hidden">
-    <div class="modal-box">
-      <div class="modal-header">
-        <h3>🔄 60 天存取金鑰更換（自我輪替）</h3>
-        <button id="closeRotateKeyModalBtn" type="button" class="btn btn-ghost btn-sm">關閉 ✕</button>
-      </div>
-      <div class="modal-body">
-        <div id="rotateCurrentSummary" class="gate-policy-box"></div>
-        <form id="rotateKeyForm" style="display:flex;flex-direction:column;gap:12px;">
-          <div>
-            <label class="form-label" for="rotCurrentKey">目前使用中的金鑰（驗證身分）</label>
-            <input id="rotCurrentKey" type="password" class="form-input key-input" required placeholder="請輸入目前金鑰">
-          </div>
-          <div>
-            <div style="display:flex;justify-content:space-between;align-items:center;">
-              <label class="form-label" for="rotNewKey1">設定新金鑰（至少 8 碼，不可與舊鑰相同）</label>
-              <button id="btnGenRandomKey" type="button" class="btn btn-outline btn-sm" style="margin-bottom:6px;">自動產生高強度金鑰</button>
-            </div>
-            <input id="rotNewKey1" type="password" class="form-input key-input" required minlength="8" placeholder="新金鑰（至少 8 字元）">
-          </div>
-          <div>
-            <label class="form-label" for="rotNewKey2">再次確認新金鑰</label>
-            <input id="rotNewKey2" type="password" class="form-input key-input" required minlength="8" placeholder="請再次輸入新金鑰">
-          </div>
-          <div id="rotateKeyFeedback" class="hidden"></div>
-          <button id="rotSubmitBtn" type="submit" class="btn btn-accent">確認更換並重設 60 天效期</button>
-        </form>
-      </div>
-    </div>
-  </div>
-
-  <!-- ==================== Modal 3: 管理員 60 天金鑰管理台 ==================== -->
-  <div id="adminKeyModal" class="modal-backdrop hidden">
-    <div class="modal-box modal-box--wide">
-      <div class="modal-header">
-        <h3>🛡️ 60 天金鑰管理台（OWNER / ADMIN 專屬）</h3>
-        <button id="closeAdminKeyModalBtn" type="button" class="btn btn-ghost btn-sm">關閉 ✕</button>
-      </div>
-      <div class="modal-body" style="display:flex;flex-direction:column;gap:20px;">
-
-        <div id="adminIssuedKeyBanner" class="gate-policy-box hidden" style="background:#ECFDF5;border-left-color:#047857;"></div>
-
-        <!-- Issue New 60-Day Key -->
-        <div class="panel-card" style="background:#F8FAFC;">
-          <h4 style="margin:0 0 10px;color:#051C2C;">簽發新存取金鑰（強制上限 60 天自動鎖定）</h4>
-          <form id="adminCreateKeyForm" style="display:grid;grid-template-columns:1.2fr 1fr 0.8fr 0.6fr auto;gap:10px;align-items:end;">
-            <div>
-              <label class="form-label" for="newKeyLabel">持有人／團隊標籤</label>
-              <input id="newKeyLabel" type="text" class="form-input" placeholder="例：工程研發共學組" required>
-            </div>
-            <div>
-              <label class="form-label" for="newKeyDept">部門／群組</label>
-              <input id="newKeyDept" type="text" class="form-input" value="AI 學習共學團隊">
-            </div>
-            <div>
-              <label class="form-label" for="newKeyScope">權限等級</label>
-              <select id="newKeyScope" class="form-select">
-                <option value="member">MEMBER（團隊共學）</option>
-                <option value="viewer">VIEWER（唯讀檢視）</option>
-                <option value="admin">ADMIN（金鑰管理）</option>
-              </select>
-            </div>
-            <div>
-              <label class="form-label" for="newKeyDays">效期（天）</label>
-              <input id="newKeyDays" type="number" class="form-input" min="1" max="60" value="60">
-            </div>
-            <button type="submit" class="btn btn-primary">簽發金鑰</button>
-          </form>
-        </div>
-
-        <!-- Active Keys Table -->
-        <div>
-          <h4 style="margin:0 0 8px;color:#051C2C;">所有存取金鑰與 60 天到期倒數</h4>
-          <div class="table-wrap">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>持有人／標籤</th>
-                  <th>遮罩提示</th>
-                  <th>權限</th>
-                  <th>60 天狀態</th>
-                  <th>到期日</th>
-                  <th>登入紀錄</th>
-                  <th>操作</th>
-                </tr>
-              </thead>
-              <tbody id="adminKeysTableBody"></tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- Portal Notice -->
-        <form id="adminNoticeForm" style="display:flex;gap:10px;align-items:end;flex-wrap:wrap;">
-          <div style="flex:1;min-width:260px;">
-            <label class="form-label" for="adminNoticeInput">知識庫首頁公告</label>
-            <input id="adminNoticeInput" type="text" class="form-input" placeholder="輸入公告訊息…">
-          </div>
-          <button type="submit" class="btn btn-blue">更新公告</button>
-        </form>
-
-        <!-- Audit Logs -->
-        <div>
-          <h4 style="margin:0 0 8px;color:#051C2C;">最近 20 筆資安驗證與輪替稽核日誌</h4>
-          <div class="table-wrap" style="max-height:220px;overflow-y:auto;">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>時間（台北）</th>
-                  <th>操作者</th>
-                  <th>事件代碼</th>
-                  <th>目標</th>
-                </tr>
-              </thead>
-              <tbody id="adminAuditLogBody"></tbody>
-            </table>
-          </div>
-        </div>
-
       </div>
     </div>
   </div>

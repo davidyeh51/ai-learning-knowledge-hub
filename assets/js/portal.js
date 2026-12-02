@@ -548,128 +548,6 @@
     }
   }
 
-  /* ---------------- OWNER/ADMIN 60-Day Key Management Console ---------------- */
-  async function loadAdminKeyConsole() {
-    const tbody = document.getElementById('adminKeysTableBody');
-    const logBody = document.getElementById('adminAuditLogBody');
-    const noticeInput = document.getElementById('adminNoticeInput');
-    if (!tbody) return;
-
-    tbody.innerHTML = '<tr><td colspan="7" style="color:#64748B;">載入雲端金鑰清單中…</td></tr>';
-    try {
-      const res = await Auth.apiCall({ action: 'admin_overview' });
-      if (noticeInput && res.config) noticeInput.value = res.config.portal_notice || '';
-
-      tbody.innerHTML = (res.keys || []).map((k) => {
-        const expMs = Date.parse(k.expires_at);
-        const daysLeft = Number.isFinite(expMs) ? Math.ceil((expMs - Date.now()) / 86400000) : 60;
-        const expired = k.enforce_expiry && daysLeft <= 0;
-        const statusPill = !k.enabled
-          ? '<span class="pill pill-slate">已停用／舊鑰</span>'
-          : expired
-          ? '<span class="pill" style="background:#FFF1F2;color:#BE123C;">滿 60 天鎖定</span>'
-          : daysLeft <= 14
-          ? `<span class="pill pill-gold">即將到期 (${daysLeft}天)</span>`
-          : `<span class="pill pill-green">有效 (餘 ${daysLeft} 天)</span>`;
-
-        return `
-          <tr>
-            <td><strong>${esc(k.label)}</strong>${k.is_current ? ' <span class="pill pill-blue">目前使用中</span>' : ''}<div style="font-size:11px;color:#64748B;">${esc(k.department)}</div></td>
-            <td><code>${esc(k.key_hint)}</code></td>
-            <td><span class="pill pill-navy">${esc(k.scope.toUpperCase())}</span></td>
-            <td>${statusPill}</td>
-            <td>${esc(Auth.twDate(k.expires_at))}</td>
-            <td>${k.usage_count || 0} 次<div style="font-size:10.5px;color:#64748B;">${k.last_used_at ? esc(Auth.twDate(k.last_used_at)) : '尚未登入'}</div></td>
-            <td style="white-space:nowrap;">
-              <button class="btn btn-accent btn-sm" data-admin-rotate="${esc(k.id)}">60天換發</button>
-              ${!k.is_current ? `<button class="btn btn-outline btn-sm" data-admin-toggle="${esc(k.id)}" data-next="${!k.enabled}">${k.enabled ? '停用' : '啟用'}</button>` : ''}
-              ${!k.is_current ? `<button class="btn btn-outline btn-sm" style="color:#BE123C;" data-admin-del="${esc(k.id)}">刪除</button>` : ''}
-            </td>
-          </tr>
-        `;
-      }).join('');
-
-      if (logBody) {
-        logBody.innerHTML = (res.audit_logs || []).slice(0, 20).map((l) => `
-          <tr>
-            <td style="white-space:nowrap;">${esc(Auth.twFull(l.created_at))}</td>
-            <td>${esc(l.actor_label)}</td>
-            <td><code>${esc(l.action)}</code></td>
-            <td>${esc(l.target || '—')}</td>
-          </tr>
-        `).join('');
-      }
-
-      tbody.querySelectorAll('[data-admin-rotate]').forEach((btn) => {
-        btn.addEventListener('click', async () => {
-          if (!confirm('確定立即執行 60 天金鑰換發？舊金鑰將立即失效並產生一組全新 60 天效期金鑰。')) return;
-          try {
-            const out = await Auth.apiCall({ action: 'admin_rotate_key', id: btn.getAttribute('data-admin-rotate') });
-            if (out.self_rotated && out.gate_token) {
-              Auth.setGateToken(out.gate_token);
-              if (out.rotation) Auth.rotation = out.rotation;
-              Auth.updateRotationUI();
-            }
-            showIssuedKeyResult(out.key?.label || '金鑰', out.plaintext_key, out.key?.expires_at);
-            loadAdminKeyConsole();
-          } catch (err) {
-            Auth.showToast(err.message, true);
-          }
-        });
-      });
-
-      tbody.querySelectorAll('[data-admin-toggle]').forEach((btn) => {
-        btn.addEventListener('click', async () => {
-          try {
-            await Auth.apiCall({
-              action: 'update_access_key',
-              id: btn.getAttribute('data-admin-toggle'),
-              enabled: btn.getAttribute('data-next') === 'true',
-            });
-            Auth.showToast('已更新金鑰啟用狀態。');
-            loadAdminKeyConsole();
-          } catch (err) {
-            Auth.showToast(err.message, true);
-          }
-        });
-      });
-
-      tbody.querySelectorAll('[data-admin-del]').forEach((btn) => {
-        btn.addEventListener('click', async () => {
-          if (!confirm('確定永久刪除此筆金鑰紀錄？')) return;
-          try {
-            await Auth.apiCall({ action: 'delete_access_key', id: btn.getAttribute('data-admin-del') });
-            Auth.showToast('已刪除該組金鑰紀錄。');
-            loadAdminKeyConsole();
-          } catch (err) {
-            Auth.showToast(err.message, true);
-          }
-        });
-      });
-    } catch (err) {
-      tbody.innerHTML = `<tr><td colspan="7" style="color:#BE123C;">${esc(err.message)}</td></tr>`;
-    }
-  }
-
-  function showIssuedKeyResult(label, plaintext, expiresAt) {
-    const box = document.getElementById('adminIssuedKeyBanner');
-    if (!box) return;
-    box.innerHTML = `
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
-        <div>
-          <strong>🔑 新金鑰已簽發（僅顯示一次，後端僅存 Salted SHA-256 雜湊）：</strong>
-          <div style="margin-top:4px;">對象：<strong>${esc(label)}</strong> ｜ 60 天效期至 <strong>${esc(Auth.twDate(expiresAt))}</strong></div>
-          <div style="margin-top:6px;"><code style="font-size:16px;padding:4px 10px;background:#fff;border:1.5px solid #047857;border-radius:6px;user-select:all;">${esc(plaintext)}</code></div>
-        </div>
-        <button class="btn btn-primary btn-sm" id="copyIssuedKeyBtn">複製新金鑰</button>
-      </div>
-    `;
-    box.classList.remove('hidden');
-    document.getElementById('copyIssuedKeyBtn')?.addEventListener('click', () => copyText(plaintext, '新簽發金鑰'));
-  }
-
-  window.__refreshAdminKeyConsole = loadAdminKeyConsole;
-
   /* ---------------- Event Binding ---------------- */
   function bindEvents() {
     const searchInput = document.getElementById('globalSearchInput');
@@ -728,60 +606,14 @@
     });
 
     document.getElementById('teamNoteForm')?.addEventListener('submit', submitTeamNote);
-
-    // Admin Key Console
-    document.getElementById('openAdminKeyConsoleBtn')?.addEventListener('click', () => {
-      document.getElementById('adminIssuedKeyBanner')?.classList.add('hidden');
-      document.getElementById('adminKeyModal')?.classList.remove('hidden');
-      loadAdminKeyConsole();
-    });
-    document.getElementById('closeAdminKeyModalBtn')?.addEventListener('click', () => {
-      document.getElementById('adminKeyModal')?.classList.add('hidden');
-    });
-
-    document.getElementById('adminCreateKeyForm')?.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const label = String(document.getElementById('newKeyLabel')?.value || '').trim();
-      const department = String(document.getElementById('newKeyDept')?.value || 'AI 學習共學團隊').trim();
-      const scope = String(document.getElementById('newKeyScope')?.value || 'member');
-      const expiresDays = Number(document.getElementById('newKeyDays')?.value || 60);
-      try {
-        const res = await Auth.apiCall({
-          action: 'create_access_key',
-          label,
-          department,
-          scope,
-          expires_days: expiresDays,
-        });
-        e.target.reset();
-        const daysEl = document.getElementById('newKeyDays');
-        if (daysEl) daysEl.value = '60';
-        showIssuedKeyResult(res.key.label, res.plaintext_key, res.key.expires_at);
-        Auth.showToast('已簽發全新 60 天存取金鑰！');
-        loadAdminKeyConsole();
-      } catch (err) {
-        Auth.showToast(err.message, true);
-      }
-    });
-
-    document.getElementById('adminNoticeForm')?.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const notice = String(document.getElementById('adminNoticeInput')?.value || '').trim();
-      try {
-        await Auth.apiCall({ action: 'update_portal_config', portal_notice: notice });
-        Auth.config.portal_notice = notice;
-        Auth.updateRotationUI();
-        Auth.showToast('已更新知識庫公告訊息！');
-      } catch (err) {
-        Auth.showToast(err.message, true);
-      }
-    });
   }
 
   document.addEventListener('DOMContentLoaded', () => {
     bindEvents();
     Auth.onReady(async () => {
       await loadAllData();
+    });
+    Auth.onSessionReady(async () => {
       await loadTeamNotes();
     });
     Auth.init();
