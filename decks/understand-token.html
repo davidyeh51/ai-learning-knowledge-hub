@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>《一本書讀懂Token：人人都要懂的AI使用方法》10 分鐘麥肯錫導讀簡報｜AI 學習知識庫</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/portal.css">
+  <link rel="stylesheet" href="../assets/css/deck.css">
+</head>
+<body class="deck-page">
+
+  <!-- ==================== 60 天強制輪替金鑰門禁畫面 ==================== -->
+  <div id="authGateOverlay" class="gate-overlay">
+    <div class="gate-card">
+      <div class="gate-header">
+        <div class="gate-eyebrow">AI LEARNING HUB · PROTECTED 10-MIN BRIEFING DECK</div>
+        <h1 class="gate-title">《一本書讀懂Token》</h1>
+        <p class="gate-sub">請輸入有效之 60 天存取金鑰以開啟麥肯錫 10 分鐘導讀簡報</p>
+      </div>
+      <div class="gate-body">
+        <form id="gateUnlockForm" autocomplete="off">
+          <label class="form-label" for="gateKeyInput">存取金鑰（Access Key）</label>
+          <input id="gateKeyInput" type="password" class="form-input key-input" placeholder="AILR-XXXX-XXXX 或 TEAM-XXXX-XXXX" required>
+          <div id="gateErrorMsg" class="gate-error hidden"></div>
+          <button id="gateSubmitBtn" type="submit" class="btn btn-primary btn-full">驗證金鑰並開啟簡報 →</button>
+        </form>
+        <div class="gate-footer-note">
+          <a href="../index.html" style="color:#0284C7;text-decoration:none;font-weight:700;">← 返回知識庫首頁</a>
+          <span>60 天輪替保護</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 授權後 15 頁麥肯錫 10 分鐘簡報 ==================== -->
+  <div id="protectedAppRoot" class="hidden" style="display:flex;flex-direction:column;min-height:100vh;">
+
+    <header class="deck-toolbar">
+      <div class="deck-toolbar-left">
+        <a href="../index.html" class="deck-back-link">← 返回 AI 學習知識庫</a>
+        <span class="deck-doc-title">AI-02｜《一本書讀懂Token：人人都要懂的AI使用方法》10 分鐘麥肯錫導讀</span>
+        <span id="slideCounter" class="pill pill-gold">第 1 / 15 頁</span>
+      </div>
+      <div class="deck-toolbar-right">
+        <span id="keyRotationPill" class="rotation-pill">金鑰有效</span>
+        <button id="deckTimerBtn" type="button" class="timer-badge" title="點擊開始／暫停 10 分鐘簡報計時（每頁約 40 秒）">▶ 10分簡報 10:00</button>
+        <button id="deckTimerResetBtn" type="button" class="deck-btn" title="重設計時器">↺</button>
+        <button id="openDeckSearchBtn" type="button" class="deck-btn" title="簡報內關鍵字搜尋（快捷鍵 /）">🔍 搜尋 (/)</button>
+        <button id="openOverviewBtn" type="button" class="deck-btn" title="15 頁總覽跳頁（快捷鍵 G）">⊞ 總覽 (G)</button>
+        <button id="toggleNotesBtn" type="button" class="deck-btn deck-btn--active" title="開關三段式講稿（快捷鍵 N）">📝 講稿 (N)</button>
+        <button id="fullscreenBtn" type="button" class="deck-btn">⛶ 全螢幕</button>
+      </div>
+    </header>
+    <div class="progress-track"><div id="deckProgressFill" class="progress-fill" style="width:6.67%;"></div></div>
+
+    <main class="deck-workspace">
+      <div class="slide-stage">
+
+        <!-- ==================== SLIDE 01: COVER ==================== -->
+        <section class="slide slide--cover active"
+          data-note-conclusion="Token 不只是技術計量詞，而是連結能源算力與商業智能的核心生產要素；不懂 Token，就看不懂 AI 的帳單、遺忘與幻覺。"
+          data-note-detail="王平凡《一本書讀懂Token》由電子工業出版社 2026 年 10 月出版（ISBN 9787121538018，104 千字）。前言指出 2026 年 3 月中國日均 Token 調用量破 140 萬億；黃仁勳在 2026 GTC 提出『能源→Token→智能→經濟價值』產業鏈；Stanford 2025 AI Index 顯示單價兩年降 90% 但總量增千倍，形成『越便宜越貴』悖論。"
+          data-note-transition="接下來我們用一張麥肯錫全景骨架圖，看清全書 9 章如何分五個階段打通 Token 思維。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 01 · EXECUTIVE COVER BRIEFING｜10 分鐘精華導讀</span>
+              <span class="archetype-tag">封面・核心主張</span>
+            </div>
+            <h1 class="action-title">《一本書讀懂Token》—— Token 是 AI 時代的水電煤，看懂它才能真正控費、控質與管好 Agent</h1>
+          </div>
+          <div class="slide-body">
+            <div class="grid-split">
+              <div class="svg-frame" style="background:#FFFFFF;">
+                <img src="../assets/svg/token-fig-01-energy-chain.svg" alt="FIG 01 能源→Token→智能價值鏈與三個 Token 對照重繪圖">
+              </div>
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div class="card card--navy" style="border:1px solid rgba(255,255,255,0.18);">
+                  <h4>書籍基本資料</h4>
+                  <ul>
+                    <li><strong>作者</strong>：王平凡</li>
+                    <li><strong>出版</strong>：電子工業出版社（2026-10）</li>
+                    <li><strong>ISBN</strong>：9787121538018（104 千字・前言＋9 章）</li>
+                    <li><strong>與 AI-01 互補</strong>：AI-01 教提示詞方法，本書揭示讓方法奏效的底層機制</li>
+                  </ul>
+                </div>
+                <div class="card" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.18);color:#E2E8F0;">
+                  <h4 style="color:#FDE68A;">為什麼每個人現在都必須懂 Token？</h4>
+                  <p style="color:#E2E8F0;">Token 單價兩年暴跌 90%，但日均消耗量暴增千倍——<strong>「越便宜越貴」</strong>。不論個人訂閱或團隊導入 Agent，不懂 Token 就會默默踩進帳單失控、長對話失憶與幻覺誤導三大坑。</p>
+                </div>
+                <div style="font-size:12px;color:#93C5FD;">
+                  ⚠️ <strong>先破盲點</strong>：AI 詞元（Token）≠ 區塊鏈通證 ≠ 資安身份令牌（JWT/門禁憑證），三者本質截然不同。
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token：人人都要懂的AI使用方法》前言 圖0-1、表0-1</span>
+            <span>P01 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 02: BOOK ARCHITECTURE ==================== -->
+        <section class="slide"
+          data-note-conclusion="全書 9 章以五階段遞進：從建立計量直覺、拆解分詞與思考引擎、揭開成本與選型真相，再到六大核心推論與實戰落地。"
+          data-note-detail="第 1 章破題『靜默計數器』；第 2–3 章深入 BPE 分詞、多模態、注意力與上下文工作臺面；第 4–5 章剖析計費結構、歷史稅、Agent 放大器與模型選型避坑；第 6 章是全書思維高潮，從機制推導六大 AI 鐵律；第 7–9 章轉化為提示詞改寫、Agent 控費、個人預算工具棧與五年不變原理。"
+          data-note-transition="建立全局地圖後，我們馬上進入第 1 章，看看你每天與 AI 對話時，背後那台靜默計數器究竟怎麼運轉。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 02 · FULL BOOK ARCHITECTURE｜全書架構圖</span>
+              <span class="archetype-tag">版型 3：結合論法</span>
+            </div>
+            <h2 class="action-title">全書 9 章構成「認知建立 → 底層機制 → 成本選型 → 六大推論 → 實戰未來」五階進階地圖</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/token-fig-02-book-architecture.svg" alt="FIG 02 全書 9 章五階段邏輯骨架圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token》全書目錄與各章脈絡整理</span>
+            <span>P02 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 03: CH1 SILENT COUNTER ==================== -->
+        <section class="slide"
+          data-note-conclusion="你每發出一句話，背後都有一台靜默計數器同時決定三件事：帳單成本、回覆速度與回答品質。"
+          data-note-detail="第 1 章以『手機流量（MB）』與『廚師與食材』做核心類比：Token 就像切好的標準食材塊，廚師（AI）每處理一塊都要花時間與瓦斯費。輕度用戶一天只消耗數千 Token，重度辦公或寫程式輕鬆破 2 萬 Token；且進入 Agent 時代，單次任務會自動觸發多輪呼叫，消耗呈倍數放大。"
+          data-note-transition="知道了 Token 是 AI 的計量單位，那它到底怎麼把我們的中文、英文、圖片和影片切碎的？第 2 章揭曉 BPE 分詞真相。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 03 · CHAPTER 01｜無所不在的「靜默計數器」</span>
+              <span class="archetype-tag">版型 2：並列型</span>
+            </div>
+            <h2 class="action-title">Token 是你用 AI 時的「隱形碼表」，同時鎖定成本、速度與回答效果三大指標</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-3">
+              <div class="card card--navy">
+                <h4>1. 決定成本（帳單）</h4>
+                <ul>
+                  <li>API 與高階算力全部按 Token 計費。</li>
+                  <li><strong>輸出 Token 遠比輸入貴</strong>，AI 越囉嗦你付越多。</li>
+                  <li>輕度上班族日耗數千 Token；重度開發／分析師輕鬆突破 <strong>20,000+ Token/日</strong>。</li>
+                </ul>
+              </div>
+              <div class="card card--blue">
+                <h4>2. 決定速度（延遲）</h4>
+                <ul>
+                  <li>輸入可一次並行讀取，但輸出必須「一個 Token 接一個」串行吐出。</li>
+                  <li>要求 AI 寫 3,000 字長文，等待時間與 Token 數量幾乎呈線性拉長。</li>
+                </ul>
+              </div>
+              <div class="card card--gold">
+                <h4>3. 決定效果（品質）</h4>
+                <ul>
+                  <li>上下文空間有限，塞滿無關廢話會稀釋 AI 注意力。</li>
+                  <li><strong>廚師與食材類比（圖 1-5）</strong>：食材切得乾淨精準，廚師才能端出好菜；亂塞一堆雜質只會做壞。</li>
+                </ul>
+              </div>
+            </div>
+            <div class="callout-strip">
+              <strong>💡 與手機流量（圖 1-2）的對照：</strong> 就像 4G 時代剛開始看影片才驚覺流量爆表，AI 時代從「單輪聊天」走向「多輪長文＋Agent 自動跑任務（圖 1-8）」，Token 消耗正從 KB 級躍升至 GB 級。
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token》第 1 章 圖1-1 至 圖1-8</span>
+            <span>P03 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 04: CH2 BPE & MULTIMODAL ==================== -->
+        <section class="slide"
+          data-note-conclusion="Token 絕不等於字數：大模型用 BPE 壓縮高頻詞，中文在海外模型天生較耗 Token，且圖片與影片消耗量遠超文字。"
+          data-note-detail="第 2 章展示 BPE 字節對編碼規律：『你好』2 字僅 1 Token，『I love you』10 字符僅 3 Token，但生僻詞『氫氧化鈉』4 字卻要 4–6 Token；GPT 系列千字英文約 250 Token，千漢字卻需 800–1,200 Token（國產模型如 DeepSeek 針對中文詞表優化更具優勢，文言文因字數極精簡也更省）。此外也提醒 Prompt（任務說明書）由系統設定、用戶提問、歷史對話與 AI 回覆四層組成。"
+          data-note-transition="看懂了 Token 怎麼被切分與逐顆接龍後，接下來進到第 3 章，打開大模型黑盒看它的內部 4 個處理步驟。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 04 · CHAPTER 02｜Token 的本質、分詞與多模態</span>
+              <span class="archetype-tag">版型 5：圖表數據型</span>
+            </div>
+            <h2 class="action-title">BPE 壓縮決定字數 ≠ Token 數：中英文差距達 3–4 倍，1 分鐘影片更直破萬顆 Token</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/token-fig-03-bpe-multimodal.svg" alt="FIG 03 BPE 分詞規則、多模態消耗與自迴歸生成重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token》第 2 章 圖2-1、圖2-2、2.1–2.6 節（含 SolidGoldMagikarp 故障詞與 4 層 Prompt 結構）</span>
+            <span>P04 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 05: CH3 INTERNAL PIPELINE & TEMPERATURE ==================== -->
+        <section class="slide"
+          data-note-conclusion="AI 處理文字靠「編碼→注意力→機率預測→解碼」四步驟，用溫度與 Top-P 控制創意度，本質上沒有人類的連續意識與真實感知。"
+          data-note-detail="第 3 章解析模型如何從向量計算下一個 Token 的機率分布。溫度（Temperature）決定採樣隨機性：0~0.3 穩定精準適合數學、程式碼與翻譯；0.5~0.8 平衡穩健與創意適合日常問答與寫作；1.0 以上天馬行空適合頭腦風暴。因為是流式逐字輸出，前面一旦走偏就會產生誤差累積，這也是 AI 與人腦（圖 3-2）最本質的差異。"
+          data-note-transition="理解了模型內部怎麼算之後，立刻來看看最常困擾所有人的痛點：為什麼聊太久 AI 就會開始「失憶」？">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 05 · CHAPTER 03｜大模型內部 4 步驟與採樣參數</span>
+              <span class="archetype-tag">版型 6：對比矩陣型</span>
+            </div>
+            <h2 class="action-title">AI 靠「向量編碼＋機率採樣」運作，選對溫度參數（0–1.0+）才能在精準與創意間精準控盤</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card">
+                <h4>🌡️ 溫度（Temperature）實戰設定表（原書 3.3 節）</h4>
+                <table class="mini-table">
+                  <thead>
+                    <tr>
+                      <th>溫度區間</th>
+                      <th>生成特點</th>
+                      <th>最佳適用場景</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>低（0 ~ 0.3）</strong></td>
+                      <td>穩定性強，每次答案幾乎一致</td>
+                      <td>數學計算、撰寫程式、精準翻譯、資料擷取</td>
+                    </tr>
+                    <tr>
+                      <td><strong>中（0.5 ~ 0.8）</strong></td>
+                      <td>平衡邏輯穩定與表達多樣性</td>
+                      <td>日常問答、商務郵件、文章與簡報撰寫</td>
+                    </tr>
+                    <tr>
+                      <td><strong>高（1.0 以上）</strong></td>
+                      <td>隨機性強，容易出現發散跳躍</td>
+                      <td>創意發想、故事寫作、行銷頭腦風暴</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p style="margin-top:10px;font-size:12px;color:#475569;">搭配 <strong>Top-K</strong>（僅從前 K 個高機率候選詞挑）與 <strong>Top-P</strong>（累計機率門檻），可避免怪詞亂入。</p>
+              </div>
+              <div class="card card--navy">
+                <h4>🧠 人腦 vs AI 的本質分水嶺（圖 3-2）</h4>
+                <ul>
+                  <li><strong>無真實感知</strong>：AI 沒摸過蘋果，只看過數億次「蘋果」與「紅色、甜、手機」的統計共現。</li>
+                  <li><strong>無連續意識流</strong>：兩次對話之間 AI 處於「休眠真空」，每次提問都是重新讀取全歷史並重算一次。</li>
+                  <li><strong>誤差累積效應</strong>：流式輸出無法「吞回去重講」，前一句若誤判前提，後面會邏輯嚴密地一路錯到底。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token》第 3 章 3.1–3.4 節、圖3-2 與溫度參數對照表</span>
+            <span>P05 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 06: CH3.5 CONTEXT WINDOW ==================== -->
+        <section class="slide"
+          data-note-conclusion="上下文窗口就是 AI 的「工作臺面」，容量有限且注意力計算量呈 O(n²) 平方暴增，塞滿後最早的指令就會滑落遺忘。"
+          data-note-detail="第 3.5 節用『工作臺面（圖 3-3）』精準比喻上下文窗口：檯面上裝的不只有你剛問的問題，還包含系統設定、歷史所有問答與 AI 剛吐出的回覆。窗口長度翻倍，注意力計算量會變 4 倍（O(n²)），滿了就會截斷或壓縮。因此書中給出 4 招防遺忘實戰法：換話題開新窗、定期重申設定、常備 500–1,000 字背景包、以及先讓 AI 總結再開新窗。"
+          data-note-transition="看懂了技術原理與工作臺面限制後，第 4 章直接翻開帳單——為什麼同樣問 AI，有人花幾毛錢，有人卻燒掉好幾萬？">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 06 · CHAPTER 03.5｜上下文窗口與防遺忘實戰</span>
+              <span class="archetype-tag">版型 4：因果流程型</span>
+            </div>
+            <h2 class="action-title">上下文窗口是有限的「工作臺面」：長度翻倍算力變 4 倍，善用 4 招徹底根治長對話失憶</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/token-fig-04-llm-pipeline-context.svg" alt="FIG 04 大模型內部 4 步處理與上下文工作臺面重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token》第 3 章 圖3-1、圖3-3 與 3.5 節防遺忘 4 招</span>
+            <span>P06 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 07: CH4 COST TRUTH & AGENT AMPLIFIER ==================== -->
+        <section class="slide"
+          data-note-conclusion="AI 帳單暴漲的三大元兇是：輸出比輸入貴 3–5 倍、多輪對話滾雪球式的『歷史稅』，以及 Agent 多步呼叫的 10–50 倍放大器。"
+          data-note-detail="第 4 章用數據拆解成本：輸入可以整批並行處理，輸出只能逐字串行，因此輸出單價普遍貴 3–5 倍；多輪對話每問一次都要重送整段歷史，第 10 輪累計 Token 可達第 1 輪的 20 倍（圖 4-2）；而 Agent 任務更會爬 8 級樓梯（圖 4-3），每級都帶歷史與工具回傳，讓人工一次 5,000 Token 的活膨脹成 60,000 Token！但工程端也可透過 Prompt Caching、Batch API 與模型蒸餾大幅壓降成本。"
+          data-note-transition="除了架構層面的放大效應，我們平常寫提示詞時，還有哪 5 種「無效 Token」正在偷偷吃光預算並稀釋 AI 智商？">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 07 · CHAPTER 04｜計費真相、歷史稅與 Agent 放大器</span>
+              <span class="archetype-tag">版型 5：圖表數據型</span>
+            </div>
+            <h2 class="action-title">別只看輸入單價！輸出貴 3–5 倍、歷史稅滾 20 倍、Agent 放大 10–50 倍，靠 3 機制反殺省費</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/token-fig-05-cost-snowball-agent.svg" alt="FIG 05 多輪歷史稅、Agent 放大器與三大底層省錢機制重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token》第 4 章 圖4-2、圖4-3、DeepSeek 緩存報價例與 4.6 節</span>
+            <span>P07 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 08: CH4.5 INVALID TOKENS & ATTENTION DILUTION ==================== -->
+        <section class="slide"
+          data-note-conclusion="五種常見的「無效 Token」不只浪費金錢，更嚴重的後果是稀釋模型固定總量的注意力，直接拉低回答品質。"
+          data-note-detail="第 4.5 節點名 5 種最常見的無效 Token：禮貌鋪墊（你好請問麻煩幫我）、重複貼上無關背景、模糊形容詞（專業一點、高大上一點）、無意義反向引用與假設性客套。同時提醒推理模型的『思考過程 Token』同樣按輸出計費，若簡單問題也開啟深度思考，等於為不需要的草稿紙買單。"
+          data-note-transition="清除了無效 Token 的浪費後，第 5 章帶我們看如何根據任務場景挑對模型，並避開 5 大隱性計費陷阱。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 08 · CHAPTER 04.5｜無效 Token 清單與思考成本</span>
+              <span class="archetype-tag">版型 2：並列型</span>
+            </div>
+            <h2 class="action-title">刪除 5 種「無效 Token」與非必要深度思考，同時達到省費與提升 AI 專注力雙重紅利</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--gold">
+                <h4>🗑️ 必須立刻清除的 5 種無效 Token</h4>
+                <ul>
+                  <li><strong>1. 禮貌鋪墊</strong>：「你好呀，打擾一下，請問方便幫我看看嗎…」→ AI 不需要客套。</li>
+                  <li><strong>2. 重複冗長背景</strong>：把整份 20 頁無關舊資料全貼進去，只問其中一段。</li>
+                  <li><strong>3. 模糊形容詞</strong>：「寫得好一點、高大上、有深度」→ AI 無法對齊，只能亂猜。</li>
+                  <li><strong>4. 反向引用繞圈</strong>：「不要像剛才那樣，也不要太長但又不能太短…」</li>
+                  <li><strong>5. 假設性客套</strong>：「如果你有空的話、如果不麻煩的話…」</li>
+                </ul>
+              </div>
+              <div class="card card--navy">
+                <h4>🧠 警惕「隱形思考 Token」與注意力稀釋</h4>
+                <ul>
+                  <li><strong>注意力總預算固定</strong>：無關文字佔掉 60% 篇幅，真正的關鍵指令就會被模型「視而不見」。</li>
+                  <li><strong>思考過程照樣算輸出費</strong>：推理模型內部的長串思考鏈（Reasoning Tokens）通常比最終答案長 3–10 倍，且按較貴的輸出價計費。</li>
+                  <li><strong>控費原則</strong>：簡單查詢關掉深度思考；設定輸出字數上限，別讓話癆模型自由發揮。</li>
+                </ul>
+              </div>
+            </div>
+            <div class="callout-strip">
+              <strong>📌 控費黃金口訣：</strong> 刪掉 100 字客套話，不只省下輸入費，更能讓 AI 少吐出 500 字偏題廢話，並省下後面 3 輪反覆糾正的歷史稅！
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token》第 4 章 4.4–4.5 節（思考過程 Token 與 5 種無效 Token）</span>
+            <span>P08 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 09: CH5 MODEL SELECTION & 5 BILLING TRAPS ==================== -->
+        <section class="slide"
+          data-note-conclusion="選模型沒有唯一王者，核心在於依『場景優先、可獲得性、高性價比』三原則，在能力與價格舒適區內配對，並避開五大計費陷阱。"
+          data-note-detail="第 5 章比較國內外主流模型的詞表效率與話癆程度，提出五大場景配置：日常問答（輕量快模型）、程式開發（代碼專精/旗艦模型）、長文檔分析（大上下文＋緩存優勢模型）、多模態（原生視覺模型）、API 批量處理（低價蒸餾模型＋Batch API）。同時揭露五大計費陷阱：預設開思考模式、掛載過多 MCP/工具定義（每個 500–2,000 Token）、直傳未壓縮原圖、陷入幻覺修復死循環、以及國內外匯率與計費口徑差異。"
+          data-note-transition="工具與計費都看清之後，接下來進入全書最精彩的靈魂章節——第 6 章，用 Token 機制推導出 6 條顛覆認知的 AI 鐵律。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 09 · CHAPTER 05｜模型選型舒適區與 5 大計費陷阱</span>
+              <span class="archetype-tag">版型 6：對比矩陣型</span>
+            </div>
+            <h2 class="action-title">按 5 大場景挑選「能力×價格舒適區」模型，並嚴防工具定義與幻覺循環等 5 大帳單地雷</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card">
+                <h4>🎯 五大核心場景模型配置原則（5.3 節）</h4>
+                <table class="mini-table">
+                  <thead>
+                    <tr>
+                      <th>工作場景</th>
+                      <th>選型重點</th>
+                      <th>控費技巧</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>日常問答／摘要</strong></td>
+                      <td>輕量版／國產高性價比模型</td>
+                      <td>中文詞表省 Token、關思考模式</td>
+                    </tr>
+                    <tr>
+                      <td><strong>程式碼／架構</strong></td>
+                      <td>旗艦代碼模型</td>
+                      <td>只貼相關函式，別丟整個專案</td>
+                    </tr>
+                    <tr>
+                      <td><strong>長文檔研讀</strong></td>
+                      <td>大窗口＋強緩存模型</td>
+                      <td>善用 Prompt Caching 降 90% 費</td>
+                    </tr>
+                    <tr>
+                      <td><strong>多模態圖片</strong></td>
+                      <td>原生視覺模型</td>
+                      <td>圖片先縮圖降解析度再上傳</td>
+                    </tr>
+                    <tr>
+                      <td><strong>API 批量作業</strong></td>
+                      <td>蒸餾小模型＋Batch API</td>
+                      <td>非同步批處理立折 50%</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="card card--gold">
+                <h4>💣 新手與團隊最常踩的 5 大計費陷阱（5.6 節）</h4>
+                <ul>
+                  <li><strong>陷阱 1｜預設開啟思考模式</strong>：日常小事也在燒大量隱藏思考 Token。</li>
+                  <li><strong>陷阱 2｜掛載過多工具定義</strong>：每個工具／函式 Schema 佔 <strong>500–2,000 Token</strong>，每輪對話都要重算一遍！</li>
+                  <li><strong>陷阱 3｜直傳高解析原圖</strong>：一張未壓縮截圖等於上千字成本。</li>
+                  <li><strong>陷阱 4｜幻覺修復死循環</strong>：AI 寫錯→報錯丟回去→越改越歪，燒光額度。</li>
+                  <li><strong>陷阱 5｜國內外定價口徑差</strong>：混淆美元／人民幣、百萬 Token vs 千 Token 單位。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token》第 5 章 圖5-1、5.1–5.6 節</span>
+            <span>P09 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 10: CH6 SIX INFERENCES MATRIX ==================== -->
+        <section class="slide"
+          data-note-conclusion="從 Token 機率接龍與固定注意力機制出發，可以直接推導出六大 AI 使用鐵律，徹底消除對 AI 的盲目神化或過度恐懼。"
+          data-note-detail="第 6 章整合六大推論：① 幻覺不可能徹底消滅（Vectara 基準通用摘要 ~3%，文獻引用偽造可達 90%），只能靠 RAG 壓低；② 思維鏈 CoT 透過把中間步驟寫進上下文來收窄預測空間（Wharton 2025 GPQA Diamond 實測 Gemini 2.0 Flash +13.5%、Claude 3.5 +11.7%、GPT-4o-mini +4.4%）；③ 思考 Token 啟動前先做 3 問把關；④ 密度大於數量；⑤ 3 問核實可信度；⑥ 把 AI 定位為實習生與起點。"
+          data-note-transition="我們把這六大推論中，對團隊風險控管與日常協作最關鍵的「可信度 3 問」與「實習生邊界」，在下一頁做實戰拆解。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 10 · CHAPTER 06｜從 Token 機制推導出的 6 大鐵律</span>
+              <span class="archetype-tag">版型 3：結合論法</span>
+            </div>
+            <h2 class="action-title">一圖掌握第 6 章六大核心推論：看透幻覺必然性、CoT 提效真相與思考 Token 3 問把關</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/token-fig-06-six-inferences.svg" alt="FIG 06 Token 機制推導出的 6 大 AI 使用鐵律矩陣重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token》第 6 章 6.1–6.6 節（含 Vectara 基準、Wharton 2025 GPQA Diamond 與 MME-CoT 研究）</span>
+            <span>P10 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 11: CH6 DEEP DIVE — HALLUCINATION & INTERN BOUNDARY ==================== -->
+        <section class="slide"
+          data-note-conclusion="AI 越具體越容易一本正經胡說八道；團隊必須建立「3 問可信度濾網」並落實「AI 當起點、人類扛簽核」的協作紅線。"
+          data-note-detail="第 6.1、6.5、6.6 節特別強調：因為 AI 沒有內建事實查核器，問通識概念通常很穩，但一問具體法條編號、論文頁碼、公司內部報價或冷門歷史日期，幻覺率會瞬間飆升。使用時務必問自己三個問題：能否獨立核實？AI 有沒有可能看過這份資料？錯了後果嚴重嗎？將 AI 視為『剛入職、手腳快但不能獨自對外簽約的實習生』，才是最健康的分工。"
+          data-note-transition="建立正確心智模型後，第 7 章直接進入實作工具箱：手把手改寫高效提示詞、訂出管好 Agent 的五條鐵規。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 11 · CHAPTER 06 DEEP DIVE｜風險控管與人機協作邊界</span>
+              <span class="archetype-tag">版型 1：展開型</span>
+            </div>
+            <h2 class="action-title">AI 是「反應快但不扛責任的實習生」：用 3 問濾網攔截高風險幻覺，把 RAG 當防線</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-3">
+              <div class="card card--blue">
+                <h4>🔍 濾網 1：能獨立核實嗎？</h4>
+                <ul>
+                  <li>程式碼可跑單元測試、公式可驗算、翻譯可對原文 → <strong>低風險，放心大量用 AI</strong>。</li>
+                  <li>無法輕易查證的冷門數據或引用來源 → <strong>必須要求附上出處並人工反查</strong>。</li>
+                </ul>
+              </div>
+              <div class="card card--gold">
+                <h4>📚 濾網 2：AI 有理由知道嗎？</h4>
+                <ul>
+                  <li>公開通識、經典框架、主流語法 → 訓練集豐富，準確度高。</li>
+                  <li>公司內部規章、最新財報、專屬客戶名單 → <strong>未掛接 RAG 檢索前，AI 必然靠猜</strong>。</li>
+                </ul>
+              </div>
+              <div class="card card--navy">
+                <h4>🚨 濾網 3：錯了後果嚴重嗎？</h4>
+                <ul>
+                  <li>草稿發想、會議整理、學習筆記 → 錯了成本低，AI 主導 80%。</li>
+                  <li><strong>合約條款、財務報表、醫療／工程安全規範</strong> → 錯了代價極大，人類必須 100% 終審簽核。</li>
+                </ul>
+              </div>
+            </div>
+            <div class="callout-strip">
+              <strong>⚖️ MME-CoT 實證提醒（6.2 節）：</strong> 並非所有任務都適合叫 AI「一步步深度思考」——多步驟數學與邏輯推理靠 CoT 大幅提效，但單純看圖辨識等感知任務，過度思考反而會讓 AI「想太多而把對的改錯」。
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token》第 6 章 6.1、6.2、6.5、6.6 節</span>
+            <span>P11 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 12: CH7 PROMPT REWRITE & AGENT PLAYBOOK ==================== -->
+        <section class="slide"
+          data-note-conclusion="寫出高密度提示詞靠 5 步改寫法，管好 Agent 防燒錢失控靠 5 條護欄規則，並切記：能省返工的前期說明絕不該硬省。"
+          data-note-detail="第 7 章把前面所有原理濃縮為三個可立即套用的實戰框架：① 提示詞改寫 5 步（刪客套→換可執行標準→補目標→鎖格式→設邊界）；② Agent 管理 5 條規則（角色定位、權限邊界、彙報格式、異常暫停、停止條件）；③ 不該硬省的投入公式：只要『重複次數 × 每次糾正消耗 ＞ 前期額外投入』，就應該一次把背景、範例與驗收標準寫清楚。"
+          data-note-transition="除了寫好單次指令與 Agent 護欄，團隊在長週期專案中如何用『對話錨點』管理多輪對話？下一頁直接給你標準模板。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 12 · CHAPTER 07｜高效提示詞改寫與 Agent 治理藍圖</span>
+              <span class="archetype-tag">版型 4：因果流程型</span>
+            </div>
+            <h2 class="action-title">一圖落地第 7 章實戰法：提示詞 5 步瘦身、Agent 5 條控費護欄與「不該硬省」ROI 公式</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/token-fig-07-prompt-agent-playbook.svg" alt="FIG 07 高效提示詞改寫 5 步與 Agent 治理 5 規則重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token》第 7 章 7.1–7.5 節</span>
+            <span>P12 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 13: CH7.3-7.4 AGENT TEMPLATE & CONVERSATION ANCHOR ==================== -->
+        <section class="slide"
+          data-note-conclusion="長專案對話最怕越聊越歪、費用越滾越高；透過「三層對話管理＋對話錨點」與直接可複製的 Agent 規則模板，能穩控品質與預算。"
+          data-note-detail="第 7.3–7.4 節提供立即可複製的 Agent 護欄模板（角色／能做不能做／彙報格式／遇問題怎辦／停止條件），並將多輪對話分為三層管理：單輪即用即走、5–8 輪以內聚焦迭代、以及超過 8 輪強制建立『對話錨點』——要求 AI 輸出精煉的目前進度、已確定決議與待辦清單，直接貼到全新視窗接續，瞬間歸零歷史稅並重拾 100% 注意力。"
+          data-note-transition="掌握了用法與控費技巧後，第 8 章帶個人與團隊算清帳本：怎麼少花錢甚至零預算用好 AI，什麼時候才該付費升級？">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 13 · CHAPTER 07.3–07.4｜直接套用模板與對話錨點</span>
+              <span class="archetype-tag">版型 7：實戰模板型</span>
+            </div>
+            <h2 class="action-title">複製即用：Agent 防失控 5 行規格書 ＋ 多輪對話「錨點重開法」瞬間歸零歷史稅</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--navy">
+                <h4>🤖 Agent 任務派工 5 行規格模板（7.3 節）</h4>
+                <ul style="font-size:13px;line-height:1.7;">
+                  <li><strong>【角色】</strong>你是＿＿專案分析師，僅負責＿＿任務。</li>
+                  <li><strong>【權限】</strong>可以讀取檔案與整理草稿；<strong>禁止</strong>未經確認直接修改正式檔案或發送外部郵件。</li>
+                  <li><strong>【彙報】</strong>完成後只輸出「結論＋3 條證據＋待決事項」表格，限 300 字內。</li>
+                  <li><strong>【異常】</strong>若資料缺失或同一錯誤連續出現 2 次，立即停止並列出缺口向我回報。</li>
+                  <li><strong>【停止】</strong>工具呼叫上限 5 步，達成驗收標準即結案。</li>
+                </ul>
+              </div>
+              <div class="card card--blue">
+                <h4>⚓ 多輪對話 3 層管理與「對話錨點」（7.4 節）</h4>
+                <ul>
+                  <li><strong>第 1 層｜單輪快打</strong>：翻譯、潤稿、查語法 → 一次講清，用完即丟。</li>
+                  <li><strong>第 2 層｜短程迭代（≤ 6 輪）</strong>：初稿→修正→定稿，維持同一任務不換題。</li>
+                  <li><strong>第 3 層｜長專案「錨點接力」</strong>：聊滿 6–8 輪時下指令：<em>「請用 300 字總結目前共識、核心參數與下一步，作為新對話起始錨點。」</em></li>
+                </ul>
+                <div style="margin-top:10px;padding:8px 10px;background:#FFFFFF;border-radius:6px;font-size:12px;color:#0369A1;">
+                  <strong>固化 3 類習慣（7.6 節）</strong>：問前先寫目標與格式、長對話定時錨點開新窗、重要產出必跑 3 問核查。
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token》第 7 章 7.3、7.4、7.6 節</span>
+            <span>P13 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 14: CH8 SMART BUDGET & TOOL STACK ==================== -->
+        <section class="slide"
+          data-note-conclusion="用好 AI 不必一開始就買滿頂級訂閱：遵循「按任務選工具、不按品牌選工具」，用 ROI 公式決定何時從免費版升級。"
+          data-note-detail="第 8 章針對不同預算層級提供務實配置：零預算可善用各平台每日免費額度搭配輪替；基礎付費選一個主力模型（月費 $20 等級）即可覆蓋 85% 需求；進階與開發者採『主力訂閱＋按量計費 API』組合。升級只需看 ROI 公式：『月節省小時數 × 個人時薪 ＞ 月費』就果斷升級；同時嚴防來路不明的低價拼車、盜刷帳號與資料外洩三大低價陷阱。"
+          data-note-transition="最後一頁，我們拉高視角看第 9 章：Token 價格 3 年跌掉 97% 以上，5 年後這本書還有用嗎？哪些底層原理永遠保值？">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 14 · CHAPTER 08｜少花錢用好 AI 的預算與工具棧</span>
+              <span class="archetype-tag">版型 6：對比矩陣型</span>
+            </div>
+            <h2 class="action-title">「按任務選工具，不按品牌選工具」：用 ROI 公式與三層工具棧精準配置 AI 預算</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-3">
+              <div class="card">
+                <h4>🌱 零預算層（免費起步）</h4>
+                <ul>
+                  <li>善用 2–3 家主流平台免費額度互補輪替。</li>
+                  <li>學生／輕度日常辦公已能覆蓋大部分翻譯、潤稿與資料整理。</li>
+                  <li><strong>關鍵</strong>：把免費次數留給高價值任務，別拿來閒聊。</li>
+                </ul>
+              </div>
+              <div class="card card--blue">
+                <h4>⚡ 基礎付費層（主力升級）</h4>
+                <ul>
+                  <li>出現 <strong>5 大升級信號</strong>時買 1 個主力會員：天天撞免費上限、需處理長文檔／大圖、重度寫程式、需穩定速度、AI 已融入核心工作流。</li>
+                  <li><strong>ROI 檢驗公式</strong>：<br><strong>月省小時 × 時薪 ＞ 月費</strong></li>
+                </ul>
+              </div>
+              <div class="card card--navy">
+                <h4>🚀 進階團隊層（訂閱＋API）</h4>
+                <ul>
+                  <li>日常互動用網頁訂閱，批量／自動化／Agent 走按量計費 API。</li>
+                  <li>搭配 <strong>Prompt Caching＋分級路由</strong>，小事給輕量模型、大事給旗艦。</li>
+                  <li><strong>避坑紅線</strong>：拒絕違規低價拼車帳號，嚴防機密資料外洩與突然封號。</li>
+                </ul>
+              </div>
+            </div>
+            <div class="callout-strip">
+              <strong>⚠️ 低價套餐三大陷阱（8.2 節）：</strong> ① 表面無限量實則暗中降級為弱智小模型；② 共享帳號導致公司與個人對話紀錄互看外洩；③ 轉賣／盜刷黑卡隨時跑路停權。
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token》第 8 章 圖8-2 與 8.1–8.5 節</span>
+            <span>P14 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 15: CH9 FUTURE & TEAM ACTION PLAN ==================== -->
+        <section class="slide"
+          data-note-conclusion="百萬 Token 價格 3 年暴跌超過 97%，但總支出反而上升；學會底層原理比背誦半年就過時的操作技巧更有長期複利。"
+          data-note-detail="第 9 章用圖 9-1 展示從 2023 年初 $60 跌到 2026 年中 $0.20 的劇烈降幅（晶片、模型效率、量化與 KV 緩存、市場競爭四大驅動），但同時提醒：Agent 與多模態讓消耗量暴增，總帳單仍在上升。圖 9-2 區分『會變的操作層（模型名、報價、UI）』與『不變的原理層（Token 計費、有限窗口、輸出更貴、無內建事實核查、注意力稀釋、說對比多說重要）』，這六條原理五年後依然保值。"
+          data-note-transition="以上就是《一本書讀懂Token》的 10 分鐘麥肯錫精華導讀，建議團隊立刻把最後這三條落地行動納入本週 AI 協作規範，並歡迎在首頁團隊共筆區留下實戰心得！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 15 · CHAPTER 09 &amp; ACTION PLAN｜五年後還用得上嗎？</span>
+              <span class="archetype-tag">版型 8：趨勢與行動收斂</span>
+            </div>
+            <h2 class="action-title">單價 3 年暴跌 97%+ 仍越用越貴：掌握 6 條不變底層原理，團隊今日啟動三項降本提質行動</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-split">
+              <div class="svg-frame">
+                <img src="../assets/svg/token-fig-08-price-curve-timeless.svg" alt="FIG 08 Token 價格 97%+ 下降曲線與會變的操作層 vs 不變的原理層重繪圖">
+              </div>
+              <div style="display:flex;flex-direction:column;gap:10px;">
+                <div class="card card--navy">
+                  <h4>🚀 團隊本週即可落地的 3 項行動</h4>
+                  <ul>
+                    <li><strong>行動 1｜統一提示詞瘦身規範</strong>：全體套用「去客套→定標準→鎖格式→設邊界」5 步法，禁止整份無關文檔直接貼窗。</li>
+                    <li><strong>行動 2｜建立 Agent 控費 5 規則</strong>：凡啟用自動化 Agent／工具鏈，必設「權限邊界＋最大步數上限＋失敗 2 次暫停」。</li>
+                    <li><strong>行動 3｜高風險產出強制 3 問查核</strong>：合約、報價、數據與外部報告必須掛載原始文件（RAG）並由專人終審。</li>
+                  </ul>
+                </div>
+                <div class="card card--gold">
+                  <h4>🔗 與 AI-01 雙書聯動心法</h4>
+                  <p style="margin:0;font-size:12.5px;color:#78350F;"><strong>AI-01《學習助手》</strong>教我們用經典框架問出好問題；<strong>AI-02《一本書讀懂Token》</strong>教我們看懂底層算力、窗口、幻覺與成本——兩本合體，就是團隊最完整的 AI 素養基座。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：王平凡《一本書讀懂Token》第 9 章 圖9-1、圖9-2 與全書總結</span>
+            <span>P15 / 15 · END OF BRIEFING</span>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 3-Part McKinsey Presenter Notes Panel -->
+      <aside id="presenterNotesPanel" class="notes-panel">
+        <div class="notes-panel-title">🎤 麥肯錫逐頁三段式講稿備忘錄（按 N 開關｜建議每頁 40 秒）</div>
+        <div class="notes-grid">
+          <div class="notes-block">
+            <strong>① 本頁結論</strong>
+            <span id="noteConclusion">—</span>
+          </div>
+          <div class="notes-block">
+            <strong>② 補充說明（忠於原文）</strong>
+            <span id="noteDetail">—</span>
+          </div>
+          <div class="notes-block">
+            <strong>③ 下一頁轉場</strong>
+            <span id="noteTransition">—</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Bottom Slide Controls -->
+      <nav class="deck-nav" aria-label="投影片切換控制">
+        <button id="prevSlideBtn" type="button" class="btn btn-ghost btn-sm">← 上一頁</button>
+        <div id="slideDots" class="slide-dots"></div>
+        <button id="nextSlideBtn" type="button" class="btn btn-accent btn-sm">下一頁 →</button>
+      </nav>
+    </main>
+  </div>
+
+  <!-- Overview Grid Modal -->
+  <div id="overviewModal" class="deck-modal hidden">
+    <div class="deck-modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h3 style="margin:0;color:#051C2C;">15 頁投影片快速總覽（點擊跳轉）</h3>
+        <button id="closeOverviewBtn" type="button" class="btn btn-outline btn-sm">關閉 ✕</button>
+      </div>
+      <div id="overviewGrid" class="overview-grid"></div>
+    </div>
+  </div>
+
+  <!-- In-Deck Keyword Search Modal -->
+  <div id="deckSearchModal" class="deck-modal hidden">
+    <div class="deck-modal-box" style="max-width:660px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3 style="margin:0;color:#051C2C;">🔍 簡報內關鍵字即時搜尋</h3>
+        <button id="closeDeckSearchBtn" type="button" class="btn btn-outline btn-sm">關閉 ✕</button>
+      </div>
+      <input id="deckSearchInput" type="search" class="form-input" placeholder="輸入關鍵字（含投影片內文與講稿）：例如 BPE、上下文窗口、歷史稅、Agent、幻覺、CoT、ROI…">
+      <div id="deckSearchResults"></div>
+    </div>
+  </div>
+
+  <!-- SVG Zoom Modal -->
+  <div id="svgZoomModal" class="modal-backdrop hidden">
+    <div class="modal-box modal-box--svg">
+      <div class="modal-header">
+        <h3 id="svgZoomTitle">SVG 圖解放大檢視</h3>
+        <button id="closeSvgZoomBtn" type="button" class="btn btn-ghost btn-sm">關閉 ✕</button>
+      </div>
+      <div class="modal-body" style="background:#F8FAFC;text-align:center;">
+        <img id="svgZoomImg" src="" alt="" style="width:100%;height:auto;border-radius:8px;border:1px solid #CBD5E1;background:#FFFFFF;">
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../assets/js/auth-gate.js"></script>
+  <script src="../assets/js/deck.js"></script>
+</body>
+</html>

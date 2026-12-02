@@ -2,8 +2,8 @@
   "hubTitle": "AI 學習知識庫",
   "hubSubtitle": "麥肯錫結構化 10 分鐘導讀簡報 ✕ 原書圖表重繪 SVG ✕ 全域關鍵字檢索 ✕ 60 天輪替金鑰控管",
   "audience": "個人與共學團隊專用",
-  "version": "v1.0.0",
-  "updatedAt": "2026-12-01",
+  "version": "v1.1.0",
+  "updatedAt": "2026-12-02",
   "categories": [
     { "id": "all", "label": "全部領域" },
     { "id": "prompt-learning", "label": "AI 學習方法與提示工程" },
@@ -65,24 +65,48 @@
       "slug": "understand-token-wang-pingfan",
       "code": "AI-02",
       "title": "《一本書讀懂 Token：人人都要懂的 AI 使用方法》",
-      "subtitle": "預留擴充席位｜深入理解大模型計價、上下文視窗與高效協作底層邏輯",
-      "author": "王平凡（原書 PDF 已備妥於工作區參考書籍目錄）",
-      "sourceMeta": "預留擴充槽位（可依 docs/EXPANSION.md 三步快速上架）",
+      "subtitle": "從 BPE 分詞、上下文工作臺面、帳單歷史稅到六大 AI 鐵律與 Agent 控費實戰手冊",
+      "author": "王平凡｜電子工業出版社（2026-10）",
+      "sourceMeta": "ISBN 9787121538018・全書 104 千字・前言＋9 章・8 張原書重繪 SVG",
       "category": "llm-foundations",
       "categoryLabel": "AI 底層原理與 Token",
-      "status": "planned",
-      "badge": "預留擴充席位",
-      "readingTime": "待製作 10 分鐘簡報",
-      "slidesCount": 0,
-      "svgCount": 0,
+      "status": "published",
+      "badge": "最新上架",
+      "readingTime": "10 分鐘完整簡報",
+      "slidesCount": 15,
+      "svgCount": 8,
       "promptsCount": 0,
-      "coverSvg": "",
-      "deckUrl": "#",
-      "publishedDate": "預留中",
-      "coreThesis": "此席位預留予工作區既有新書《一本書讀懂 Token》，未來將以麥肯錫架構拆解 Token 分詞原理、上下文注意力衰減、成本優化與提示詞結構精簡策略，與 AI-01 形成底層原理與應用方法閉環。",
-      "keyPillars": [],
-      "teamActions": [],
-      "modules": []
+      "coverSvg": "assets/svg/token-fig-01-energy-chain.svg",
+      "deckUrl": "decks/understand-token.html",
+      "publishedDate": "2026-12-02",
+      "coreThesis": "Token 是連結「能源算力」與「商業智能」的核心生產要素，同時決定 AI 的成本、速度與效果。單價 3 年暴跌 97%+ 卻因多輪歷史稅與 Agent 放大而「越便宜越貴」；唯有懂底層原理（BPE、上下文有限窗口、無內建事實核查、注意力稀釋），才能真正控費、控質並管好 Agent。",
+      "keyPillars": [
+        "BPE 分詞與多模態消耗 × 內部 4 步處理 × 上下文工作臺面防遺忘 4 招",
+        "輸出貴 3–5 倍 × 多輪歷史稅（20×）× Agent 放大器（10–50×）與 3 大底層省錢機制",
+        "第 6 章六大核心推論：幻覺不可消滅（靠 RAG）、CoT 收窄空間、思考 3 問與實習生邊界",
+        "提示詞改寫 5 步法 × Agent 治理 5 規則模板 × ROI 預算工具棧與 6 條不變底層原理"
+      ],
+      "teamActions": [
+        {
+          "action": "統一團隊提示詞瘦身規範：套用「刪客套→換標準→補目標→鎖格式→設邊界」5 步法，清除 5 種無效 Token。",
+          "owner": "個人＆全體成員"
+        },
+        {
+          "action": "凡啟用自動化 Agent 與工具鏈，強制寫入「角色＋權限邊界＋彙報格式＋失敗 2 次暫停＋步數上限」5 條控費護欄。",
+          "owner": "團隊 Agent 治理"
+        },
+        {
+          "action": "高風險產出（合約、財務、工程規範）強制執行「3 問可信度查核」，掛載原始文件（RAG）並由專人終審。",
+          "owner": "風險控管紅線"
+        }
+      ],
+      "modules": [
+        { "range": "P01–P03", "name": "封面・全書五階架構・靜默計數器", "desc": "能源→Token→智能價值鏈、三個 Token 對照、成本/速度/效果三角", "slide": 1 },
+        { "range": "P04–P06", "name": "BPE 分詞・內部 4 步・上下文窗口", "desc": "中英文與多模態消耗、溫度採樣參數、工作臺面 O(n²) 與防遺忘 4 招", "slide": 4 },
+        { "range": "P07–P09", "name": "帳單真相・無效 Token・選型避坑", "desc": "歷史稅與 Agent 放大器、緩存/批處理/蒸餾、5 場景配置與 5 大計費陷阱", "slide": 7 },
+        { "range": "P10–P11", "name": "第 6 章六大核心推論與風險濾網", "desc": "幻覺與 RAG、CoT 實證、思考 3 問、密度大於數量、3 問查核與實習生邊界", "slide": 10 },
+        { "range": "P12–P15", "name": "提示詞改寫・Agent 模板・預算與未來", "desc": "5 步瘦身法、Agent 5 規則與對話錨點、ROI 三層工具棧與 6 條不變原理", "slide": 12 }
+      ]
     },
     {
       "id": "ai-003",

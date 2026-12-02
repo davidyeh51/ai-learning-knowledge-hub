@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 06 · 從 Token 機制推導出的 6 大 AI 使用鐵律（第 6 章核心矩陣）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">懂了 Token 機率接龍本質，就能一次看透幻覺、CoT、思考費與核查邊界</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Row 1 -->
+  <!-- Card 1 -->
+  <rect x="48" y="116" width="276" height="180" rx="10" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.5"/>
+  <rect x="48" y="116" width="276" height="32" rx="8" fill="#B91C1C"/>
+  <text x="64" y="137" font-size="13" font-weight="800" fill="#FFFFFF">推論 01 · AI 幻覺不可能被消滅</text>
+  <text x="64" y="172" font-size="12.5" font-weight="700" fill="#051C2C">根因：只做機率預測，沒有事實核查器</text>
+  <text x="64" y="196" font-size="12" fill="#334155">• 通用摘要幻覺 ~3%（Vectara 基準）</text>
+  <text x="64" y="218" font-size="12" fill="#334155">• 具體法條／論文引用偽造可高達 90%</text>
+  <text x="64" y="240" font-size="12" fill="#334155">• 越具體越危險，推理模型也消不掉</text>
+  <rect x="64" y="256" width="244" height="28" rx="5" fill="#FFFFFF"/>
+  <text x="74" y="274" font-size="11.5" font-weight="700" fill="#B91C1C">解法：靠 RAG 檢索外部真實文檔壓低</text>
+
+  <!-- Card 2 -->
+  <rect x="342" y="116" width="276" height="180" rx="10" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5"/>
+  <rect x="342" y="116" width="276" height="32" rx="8" fill="#0284C7"/>
+  <text x="358" y="137" font-size="13" font-weight="800" fill="#FFFFFF">推論 02 · CoT 收窄預測空間</text>
+  <text x="358" y="172" font-size="12.5" font-weight="700" fill="#051C2C">原理：把中間步驟寫成輸入上下文</text>
+  <text x="358" y="196" font-size="12" fill="#334155">• Wharton 2025 GPQA Diamond 實測：</text>
+  <text x="358" y="218" font-size="12" font-weight="700" fill="#0369A1">  Gemini Flash +13.5% · Claude +11.7%</text>
+  <text x="358" y="240" font-size="12" fill="#334155">• 注意：簡單感知題過度思考反易出錯</text>
+  <rect x="358" y="256" width="244" height="28" rx="5" fill="#FFFFFF"/>
+  <text x="368" y="274" font-size="11.5" font-weight="700" fill="#0284C7">用法：多步邏輯／計算必用「一步步算」</text>
+
+  <!-- Card 3 -->
+  <rect x="636" y="116" width="276" height="180" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="636" y="116" width="276" height="32" rx="8" fill="#D97706"/>
+  <text x="652" y="137" font-size="13" font-weight="800" fill="#FFFFFF">推論 03 · 思考 Token 是私有草稿</text>
+  <text x="652" y="172" font-size="12.5" font-weight="700" fill="#051C2C">開深度思考前必做「3 問把關」：</text>
+  <text x="652" y="196" font-size="12" fill="#78350F">1. 這題有明確的客觀對錯答案嗎？</text>
+  <text x="652" y="218" font-size="12" fill="#78350F">2. 解決它需要 3 步以上嚴謹推理嗎？</text>
+  <text x="652" y="240" font-size="12" fill="#78350F">3. 一旦答錯，帶來的代價很高嗎？</text>
+  <rect x="652" y="256" width="244" height="28" rx="5" fill="#FFFFFF"/>
+  <text x="662" y="274" font-size="11.5" font-weight="700" fill="#B45309">結論：三者皆否就別開深度思考燒錢</text>
+
+  <!-- Row 2 -->
+  <!-- Card 4 -->
+  <rect x="48" y="314" width="276" height="180" rx="10" fill="#F8FAFC" stroke="#051C2C" stroke-width="1.5"/>
+  <rect x="48" y="314" width="276" height="32" rx="8" fill="#051C2C"/>
+  <text x="64" y="335" font-size="13" font-weight="800" fill="#FFFFFF">推論 04 · Token 密度 ＞ 數量</text>
+  <text x="64" y="370" font-size="12.5" font-weight="700" fill="#051C2C">原理：模型的注意力總預算是固定的</text>
+  <text x="64" y="394" font-size="12" fill="#334155">• 堆 2,000 字廢話只會稀釋核心約束</text>
+  <text x="64" y="416" font-size="12" fill="#334155">• 精煉 200 字高資訊密度指令更精準</text>
+  <text x="64" y="438" font-size="12" fill="#334155">• 說「對」遠比「多說」或「少說」重要</text>
+  <rect x="64" y="454" width="244" height="28" rx="5" fill="#E0F2FE"/>
+  <text x="74" y="472" font-size="11.5" font-weight="700" fill="#0369A1">口訣：刪客套、換標準、給格式與邊界</text>
+
+  <!-- Card 5 -->
+  <rect x="342" y="314" width="276" height="180" rx="10" fill="#F8FAFC" stroke="#051C2C" stroke-width="1.5"/>
+  <rect x="342" y="314" width="276" height="32" rx="8" fill="#051C2C"/>
+  <text x="358" y="335" font-size="13" font-weight="800" fill="#FFFFFF">推論 05 · 3 問快速判斷可信度</text>
+  <text x="358" y="370" font-size="12.5" font-weight="700" fill="#051C2C">收到 AI 答案時立即啟動三層濾網：</text>
+  <text x="358" y="394" font-size="12" fill="#334155">1. 這個結論能被我獨立核實嗎？</text>
+  <text x="358" y="416" font-size="12" fill="#334155">2. AI 有合理的理由知道這件事嗎？</text>
+  <text x="358" y="438" font-size="12" fill="#334155">3. 如果它錯了，後果會非常嚴重嗎？</text>
+  <rect x="358" y="454" width="244" height="28" rx="5" fill="#FEF3C7"/>
+  <text x="368" y="472" font-size="11.5" font-weight="700" fill="#92400E">紅線：醫療／法律／財務數字必須人工驗</text>
+
+  <!-- Card 6 -->
+  <rect x="636" y="314" width="276" height="180" rx="10" fill="#F8FAFC" stroke="#051C2C" stroke-width="1.5"/>
+  <rect x="636" y="314" width="276" height="32" rx="8" fill="#051C2C"/>
+  <text x="652" y="335" font-size="13" font-weight="800" fill="#FFFFFF">推論 06 · AI 是實習生、是起點</text>
+  <text x="652" y="370" font-size="12.5" font-weight="700" fill="#051C2C">定位：剛入職、反應快但不扛責任的實習生</text>
+  <text x="652" y="394" font-size="12" fill="#334155">• 負責 0→70 分草稿、結構、資料整理</text>
+  <text x="652" y="416" font-size="12" fill="#334155">• 人類負責目標定義、事實驗證與簽核</text>
+  <text x="652" y="438" font-size="12" fill="#334155">• 永遠把 AI 輸出當起點，而非終點</text>
+  <rect x="652" y="454" width="244" height="28" rx="5" fill="#E0F2FE"/>
+  <text x="662" y="472" font-size="11.5" font-weight="700" fill="#0369A1">核心：人控方向與品質，AI 扛重複與速度</text>
+
+  <text x="48" y="528" font-size="11" fill="#94A3B8">資料來源：王平凡《一本書讀懂Token》（2026）第 6 章 6.1–6.6 節 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

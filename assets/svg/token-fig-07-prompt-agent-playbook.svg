@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 07 · 高效提示詞改寫 5 步與 Agent 治理 5 規則（第 7 章實戰藍圖）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">先清掉 5 種無效 Token，再用「5 規則護欄＋對話錨點」管好 Agent</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Half: 5-Step Prompt Rewrite -->
+  <rect x="48" y="114" width="424" height="256" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="68" y="142" font-size="14" font-weight="800" fill="#051C2C">一、低效提示詞改高效 5 步法（7.1）</text>
+
+  <rect x="64" y="156" width="392" height="34" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="64" y="156" width="28" height="34" rx="4" fill="#051C2C"/>
+  <text x="78" y="178" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">1</text>
+  <text x="104" y="178" font-size="12.5" font-weight="700" fill="#051C2C">刪客套與廢話</text>
+  <text x="208" y="178" font-size="11.5" fill="#64748B">去掉「你好請問可以幫我嗎」直接動詞開頭</text>
+
+  <rect x="64" y="196" width="392" height="34" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="64" y="196" width="28" height="34" rx="4" fill="#0F3554"/>
+  <text x="78" y="218" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">2</text>
+  <text x="104" y="218" font-size="12.5" font-weight="700" fill="#051C2C">模糊改可執行</text>
+  <text x="208" y="218" font-size="11.5" fill="#64748B">把「寫專業一點」換成具體標準或範例</text>
+
+  <rect x="64" y="236" width="392" height="34" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="64" y="236" width="28" height="34" rx="4" fill="#0284C7"/>
+  <text x="78" y="258" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">3</text>
+  <text x="104" y="258" font-size="12.5" font-weight="700" fill="#051C2C">補齊任務目標</text>
+  <text x="208" y="258" font-size="11.5" fill="#64748B">寫清給誰看、解決什麼問題、達成何目的</text>
+
+  <rect x="64" y="276" width="392" height="34" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="64" y="276" width="28" height="34" rx="4" fill="#0284C7"/>
+  <text x="78" y="298" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">4</text>
+  <text x="104" y="298" font-size="12.5" font-weight="700" fill="#051C2C">鎖定輸出格式</text>
+  <text x="208" y="298" font-size="11.5" fill="#64748B">指定表格／條列／字數上限，控管輸出費</text>
+
+  <rect x="64" y="316" width="392" height="34" rx="6" fill="#F0F9FF" stroke="#0284C7"/>
+  <rect x="64" y="316" width="28" height="34" rx="4" fill="#D97706"/>
+  <text x="78" y="338" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">5</text>
+  <text x="104" y="338" font-size="12.5" font-weight="700" fill="#051C2C">設定邊界條件</text>
+  <text x="208" y="338" font-size="11.5" fill="#0369A1">明確「不要什麼」與不確定時直接標註</text>
+
+  <!-- Right Half: 5 Rules for Managing Agent -->
+  <rect x="488" y="114" width="424" height="256" rx="10" fill="#051C2C"/>
+  <text x="508" y="142" font-size="14" font-weight="800" fill="#38BDF8">二、管好 AI Agent 的 5 條控費防失控規則（7.3）</text>
+
+  <text x="508" y="176" font-size="13" font-weight="800" fill="#FBBF24">① 角色定位</text>
+  <text x="598" y="176" font-size="12" fill="#E2E8F0">明確單一職責，禁止發散接管額外任務</text>
+
+  <text x="508" y="212" font-size="13" font-weight="800" fill="#FBBF24">② 權限邊界</text>
+  <text x="598" y="212" font-size="12" fill="#E2E8F0">列出「能做 vs 不能做」，高風險必先請示</text>
+
+  <text x="508" y="248" font-size="13" font-weight="800" fill="#FBBF24">③ 彙報格式</text>
+  <text x="598" y="248" font-size="12" fill="#E2E8F0">強制結構化摘要，不輸出冗長中間過程</text>
+
+  <text x="508" y="284" font-size="13" font-weight="800" fill="#FBBF24">④ 異常處理</text>
+  <text x="598" y="284" font-size="12" fill="#E2E8F0">遇缺資料或連續報錯 2 次即暫停回報人類</text>
+
+  <text x="508" y="320" font-size="13" font-weight="800" fill="#FBBF24">⑤ 停止條件</text>
+  <text x="598" y="320" font-size="12" fill="#E2E8F0">設定最大步數／Token 上限，防無限循環燒錢</text>
+
+  <rect x="508" y="336" width="384" height="24" rx="4" fill="#0F3554"/>
+  <text x="520" y="352" font-size="11.5" font-weight="700" fill="#38BDF8">★ 長對話管理：每 5–8 輪設一次「對話錨點」摘要再續跑</text>
+
+  <!-- Bottom Strip: When NOT to skimp on Tokens (ROI Formula) -->
+  <rect x="48" y="388" width="864" height="114" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="68" y="416" font-size="14" font-weight="800" fill="#92400E">三、別掉進過度省費陷阱：4 種「不該硬省 Token」的場景與投入公式（7.5）</text>
+
+  <rect x="68" y="430" width="400" height="54" rx="8" fill="#FFFFFF" stroke="#FDE68A"/>
+  <text x="268" y="452" text-anchor="middle" font-size="12" font-weight="700" fill="#78350F">何時應該多花前期 Token 寫清規則？</text>
+  <text x="268" y="473" text-anchor="middle" font-size="13.5" font-weight="800" fill="#B45309">重複次數 × 每次糾正消耗 ＞ 前期額外投入</text>
+
+  <text x="488" y="448" font-size="12" font-weight="700" fill="#051C2C">① 一次性決定方向的背景說明（省掉 5 輪返工）</text>
+  <text x="488" y="468" font-size="12" font-weight="700" fill="#051C2C">② 複雜推理過程與 Few-shot 優質範例（提準確率）</text>
+  <text x="488" y="488" font-size="12" font-weight="700" fill="#051C2C">③ 關鍵合約／決策任務的高規格驗證與多角度覆核</text>
+
+  <text x="48" y="528" font-size="11" fill="#94A3B8">資料來源：王平凡《一本書讀懂Token》（2026）第 7 章 7.1–7.5 節 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

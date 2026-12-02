@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <!-- Top Accent Bar -->
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <!-- Header -->
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 01 · AI 時代的新型計量與價值轉化鏈（前言 圖0-1 &amp; 表0-1 重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">Token 是連結「能源算力」與「商業智能」的核心生產要素</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Section 1: 4-Stage Value Chain (Huang 2026 GTC) -->
+  <text x="48" y="126" font-size="14" font-weight="700" fill="#475569">一、AI 工廠價值鏈：能源 → Token → 智能 → 經濟價值</text>
+
+  <!-- Node 1 -->
+  <rect x="48" y="144" width="184" height="106" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="140" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#64748B">INPUT 01</text>
+  <text x="140" y="200" text-anchor="middle" font-size="20" font-weight="800" fill="#051C2C">能源與算力</text>
+  <text x="140" y="226" text-anchor="middle" font-size="12" fill="#475569">電力 · GPU 叢集 · 機房</text>
+
+  <!-- Arrow 1 -->
+  <polygon points="242,197 264,197 264,191 278,200 264,209 264,203 242,203" fill="#0284C7"/>
+
+  <!-- Node 2 (Highlighted: Token) -->
+  <rect x="284" y="140" width="196" height="114" rx="10" fill="#051C2C" stroke="#0284C7" stroke-width="2.5"/>
+  <text x="382" y="168" text-anchor="middle" font-size="12" font-weight="700" fill="#38BDF8">CORE UNIT</text>
+  <text x="382" y="198" text-anchor="middle" font-size="22" font-weight="800" fill="#FFFFFF">Token（詞元）</text>
+  <text x="382" y="222" text-anchor="middle" font-size="12" fill="#CBD5E1">AI 讀寫計量 · 算力計費</text>
+  <text x="382" y="241" text-anchor="middle" font-size="11" font-weight="700" fill="#FBBF24">2026.03 日均破 140 萬億</text>
+
+  <!-- Arrow 2 -->
+  <polygon points="490,197 512,197 512,191 526,200 512,209 512,203 490,203" fill="#0284C7"/>
+
+  <!-- Node 3 -->
+  <rect x="532" y="144" width="174" height="106" rx="10" fill="#F0F9FF" stroke="#7DD3FC" stroke-width="1.5"/>
+  <text x="619" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#0284C7">OUTPUT 01</text>
+  <text x="619" y="200" text-anchor="middle" font-size="20" font-weight="800" fill="#051C2C">可用智能</text>
+  <text x="619" y="226" text-anchor="middle" font-size="12" fill="#334155">推論 · 代碼 · 決策草稿</text>
+
+  <!-- Arrow 3 -->
+  <polygon points="716,197 736,197 736,191 750,200 736,209 736,203 716,203" fill="#0284C7"/>
+
+  <!-- Node 4 -->
+  <rect x="756" y="144" width="156" height="106" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="834" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#B45309">IMPACT</text>
+  <text x="834" y="200" text-anchor="middle" font-size="20" font-weight="800" fill="#051C2C">經濟價值</text>
+  <text x="834" y="226" text-anchor="middle" font-size="12" fill="#78350F">生產力與 ROI 變現</text>
+
+  <!-- Paradox Callout Strip -->
+  <rect x="48" y="272" width="864" height="44" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="48" y="272" width="6" height="44" rx="2" fill="#D97706"/>
+  <text x="68" y="299" font-size="13.5" font-weight="700" fill="#051C2C">Token 經濟悖論（越便宜越貴）：</text>
+  <text x="278" y="299" font-size="13" fill="#334155">單價兩年暴跌 90%+，但日均用量暴增千倍，企業與個人總支出反而持續攀升。</text>
+
+  <!-- Section 2: 3 Tokens Comparison Table (Table 0-1) -->
+  <text x="48" y="350" font-size="14" font-weight="700" fill="#475569">二、別混淆！業界常說的「三個 Token」本質截然不同（表 0-1）</text>
+
+  <!-- Card 1: AI Token -->
+  <rect x="48" y="366" width="276" height="136" rx="10" fill="#F0F9FF" stroke="#0284C7" stroke-width="2"/>
+  <rect x="48" y="366" width="276" height="32" rx="8" fill="#0284C7"/>
+  <text x="186" y="387" text-anchor="middle" font-size="13.5" font-weight="800" fill="#FFFFFF">★ AI 領域：詞元（本書主角）</text>
+  <text x="66" y="424" font-size="13" font-weight="700" fill="#051C2C">本質：文本／多模態最小處理單位</text>
+  <text x="66" y="448" font-size="12.5" fill="#334155">• 決定 API 費用、輸出速度與窗口容量</text>
+  <text x="66" y="470" font-size="12.5" fill="#334155">• 類比：手機流量（MB）與水電度數</text>
+  <text x="66" y="492" font-size="12" font-weight="700" fill="#0284C7">場景：ChatGPT / DeepSeek / Agent</text>
+
+  <!-- Card 2: Blockchain Token -->
+  <rect x="342" y="366" width="276" height="136" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="342" y="366" width="276" height="32" rx="8" fill="#475569"/>
+  <text x="480" y="387" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">區塊鏈領域：通證／代幣</text>
+  <text x="360" y="424" font-size="13" font-weight="700" fill="#051C2C">本質：鏈上可交易的數位資產憑證</text>
+  <text x="360" y="448" font-size="12.5" fill="#475569">• 代表權益、投票權或加密貨幣價值</text>
+  <text x="360" y="470" font-size="12.5" fill="#475569">• 類比：金融證券、籌碼或數位代幣</text>
+  <text x="360" y="492" font-size="12" fill="#64748B">場景：Web3 / 以太坊 / 數位資產</text>
+
+  <!-- Card 3: Security Token -->
+  <rect x="636" y="366" width="276" height="136" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="636" y="366" width="276" height="32" rx="8" fill="#475569"/>
+  <text x="774" y="387" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">資安領域：身份驗證令牌</text>
+  <text x="654" y="424" font-size="13" font-weight="700" fill="#051C2C">本質：系統授權與登入憑證字串</text>
+  <text x="654" y="448" font-size="12.5" fill="#475569">• 驗證使用者身分、控管 API 權限</text>
+  <text x="654" y="470" font-size="12.5" fill="#475569">• 類比：門禁卡、登機證、JWT 權杖</text>
+  <text x="654" y="492" font-size="12" fill="#64748B">場景：OAuth / JWT / 60天金鑰門禁</text>
+
+  <!-- Footer -->
+  <text x="48" y="526" font-size="11" fill="#94A3B8">資料來源：王平凡《一本書讀懂Token》（電子工業出版社，2026）前言 圖0-1、表0-1 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

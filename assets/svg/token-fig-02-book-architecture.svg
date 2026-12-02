@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 02 · 全書 9 章五階段邏輯骨架圖（MECE 結構化導覽）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">從「看懂底層計量」到「掌握成本、品質與 Agent 治理」的五步進階</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- 5 Columns Architecture -->
+  <!-- Stage 1 -->
+  <rect x="48" y="122" width="160" height="340" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="48" y="122" width="160" height="54" rx="10" fill="#051C2C"/>
+  <text x="128" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#38BDF8">STAGE 01 · 認知建立</text>
+  <text x="128" y="165" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">看見靜默計數器</text>
+  <rect x="60" y="192" width="136" height="54" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="70" y="213" font-size="12" font-weight="800" fill="#0284C7">前言 + 第 1 章</text>
+  <text x="70" y="233" font-size="11.5" fill="#334155">無所不在的計費單位</text>
+  <text x="64" y="274" font-size="12" fill="#334155">• 成本／速度／效果三角</text>
+  <text x="64" y="298" font-size="12" fill="#334155">• 廚師與食材核心類比</text>
+  <text x="64" y="322" font-size="12" fill="#334155">• 輕度數千 vs 重度2萬+</text>
+  <text x="64" y="346" font-size="12" fill="#334155">• 與手機流量的對照</text>
+  <rect x="60" y="408" width="136" height="40" rx="6" fill="#E0F2FE"/>
+  <text x="128" y="432" text-anchor="middle" font-size="12" font-weight="700" fill="#0369A1">簡報 P01 – P03</text>
+
+  <!-- Stage 2 -->
+  <rect x="224" y="122" width="160" height="340" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="224" y="122" width="160" height="54" rx="10" fill="#0F3554"/>
+  <text x="304" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#38BDF8">STAGE 02 · 底層機制</text>
+  <text x="304" y="165" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">分詞與思考引擎</text>
+  <rect x="236" y="192" width="136" height="54" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="246" y="213" font-size="12" font-weight="800" fill="#0284C7">第 2 章 + 第 3 章</text>
+  <text x="246" y="233" font-size="11.5" fill="#334155">BPE · 注意力 · 窗口</text>
+  <text x="240" y="274" font-size="12" fill="#334155">• BPE 壓縮與中英差異</text>
+  <text x="240" y="298" font-size="12" fill="#334155">• 圖片／語音／視頻換算</text>
+  <text x="240" y="322" font-size="12" fill="#334155">• 內部 4 步與自迴歸接龍</text>
+  <text x="240" y="346" font-size="12" fill="#334155">• 上下文工作臺面與 O(n²)</text>
+  <text x="240" y="370" font-size="12" fill="#334155">• 溫度 / Top-K / Top-P</text>
+  <rect x="236" y="408" width="136" height="40" rx="6" fill="#E0F2FE"/>
+  <text x="304" y="432" text-anchor="middle" font-size="12" font-weight="700" fill="#0369A1">簡報 P04 – P06</text>
+
+  <!-- Stage 3 -->
+  <rect x="400" y="122" width="160" height="340" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="400" y="122" width="160" height="54" rx="10" fill="#0284C7"/>
+  <text x="480" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#E0F2FE">STAGE 03 · 成本與選型</text>
+  <text x="480" y="165" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">帳單真相與避坑</text>
+  <rect x="412" y="192" width="136" height="54" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="422" y="213" font-size="12" font-weight="800" fill="#0284C7">第 4 章 + 第 5 章</text>
+  <text x="422" y="233" font-size="11.5" fill="#334155">計費結構 · 場景選型</text>
+  <text x="416" y="274" font-size="12" fill="#334155">• 輸出比輸入貴 3–5 倍</text>
+  <text x="416" y="298" font-size="12" fill="#334155">• 多輪歷史稅與 Agent 放大</text>
+  <text x="416" y="322" font-size="12" fill="#334155">• 緩存／批處理／蒸餾省錢</text>
+  <text x="416" y="346" font-size="12" fill="#334155">• 5 場景模型配置舒適區</text>
+  <text x="416" y="370" font-size="12" fill="#334155">• 5 大隱性計費陷阱</text>
+  <rect x="412" y="408" width="136" height="40" rx="6" fill="#E0F2FE"/>
+  <text x="480" y="432" text-anchor="middle" font-size="12" font-weight="700" fill="#0369A1">簡報 P07 – P09</text>
+
+  <!-- Stage 4 -->
+  <rect x="576" y="122" width="160" height="340" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8"/>
+  <rect x="576" y="122" width="160" height="54" rx="10" fill="#D97706"/>
+  <text x="656" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#FEF3C7">STAGE 04 · 思維躍遷</text>
+  <text x="656" y="165" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">六大核心推論</text>
+  <rect x="588" y="192" width="136" height="54" rx="6" fill="#FFFFFF" stroke="#FDE68A"/>
+  <text x="598" y="213" font-size="12" font-weight="800" fill="#B45309">第 6 章（靈魂章）</text>
+  <text x="598" y="233" font-size="11.5" fill="#78350F">從機制推導 AI 邊界</text>
+  <text x="592" y="274" font-size="12" fill="#78350F">• 幻覺不可消滅，靠 RAG</text>
+  <text x="592" y="298" font-size="12" fill="#78350F">• CoT 收窄預測空間</text>
+  <text x="592" y="322" font-size="12" fill="#78350F">• 思考 Token 3 問評估</text>
+  <text x="592" y="346" font-size="12" fill="#78350F">• 密度大於數量</text>
+  <text x="592" y="370" font-size="12" fill="#78350F">• 3 問查核與實習生心態</text>
+  <rect x="588" y="408" width="136" height="40" rx="6" fill="#FEF3C7"/>
+  <text x="656" y="432" text-anchor="middle" font-size="12" font-weight="700" fill="#92400E">簡報 P10 – P11</text>
+
+  <!-- Stage 5 -->
+  <rect x="752" y="122" width="160" height="340" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="752" y="122" width="160" height="54" rx="10" fill="#051C2C"/>
+  <text x="832" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#38BDF8">STAGE 05 · 實戰與未來</text>
+  <text x="832" y="165" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">落地與不變原理</text>
+  <rect x="764" y="192" width="136" height="54" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="774" y="213" font-size="12" font-weight="800" fill="#0284C7">第 7 – 9 章</text>
+  <text x="774" y="233" font-size="11.5" fill="#334155">提示詞 · 預算 · 趨勢</text>
+  <text x="768" y="274" font-size="12" fill="#334155">• 提示詞改寫 5 步法</text>
+  <text x="768" y="298" font-size="12" fill="#334155">• Agent 5 規則與對話錨點</text>
+  <text x="768" y="322" font-size="12" fill="#334155">• 預算 ROI 與三層工具棧</text>
+  <text x="768" y="346" font-size="12" fill="#334155">• 價格降 97%+ 曲線</text>
+  <text x="768" y="370" font-size="12" fill="#334155">• 學原理比學操作保值</text>
+  <rect x="764" y="408" width="136" height="40" rx="6" fill="#E0F2FE"/>
+  <text x="832" y="432" text-anchor="middle" font-size="12" font-weight="700" fill="#0369A1">簡報 P12 – P15</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="48" y="476" width="864" height="36" rx="6" fill="#051C2C"/>
+  <text x="480" y="499" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">核心貫穿主線：理解 Token 怎麼切、怎麼算、怎麼花 → 才能真正「說對話、控好費、管住 AI」</text>
+  <text x="48" y="528" font-size="11" fill="#94A3B8">資料來源：王平凡《一本書讀懂Token》（2026）全書目錄與結構萃取 ｜ AI 學習知識庫 AI-02</text>
+</svg>

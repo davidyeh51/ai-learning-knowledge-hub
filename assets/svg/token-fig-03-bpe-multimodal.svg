@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 03 · BPE 分詞規則、多模態消耗與自迴歸生成（第 2 章 圖2-1 &amp; 圖2-2 重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">Token 不是字數：高頻詞組合成整塊，多模態全部壓成 Token 逐顆接龍</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Panel: BPE Tokenization Examples -->
+  <rect x="48" y="114" width="424" height="236" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="68" y="142" font-size="14" font-weight="800" fill="#051C2C">一、BPE 分詞實例：字數 ≠ Token 數</text>
+
+  <!-- Table Header -->
+  <rect x="64" y="156" width="392" height="28" rx="4" fill="#051C2C"/>
+  <text x="80" y="175" font-size="12" font-weight="700" fill="#FFFFFF">輸入內容</text>
+  <text x="200" y="175" font-size="12" font-weight="700" fill="#FFFFFF">字數</text>
+  <text x="260" y="175" font-size="12" font-weight="700" fill="#FFFFFF">Token 數</text>
+  <text x="334" y="175" font-size="12" font-weight="700" fill="#FFFFFF">BPE 規律</text>
+
+  <!-- Rows -->
+  <text x="80" y="206" font-size="12.5" font-weight="700" fill="#051C2C">你好</text>
+  <text x="205" y="206" font-size="12.5" fill="#475569">2</text>
+  <text x="275" y="206" font-size="12.5" font-weight="800" fill="#0284C7">1</text>
+  <text x="334" y="206" font-size="11.5" fill="#475569">高頻詞組整塊合併</text>
+  <line x1="64" y1="216" x2="456" y2="216" stroke="#E2E8F0"/>
+
+  <text x="80" y="238" font-size="12.5" font-weight="700" fill="#051C2C">I love you</text>
+  <text x="200" y="238" font-size="12.5" fill="#475569">10</text>
+  <text x="275" y="238" font-size="12.5" font-weight="800" fill="#0284C7">3</text>
+  <text x="334" y="238" font-size="11.5" fill="#475569">英文常按詞切分</text>
+  <line x1="64" y1="248" x2="456" y2="248" stroke="#E2E8F0"/>
+
+  <text x="80" y="270" font-size="12.5" font-weight="700" fill="#051C2C">Hello, world!</text>
+  <text x="200" y="270" font-size="12.5" fill="#475569">12</text>
+  <text x="275" y="270" font-size="12.5" font-weight="800" fill="#0284C7">4</text>
+  <text x="334" y="270" font-size="11.5" fill="#475569">詞與標點各佔 1</text>
+  <line x1="64" y1="280" x2="456" y2="280" stroke="#E2E8F0"/>
+
+  <text x="80" y="302" font-size="12.5" font-weight="700" fill="#051C2C">氫氧化鈉</text>
+  <text x="205" y="302" font-size="12.5" fill="#475569">4</text>
+  <text x="268" y="302" font-size="12.5" font-weight="800" fill="#D97706">4–6</text>
+  <text x="334" y="302" font-size="11.5" fill="#B45309">低頻字逐字／字節拆</text>
+  <line x1="64" y1="312" x2="456" y2="312" stroke="#E2E8F0"/>
+
+  <text x="68" y="336" font-size="12" font-weight="700" fill="#051C2C">中英差距（GPT系）：</text>
+  <text x="192" y="336" font-size="12" fill="#334155">千字英文 ≈ 250 Token vs 千漢字 ≈ 800–1,200</text>
+
+  <!-- Right Panel: Multimodal Token Cost -->
+  <rect x="488" y="114" width="424" height="236" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="508" y="142" font-size="14" font-weight="800" fill="#051C2C">二、多模態 Token 消耗量級對比</text>
+
+  <!-- Bar 1: Audio -->
+  <text x="508" y="176" font-size="12.5" font-weight="700" fill="#051C2C">語音（1 分鐘轉文字）</text>
+  <rect x="668" y="162" width="42" height="20" rx="4" fill="#38BDF8"/>
+  <text x="718" y="177" font-size="12" font-weight="700" fill="#0369A1">150 – 250 Token</text>
+
+  <!-- Bar 2: Text -->
+  <text x="508" y="214" font-size="12.5" font-weight="700" fill="#051C2C">中文文章（1,000 漢字）</text>
+  <rect x="668" y="200" width="88" height="20" rx="4" fill="#0284C7"/>
+  <text x="764" y="215" font-size="12" font-weight="700" fill="#0369A1">800 – 1,200 Token</text>
+
+  <!-- Bar 3: Image -->
+  <text x="508" y="252" font-size="12.5" font-weight="700" fill="#051C2C">圖片（1080p 截圖切 Patch）</text>
+  <rect x="668" y="238" width="118" height="20" rx="4" fill="#0F3554"/>
+  <text x="794" y="253" font-size="12" font-weight="700" fill="#051C2C">1,000 – 2,000+</text>
+
+  <!-- Bar 4: Video -->
+  <text x="508" y="290" font-size="12.5" font-weight="700" fill="#B45309">視頻（1 分鐘抽幀處理）</text>
+  <rect x="668" y="276" width="164" height="20" rx="4" fill="#D97706"/>
+  <text x="840" y="291" font-size="12" font-weight="800" fill="#B45309">10,000+</text>
+
+  <rect x="508" y="312" width="384" height="28" rx="6" fill="#FEF3C7"/>
+  <text x="520" y="330" font-size="11.5" font-weight="700" fill="#92400E">省費心法：上傳圖片先壓縮解析度；能貼文字就別貼截圖！</text>
+
+  <!-- Bottom Panel: Autoregressive Generation (Fig 2-2) -->
+  <rect x="48" y="366" width="864" height="140" rx="10" fill="#051C2C"/>
+  <text x="68" y="394" font-size="14" font-weight="800" fill="#38BDF8">三、自迴歸接龍機制（圖 2-2）：AI 不是「想好再說」，而是逐顆 Token 往外吐</text>
+
+  <!-- Step boxes -->
+  <rect x="68" y="410" width="176" height="54" rx="6" fill="#0F3554" stroke="#38BDF8" stroke-width="1"/>
+  <text x="156" y="431" text-anchor="middle" font-size="11.5" font-weight="700" fill="#94A3B8">輸入固定不變</text>
+  <text x="156" y="451" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">「今天天氣怎麼樣？」</text>
+
+  <polygon points="252,435 266,435 266,430 276,438 266,446 266,441 252,441" fill="#38BDF8"/>
+
+  <rect x="282" y="410" width="144" height="54" rx="6" fill="#1E293B"/>
+  <text x="354" y="431" text-anchor="middle" font-size="11.5" fill="#94A3B8">步驟 1 預測</text>
+  <text x="354" y="451" text-anchor="middle" font-size="13" font-weight="800" fill="#FBBF24">→「今」</text>
+
+  <polygon points="434,435 448,435 448,430 458,438 448,446 448,441 434,441" fill="#38BDF8"/>
+
+  <rect x="464" y="410" width="164" height="54" rx="6" fill="#1E293B"/>
+  <text x="546" y="431" text-anchor="middle" font-size="11.5" fill="#94A3B8">步驟 2（輸入+今）</text>
+  <text x="546" y="451" text-anchor="middle" font-size="13" font-weight="800" fill="#FBBF24">→「今天」</text>
+
+  <polygon points="636,435 650,435 650,430 660,438 650,446 650,441 636,441" fill="#38BDF8"/>
+
+  <rect x="666" y="410" width="226" height="54" rx="6" fill="#0284C7"/>
+  <text x="779" y="431" text-anchor="middle" font-size="11.5" fill="#E0F2FE">步驟 N 串行累加</text>
+  <text x="779" y="451" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">「今天天氣晴朗，約 25℃…」</text>
+
+  <text x="68" y="492" font-size="12" fill="#CBD5E1">★ 關鍵後果：每生成 1 個字都要重新看一遍前面所有內容 → 輸出無法並行（更貴），且前面錯一字後面就會一路圓謊！</text>
+  <text x="48" y="528" font-size="11" fill="#94A3B8">資料來源：王平凡《一本書讀懂Token》（2026）第 2 章 表/圖2-1、圖2-2 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

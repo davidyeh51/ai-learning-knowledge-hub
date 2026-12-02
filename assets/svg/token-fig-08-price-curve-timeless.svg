@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 08 · Token 價格曲線與不變原理層（第 9 章 圖9-1 &amp; 圖9-2 重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">單價 3 年暴跌 97%+，操作技巧半年過時，唯有「底層原理」五年保值</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Panel: Price Drop Curve (Fig 9-1) -->
+  <rect x="48" y="114" width="446" height="388" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="68" y="142" font-size="14" font-weight="800" fill="#051C2C">一、百萬 Token 價格 3 年降幅 ＞ 97%（圖 9-1）</text>
+
+  <!-- Chart Axes -->
+  <line x1="94" y1="170" x2="94" y2="396" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="94" y1="396" x2="466" y2="396" stroke="#64748B" stroke-width="1.5"/>
+
+  <!-- Horizontal Gridlines -->
+  <line x1="94" y1="184" x2="466" y2="184" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <line x1="94" y1="242" x2="466" y2="242" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <line x1="94" y1="300" x2="466" y2="300" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <line x1="94" y1="358" x2="466" y2="358" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+
+  <!-- Y-axis labels (log-like visual scale) -->
+  <text x="86" y="188" text-anchor="end" font-size="11" fill="#475569">$60</text>
+  <text x="86" y="246" text-anchor="end" font-size="11" fill="#475569">$10</text>
+  <text x="86" y="304" text-anchor="end" font-size="11" fill="#475569">$2</text>
+  <text x="86" y="362" text-anchor="end" font-size="11" fill="#475569">$0.50</text>
+
+  <!-- Shaded area under curve -->
+  <polygon points="114,184 168,220 222,248 276,280 330,316 384,358 442,382 442,396 114,396" fill="#0284C7" fill-opacity="0.12"/>
+  <!-- Curve Line -->
+  <polyline points="114,184 168,220 222,248 276,280 330,316 384,358 442,382" fill="none" stroke="#0284C7" stroke-width="3"/>
+
+  <!-- Data Points & Labels -->
+  <circle cx="114" cy="184" r="4.5" fill="#051C2C"/>
+  <text x="114" y="173" text-anchor="middle" font-size="11" font-weight="800" fill="#051C2C">$60</text>
+  <text x="114" y="414" text-anchor="middle" font-size="10" fill="#64748B">23年初</text>
+
+  <circle cx="168" cy="220" r="4" fill="#0284C7"/>
+  <text x="174" y="210" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0369A1">$20</text>
+  <text x="168" y="414" text-anchor="middle" font-size="10" fill="#64748B">23年末</text>
+
+  <circle cx="222" cy="248" r="4" fill="#0284C7"/>
+  <text x="228" y="238" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0369A1">$10</text>
+  <text x="222" y="414" text-anchor="middle" font-size="10" fill="#64748B">24年中</text>
+
+  <circle cx="276" cy="280" r="4" fill="#0284C7"/>
+  <text x="282" y="270" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0369A1">$5</text>
+  <text x="276" y="414" text-anchor="middle" font-size="10" fill="#64748B">24年末</text>
+
+  <circle cx="330" cy="316" r="4" fill="#0284C7"/>
+  <text x="336" y="306" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0369A1">$2</text>
+  <text x="330" y="414" text-anchor="middle" font-size="10" fill="#64748B">25年中</text>
+
+  <circle cx="384" cy="358" r="4" fill="#0284C7"/>
+  <text x="390" y="348" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0369A1">$0.50</text>
+  <text x="384" y="414" text-anchor="middle" font-size="10" fill="#64748B">25年末</text>
+
+  <circle cx="442" cy="382" r="5" fill="#D97706"/>
+  <text x="442" y="370" text-anchor="middle" font-size="11" font-weight="800" fill="#B45309">$0.20</text>
+  <text x="442" y="414" text-anchor="middle" font-size="10" font-weight="700" fill="#B45309">26年中</text>
+
+  <!-- Callout Box in Chart -->
+  <rect x="260" y="168" width="194" height="58" rx="8" fill="#051C2C"/>
+  <text x="357" y="191" text-anchor="middle" font-size="13" font-weight="800" fill="#FBBF24">3 年降幅 ＞ 97%</text>
+  <text x="357" y="212" text-anchor="middle" font-size="11" fill="#E2E8F0">芯片·模型效率·量化·競爭驅動</text>
+
+  <rect x="68" y="434" width="406" height="52" rx="6" fill="#FEF3C7"/>
+  <text x="80" y="455" font-size="11.5" font-weight="700" fill="#92400E">關鍵悖論：單價雖狂跌，但 Agent 與多模態讓總用量暴增，</text>
+  <text x="80" y="475" font-size="11.5" font-weight="700" fill="#92400E">「總支出仍在上升」，成本與品質意識永遠不會過時！</text>
+
+  <!-- Right Panel: Mutable vs Timeless (Fig 9-2) -->
+  <rect x="510" y="114" width="402" height="176" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="510" y="114" width="402" height="32" rx="8" fill="#64748B"/>
+  <text x="530" y="135" font-size="13" font-weight="800" fill="#FFFFFF">會變的（操作層 · 半年就更新）</text>
+  <text x="530" y="172" font-size="12.5" fill="#475569">→ 具體模型型號與榜單排名</text>
+  <text x="530" y="196" font-size="12.5" fill="#475569">→ 各平台 Token 報價與免費額度規則</text>
+  <text x="530" y="220" font-size="12.5" fill="#475569">→ 產品 UI、按鈕位置與介面交互</text>
+  <text x="530" y="244" font-size="12.5" fill="#475569">→ 上下文窗口具體數值（128K / 1M / 2M）</text>
+  <text x="530" y="268" font-size="12.5" fill="#475569">→ 短期熱門提示詞咒語與新參數開關</text>
+
+  <rect x="510" y="304" width="402" height="198" rx="10" fill="#051C2C" stroke="#0284C7" stroke-width="2"/>
+  <rect x="510" y="304" width="402" height="32" rx="8" fill="#0284C7"/>
+  <text x="530" y="325" font-size="13" font-weight="800" fill="#FFFFFF">★ 不變的（原理層 · 5 年後依然保值）</text>
+  <text x="530" y="362" font-size="12.5" font-weight="700" fill="#FFFFFF">★ AI 仍按 Token 計量與計費（含多模態與 Agent）</text>
+  <text x="530" y="386" font-size="12.5" font-weight="700" fill="#FFFFFF">★ 上下文窗口永遠存在「有限容量」與注意力邊界</text>
+  <text x="530" y="410" font-size="12.5" font-weight="700" fill="#FFFFFF">★ 輸出 Token 永遠比輸入更消耗算力（貴 2–5 倍）</text>
+  <text x="530" y="434" font-size="12.5" font-weight="700" fill="#FBBF24">★ AI 沒有內建「事實核查」步驟（幻覺必防）</text>
+  <text x="530" y="458" font-size="12.5" font-weight="700" fill="#FBBF24">★ 注意力會被無效內容稀釋（密度＞數量）</text>
+  <text x="530" y="482" font-size="12.5" font-weight="700" fill="#38BDF8">★ 「說對」永遠比「多說」或「少說」更重要</text>
+
+  <text x="48" y="528" font-size="11" fill="#94A3B8">資料來源：王平凡《一本書讀懂Token》（2026）第 9 章 圖9-1、圖9-2 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

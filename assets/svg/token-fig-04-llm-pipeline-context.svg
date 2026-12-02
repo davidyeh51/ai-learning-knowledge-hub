@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 04 · 大模型內部 4 步處理與上下文工作臺面（第 3 章 圖3-1 &amp; 圖3-3 重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">AI 沒有「長期記憶」：所有推理都在一張有限的工作臺面上逐次重算</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top Section: 4 Internal Steps -->
+  <text x="48" y="124" font-size="14" font-weight="800" fill="#051C2C">一、大模型內部處理 4 步驟（圖 3-1）</text>
+
+  <rect x="48" y="138" width="194" height="94" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="64" y="162" font-size="11.5" font-weight="800" fill="#0284C7">STEP 1 · 編碼 Embedding</text>
+  <text x="64" y="186" font-size="14" font-weight="800" fill="#051C2C">文字轉成高維向量</text>
+  <text x="64" y="210" font-size="11.5" fill="#475569">語意相近的詞在空間中靠近</text>
+
+  <polygon points="248,182 262,182 262,177 272,185 262,193 262,188 248,188" fill="#0284C7"/>
+
+  <rect x="278" y="138" width="204" height="94" rx="8" fill="#F0F9FF" stroke="#0284C7" stroke-width="2"/>
+  <text x="294" y="162" font-size="11.5" font-weight="800" fill="#0284C7">STEP 2 · 注意力 Attention</text>
+  <text x="294" y="186" font-size="14" font-weight="800" fill="#051C2C">計算 Token 間關聯權重</text>
+  <text x="294" y="210" font-size="11.5" fill="#0369A1">計算量呈 O(n²) 平方暴增</text>
+
+  <polygon points="488,182 502,182 502,177 512,185 502,193 502,188 488,188" fill="#0284C7"/>
+
+  <rect x="518" y="138" width="184" height="94" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="534" y="162" font-size="11.5" font-weight="800" fill="#0284C7">STEP 3 · 機率預測</text>
+  <text x="534" y="186" font-size="14" font-weight="800" fill="#051C2C">計算詞表機率分布</text>
+  <text x="534" y="210" font-size="11.5" fill="#475569">溫度 / Top-K / Top-P 採樣</text>
+
+  <polygon points="708,182 722,182 722,177 732,185 722,193 722,188 708,188" fill="#0284C7"/>
+
+  <rect x="738" y="138" width="174" height="94" rx="8" fill="#051C2C"/>
+  <text x="754" y="162" font-size="11.5" font-weight="800" fill="#38BDF8">STEP 4 · 解碼輸出</text>
+  <text x="754" y="186" font-size="14" font-weight="800" fill="#FFFFFF">還原為人類文字</text>
+  <text x="754" y="210" font-size="11.5" fill="#CBD5E1">流式吐出並接回下一輪</text>
+
+  <!-- Bottom Section: Context Window Workbench (Fig 3-3) -->
+  <text x="48" y="266" font-size="14" font-weight="800" fill="#051C2C">二、上下文窗口＝「工作臺面」（圖 3-3）：滿了，最早說的話就會滑下去被忘掉</text>
+
+  <!-- Dropped card (Forgotten) -->
+  <rect x="54" y="378" width="116" height="68" rx="8" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="112" y="404" text-anchor="middle" font-size="12" font-weight="800" fill="#B91C1C">最早的對話</text>
+  <text x="112" y="424" text-anchor="middle" font-size="11.5" fill="#DC2626">滑出臺面 → 忘了！</text>
+  <path d="M 192 330 Q 150 342 126 374" fill="none" stroke="#EF4444" stroke-width="2" stroke-dasharray="4,3"/>
+
+  <!-- Workbench Surface -->
+  <rect x="200" y="348" width="440" height="14" rx="4" fill="#051C2C"/>
+  <rect x="224" y="362" width="12" height="72" fill="#64748B"/>
+  <rect x="604" y="362" width="12" height="72" fill="#64748B"/>
+  <text x="420" y="392" text-anchor="middle" font-size="12.5" font-weight="700" fill="#475569">上下文窗口（檯面就這麼大：4 層內容共搶空間）</text>
+  <text x="420" y="414" text-anchor="middle" font-size="11.5" fill="#64748B">System Prompt + 歷史對話 + 新問題 + AI 本輪回覆</text>
+
+  <!-- Cards on Workbench -->
+  <rect x="212" y="290" width="96" height="54" rx="6" fill="#E2E8F0" stroke="#94A3B8"/>
+  <text x="260" y="314" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">系統設定</text>
+  <text x="260" y="332" text-anchor="middle" font-size="10.5" fill="#64748B">背景規則</text>
+
+  <rect x="316" y="290" width="96" height="54" rx="6" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="364" y="314" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0369A1">第 2–5 輪</text>
+  <text x="364" y="332" text-anchor="middle" font-size="10.5" fill="#0284C7">歷史問答</text>
+
+  <rect x="420" y="290" width="96" height="54" rx="6" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="468" y="314" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0369A1">第 6–9 輪</text>
+  <text x="468" y="332" text-anchor="middle" font-size="10.5" fill="#0284C7">越堆越滿</text>
+
+  <rect x="524" y="280" width="112" height="60" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="580" y="305" text-anchor="middle" font-size="12" font-weight="800" fill="#92400E">剛說的新話</text>
+  <text x="580" y="325" text-anchor="middle" font-size="10.5" fill="#B45309">擠不下了 → 往前推</text>
+
+  <!-- Right Callout: 4 Anti-Forgetting Tactics -->
+  <rect x="664" y="280" width="248" height="218" rx="10" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.5"/>
+  <rect x="664" y="280" width="248" height="32" rx="8" fill="#0284C7"/>
+  <text x="788" y="301" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">防 AI 遺忘 4 招實戰法</text>
+  <text x="680" y="336" font-size="12.5" font-weight="700" fill="#051C2C">1. 換話題就開新對話</text>
+  <text x="692" y="354" font-size="11.5" fill="#475569">清空舊檯面，避免稀釋注意力</text>
+  <text x="680" y="380" font-size="12.5" font-weight="700" fill="#051C2C">2. 定期重申核心設定</text>
+  <text x="692" y="398" font-size="11.5" fill="#475569">把關鍵約束拉回最新位置</text>
+  <text x="680" y="424" font-size="12.5" font-weight="700" fill="#051C2C">3. 備妥 500–1,000 字背景包</text>
+  <text x="692" y="442" font-size="11.5" fill="#475569">開新窗一貼即恢復專案狀態</text>
+  <text x="680" y="468" font-size="12.5" font-weight="700" fill="#051C2C">4. 滿前讓 AI 先做摘要</text>
+  <text x="692" y="486" font-size="11.5" fill="#475569">提煉結論帶進新對話接續</text>
+
+  <text x="48" y="528" font-size="11" fill="#94A3B8">資料來源：王平凡《一本書讀懂Token》（2026）第 3 章 圖3-1、圖3-3 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

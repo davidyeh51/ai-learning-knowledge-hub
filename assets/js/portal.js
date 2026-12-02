@@ -14,22 +14,31 @@
     searchIndex: [],
     promptsData: null,
     activeBookCat: 'all',
+    activeSvgBook: 'all',
     activePromptCat: 'all',
     promptQuery: '',
     notes: [],
   };
 
   const SVG_GALLERY = [
-    { file: 'assets/svg/fig-01-formula-paradigm.svg', code: 'FIG 01', title: '傳統 vs AI 學習公式 ＋ 三大痛點破局', ref: '前言圖 ＋ 圖 1.1 重繪', slide: 'decks/ai-learning-assistant.html#slide-1' },
-    { file: 'assets/svg/fig-02-book-architecture.svg', code: 'FIG 02', title: '全書 11 章五階學習作業系統骨架圖', ref: '全書邏輯總覽', slide: 'decks/ai-learning-assistant.html#slide-2' },
-    { file: 'assets/svg/fig-03-framework-prompt-tiers.svg', code: 'FIG 03', title: '框架思維三支柱 × 入門三維 × 提問四層次階梯', ref: '圖 1.2 ＋ 圖 2.1 ＋ 圖 2.3 重繪', slide: 'decks/ai-learning-assistant.html#slide-4' },
-    { file: 'assets/svg/fig-04-metanarrative-bloom.svg', code: 'FIG 04', title: '元敘事四步反思引擎 × 智能導師布魯姆六層金字塔', ref: '第 2.5 節 ＋ 第 3.2 節重構', slide: 'decks/ai-learning-assistant.html#slide-5' },
-    { file: 'assets/svg/fig-05-classic-models-matrix.svg', code: 'FIG 05', title: '四大經典思維模型：刻意練習 × SQ3R × POA × 第一性原理', ref: '圖 5.1 至圖 5.5 整合重繪', slide: 'decks/ai-learning-assistant.html#slide-7' },
-    { file: 'assets/svg/fig-06-planning-workflow.svg', code: 'FIG 06', title: '最佳學習策略五步 × 三段規劃模板 × NLP 六層解碼', ref: '圖 6.1 ＋ 圖 6.2 ＋ 第 7.5 節', slide: 'decks/ai-learning-assistant.html#slide-9' },
-    { file: 'assets/svg/fig-07-error-loop-selflearn.svg', code: 'FIG 07', title: '錯題五步閉環 × 陌生領域三步 × 跨界五步與專家三略', ref: 'Ch8 ＋ 圖 9.1 / 9.2 / 9.3 重繪', slide: 'decks/ai-learning-assistant.html#slide-11' },
-    { file: 'assets/svg/fig-08-brain-memory-system.svg', code: 'FIG 08', title: '左右腦協同 × 記不住五大真因 × 三大記憶術對照', ref: '圖 10.1 至圖 10.6 重繪', slide: 'decks/ai-learning-assistant.html#slide-12' },
-    { file: 'assets/svg/fig-09-cornell-ai-system.svg', code: 'FIG 09', title: '康奈爾筆記三區黃金佈局 × 六類有效提問飛輪', ref: '圖 11.1 ＋ 圖 11.2 重繪', slide: 'decks/ai-learning-assistant.html#slide-13' },
-    { file: 'assets/svg/fig-10-argument-synthesis.svg', code: 'FIG 10', title: '全書 11 章論證脈絡因果疊代閉環圖', ref: '全書邏輯串聯原創圖', slide: 'decks/ai-learning-assistant.html#slide-14' },
+    { book: 'AI-02', file: 'assets/svg/token-fig-01-energy-chain.svg', code: 'AI-02 · FIG 01', title: '能源→Token→智能價值鏈 × 三個 Token 本質對照', ref: '前言 圖0-1 ＋ 表0-1 重繪', slide: 'decks/understand-token.html#slide-1' },
+    { book: 'AI-02', file: 'assets/svg/token-fig-02-book-architecture.svg', code: 'AI-02 · FIG 02', title: '《一本書讀懂Token》全書 9 章五階段邏輯骨架圖', ref: '全書邏輯總覽', slide: 'decks/understand-token.html#slide-2' },
+    { book: 'AI-02', file: 'assets/svg/token-fig-03-bpe-multimodal.svg', code: 'AI-02 · FIG 03', title: 'BPE 分詞實例 × 多模態消耗量級 × 自迴歸接龍', ref: '第 2 章 圖2-1 ＋ 圖2-2 重繪', slide: 'decks/understand-token.html#slide-4' },
+    { book: 'AI-02', file: 'assets/svg/token-fig-04-llm-pipeline-context.svg', code: 'AI-02 · FIG 04', title: '大模型內部 4 步處理 × 上下文工作臺面防遺忘 4 招', ref: '第 3 章 圖3-1 ＋ 圖3-3 重繪', slide: 'decks/understand-token.html#slide-6' },
+    { book: 'AI-02', file: 'assets/svg/token-fig-05-cost-snowball-agent.svg', code: 'AI-02 · FIG 05', title: '多輪歷史稅 × Agent 8 步放大器 × 三大省費機制', ref: '第 4 章 圖4-2 ＋ 圖4-3 重繪', slide: 'decks/understand-token.html#slide-7' },
+    { book: 'AI-02', file: 'assets/svg/token-fig-06-six-inferences.svg', code: 'AI-02 · FIG 06', title: 'Token 機制推導出的 6 大 AI 使用鐵律矩陣', ref: '第 6 章 6.1–6.6 節整理', slide: 'decks/understand-token.html#slide-10' },
+    { book: 'AI-02', file: 'assets/svg/token-fig-07-prompt-agent-playbook.svg', code: 'AI-02 · FIG 07', title: '高效提示詞 5 步改寫 × Agent 控費 5 規則 × ROI 公式', ref: '第 7 章 7.1–7.5 節藍圖', slide: 'decks/understand-token.html#slide-12' },
+    { book: 'AI-02', file: 'assets/svg/token-fig-08-price-curve-timeless.svg', code: 'AI-02 · FIG 08', title: 'Token 價格 97%+ 下降曲線 × 會變操作層 vs 不變原理層', ref: '第 9 章 圖9-1 ＋ 圖9-2 重繪', slide: 'decks/understand-token.html#slide-15' },
+    { book: 'AI-01', file: 'assets/svg/fig-01-formula-paradigm.svg', code: 'AI-01 · FIG 01', title: '傳統 vs AI 學習公式 ＋ 三大痛點破局', ref: '前言圖 ＋ 圖 1.1 重繪', slide: 'decks/ai-learning-assistant.html#slide-1' },
+    { book: 'AI-01', file: 'assets/svg/fig-02-book-architecture.svg', code: 'AI-01 · FIG 02', title: '全書 11 章五階學習作業系統骨架圖', ref: '全書邏輯總覽', slide: 'decks/ai-learning-assistant.html#slide-2' },
+    { book: 'AI-01', file: 'assets/svg/fig-03-framework-prompt-tiers.svg', code: 'AI-01 · FIG 03', title: '框架思維三支柱 × 入門三維 × 提問四層次階梯', ref: '圖 1.2 ＋ 圖 2.1 ＋ 圖 2.3 重繪', slide: 'decks/ai-learning-assistant.html#slide-4' },
+    { book: 'AI-01', file: 'assets/svg/fig-04-metanarrative-bloom.svg', code: 'AI-01 · FIG 04', title: '元敘事四步反思引擎 × 智能導師布魯姆六層金字塔', ref: '第 2.5 節 ＋ 第 3.2 節重構', slide: 'decks/ai-learning-assistant.html#slide-5' },
+    { book: 'AI-01', file: 'assets/svg/fig-05-classic-models-matrix.svg', code: 'AI-01 · FIG 05', title: '四大經典思維模型：刻意練習 × SQ3R × POA × 第一性原理', ref: '圖 5.1 至圖 5.5 整合重繪', slide: 'decks/ai-learning-assistant.html#slide-7' },
+    { book: 'AI-01', file: 'assets/svg/fig-06-planning-workflow.svg', code: 'AI-01 · FIG 06', title: '最佳學習策略五步 × 三段規劃模板 × NLP 六層解碼', ref: '圖 6.1 ＋ 圖 6.2 ＋ 第 7.5 節', slide: 'decks/ai-learning-assistant.html#slide-9' },
+    { book: 'AI-01', file: 'assets/svg/fig-07-error-loop-selflearn.svg', code: 'AI-01 · FIG 07', title: '錯題五步閉環 × 陌生領域三步 × 跨界五步與專家三略', ref: 'Ch8 ＋ 圖 9.1 / 9.2 / 9.3 重繪', slide: 'decks/ai-learning-assistant.html#slide-11' },
+    { book: 'AI-01', file: 'assets/svg/fig-08-brain-memory-system.svg', code: 'AI-01 · FIG 08', title: '左右腦協同 × 記不住五大真因 × 三大記憶術對照', ref: '圖 10.1 至圖 10.6 重繪', slide: 'decks/ai-learning-assistant.html#slide-12' },
+    { book: 'AI-01', file: 'assets/svg/fig-09-cornell-ai-system.svg', code: 'AI-01 · FIG 09', title: '康奈爾筆記三區黃金佈局 × 六類有效提問飛輪', ref: '圖 11.1 ＋ 圖 11.2 重繪', slide: 'decks/ai-learning-assistant.html#slide-13' },
+    { book: 'AI-01', file: 'assets/svg/fig-10-argument-synthesis.svg', code: 'AI-01 · FIG 10', title: '全書 11 章論證脈絡因果疊代閉環圖', ref: '全書邏輯串聯原創圖', slide: 'decks/ai-learning-assistant.html#slide-14' },
   ];
 
   function highlightText(text, terms) {
@@ -274,18 +283,42 @@
     bindSvgZoomTriggers(grid);
   }
 
-  /* ---------------- 10 Redrawn SVG Gallery ---------------- */
+  /* ---------------- 18 Redrawn SVG Gallery ---------------- */
+  function renderSvgBookTabs() {
+    const wrap = document.getElementById('svgBookTabs');
+    if (!wrap) return;
+    const tabs = [
+      { id: 'all', label: `全部圖解 (${SVG_GALLERY.length})` },
+      { id: 'AI-02', label: 'AI-02 讀懂 Token (8)' },
+      { id: 'AI-01', label: 'AI-01 學習助手 (10)' },
+    ];
+    wrap.innerHTML = tabs.map((t) => `
+      <button class="tab-btn ${t.id === state.activeSvgBook ? 'active' : ''}" data-svg-book="${esc(t.id)}">${esc(t.label)}</button>
+    `).join('');
+    wrap.querySelectorAll('[data-svg-book]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.activeSvgBook = btn.getAttribute('data-svg-book');
+        renderSvgBookTabs();
+        renderSvgGallery();
+      });
+    });
+  }
+
   function renderSvgGallery() {
+    renderSvgBookTabs();
     const grid = document.getElementById('svgGalleryGrid');
     if (!grid) return;
-    grid.innerHTML = SVG_GALLERY.map((item) => `
+    const list = state.activeSvgBook === 'all'
+      ? SVG_GALLERY
+      : SVG_GALLERY.filter((item) => item.book === state.activeSvgBook);
+    grid.innerHTML = list.map((item) => `
       <div class="svg-card">
         <div class="svg-thumb" data-zoom-svg="${esc(item.file)}" data-zoom-title="${esc(item.code)} · ${esc(item.title)}">
           <img src="${esc(item.file)}" alt="${esc(item.title)}" loading="lazy">
         </div>
         <div class="svg-info">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
-            <span class="pill pill-navy">${esc(item.code)}</span>
+            <span class="pill ${item.book === 'AI-02' ? 'pill-blue' : 'pill-navy'}">${esc(item.code)}</span>
             <span style="font-size:11px;color:#64748B;">${esc(item.ref)}</span>
           </div>
           <div style="font-weight:800;font-size:14px;color:#051C2C;">${esc(item.title)}</div>
