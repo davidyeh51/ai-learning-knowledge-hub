@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 03 · 知識價值「3+1」閉環循環 × 三大流向優先級 × 三層大腦躍遷（第 3–4 章重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">只存不轉只是死庫存：經「提煉→流動→沉澱→再調用」，再靠團隊公腦放大 15 倍價值</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Half: 3+1 Closed Loop & 3 Flows (Ch 3) -->
+  <rect x="48" y="114" width="440" height="388" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="68" y="142" font-size="14" font-weight="800" fill="#051C2C">一、Resources → Area 知識價值「3+1」閉環（圖 3-1）</text>
+
+  <!-- 4 Cycle Nodes -->
+  <rect x="68" y="158" width="186" height="72" rx="8" fill="#0284C7"/>
+  <text x="84" y="182" font-size="13" font-weight="800" fill="#FFFFFF">1. 提煉（升級資產）</text>
+  <text x="84" y="202" font-size="11" fill="#E0F2FE">把原始素材加工為可用資產</text>
+  <text x="84" y="218" font-size="10.5" fill="#FBBF24">純搬運檔案 ≠ 有效知識流動</text>
+
+  <rect x="282" y="158" width="186" height="72" rx="8" fill="#051C2C"/>
+  <text x="298" y="182" font-size="13" font-weight="800" fill="#38BDF8">2. 流動（對接場景）</text>
+  <text x="298" y="202" font-size="11" fill="#FFFFFF">流向當下任務／長期知識庫</text>
+  <text x="298" y="218" font-size="10.5" fill="#CBD5E1">價值狀態迭代，服務具體產出</text>
+
+  <rect x="282" y="248" width="186" height="72" rx="8" fill="#0F3554"/>
+  <text x="298" y="272" font-size="13" font-weight="800" fill="#FBBF24">3. 沉澱（結項保值）</text>
+  <text x="298" y="292" font-size="11" fill="#E2E8F0">完案覆盤歸檔 03_歸檔＋</text>
+  <text x="298" y="308" font-size="10.5" fill="#CBD5E1">個人經驗與偏好寫入 Personal</text>
+
+  <rect x="68" y="248" width="186" height="72" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8"/>
+  <text x="84" y="272" font-size="13" font-weight="800" fill="#B45309">+1. 再調用（激活循環）</text>
+  <text x="84" y="292" font-size="11" fill="#78350F">下次新任務檢索複用＋二次提煉</text>
+  <text x="84" y="308" font-size="10.5" fill="#92400E">避免歸檔淪為靜態「死庫」</text>
+
+  <!-- Priority Principle -->
+  <rect x="68" y="336" width="400" height="150" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="84" y="360" font-size="13" font-weight="800" fill="#051C2C">流向「三問法」＆ 優先級原則（3.2.4 / 3.3.3 節）</text>
+  <text x="84" y="384" font-size="11.5" font-weight="700" fill="#0284C7">優先 1｜當下立刻要用？ → 流入 Area/01_任務（先兌現即時價值）</text>
+  <text x="84" y="408" font-size="11.5" font-weight="700" fill="#051C2C">優先 2｜可重複複用？ → 提煉進 Area/02_知識（思維／實操／查詢工具）</text>
+  <text x="84" y="432" font-size="11.5" font-weight="700" fill="#475569">優先 3｜已結項備查？ → 覆盤打包進 Area/03_歸檔（儲備未來）</text>
+  <text x="84" y="462" font-size="11" fill="#64748B">※ 三問皆否 → 暫留 Resources 等候挖掘，切忌為了分類而硬擠！</text>
+
+  <!-- Right Half: Three Brains Scaling (Ch 4) -->
+  <rect x="504" y="114" width="408" height="388" rx="10" fill="#051C2C"/>
+  <text x="524" y="142" font-size="14" font-weight="800" fill="#38BDF8">二、從個人大腦 → 團隊公腦 → 開放大腦（第 4 章）</text>
+  <text x="524" y="162" font-size="11.5" fill="#CBD5E1">知識價值隨複用人數與迭代次數呈乘法成長（表 4-1）</text>
+
+  <rect x="524" y="180" width="368" height="84" rx="8" fill="#0F3554" stroke="#38BDF8"/>
+  <text x="540" y="204" font-size="13" font-weight="800" fill="#FFFFFF">🧠 Layer 1｜個人知識庫（個人大腦）</text>
+  <text x="540" y="226" font-size="11.5" fill="#CBD5E1">• 包含完整 IRAP；其中 <tspan font-weight="700" fill="#FBBF24">Personal 個人隱私永遠不共享</tspan></text>
+  <text x="540" y="246" font-size="11.5" fill="#94A3B8">• 價值基數 = 1（僅服務單人單場景）</text>
+
+  <rect x="524" y="276" width="368" height="94" rx="8" fill="#0284C7"/>
+  <text x="540" y="300" font-size="13" font-weight="800" fill="#FFFFFF">🏢 Layer 2｜團隊共享知識庫（團隊公腦）</text>
+  <text x="540" y="322" font-size="11.5" fill="#E0F2FE">• 把 Area 內的 SOP／覆盤／研報開放團隊直問，取代反覆問老員工</text>
+  <text x="540" y="342" font-size="11.5" font-weight="800" fill="#FEF3C7">★ 乘法效應（4.3 節）：5 人複用 × 3 次迭代 ＝ 15 倍價值！</text>
+  <text x="540" y="360" font-size="11" fill="#E0F2FE">（風險控管：共享前須完成脫敏與分級權限控管）</text>
+
+  <rect x="524" y="382" width="368" height="102" rx="8" fill="#1E293B" stroke="#F59E0B"/>
+  <text x="540" y="406" font-size="13" font-weight="800" fill="#FBBF24">🌐 Layer 3｜公開／訂閱知識庫（開放大腦）</text>
+  <text x="540" y="428" font-size="11.5" fill="#E2E8F0">• 訂閱垂直領域公開知識庫（考研/程式/產業研究）直接線上提問</text>
+  <text x="540" y="448" font-size="11.5" fill="#E2E8F0">• 將合規原創知識庫結合 Skill 透過「知識號」對外變現（知識付費 2.0）</text>
+  <text x="540" y="470" font-size="11" fill="#38BDF8">提示：三類資產可一鍵同步連接至 WorkBuddy 進行自動化交付！</text>
+
+  <text x="48" y="526" font-size="11" fill="#94A3B8">資料來源：孟凡雲《ima×WorkBuddy實戰》（2026）第 3 章 圖3-1、3.2–3.3 節 與 第 4 章 表4-1、4.2–4.3 節 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>《ima×WorkBuddy實戰：讓懂你的AI高效做事》10 分鐘麥肯錫導讀簡報｜AI 學習知識庫</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/portal.css">
+  <link rel="stylesheet" href="../assets/css/deck.css">
+</head>
+<body class="deck-page">
+
+  <!-- ==================== 60 天強制輪替金鑰門禁畫面 ==================== -->
+  <div id="authGateOverlay" class="gate-overlay">
+    <div class="gate-card">
+      <div class="gate-header">
+        <div class="gate-eyebrow">AI LEARNING HUB · PROTECTED 10-MIN BRIEFING DECK</div>
+        <h1 class="gate-title">《ima×WorkBuddy實戰》</h1>
+        <p class="gate-sub">請輸入有效之 60 天存取金鑰以開啟麥肯錫 10 分鐘導讀簡報</p>
+      </div>
+      <div class="gate-body">
+        <form id="gateUnlockForm" autocomplete="off">
+          <label class="form-label" for="gateKeyInput">存取金鑰（Access Key）</label>
+          <input id="gateKeyInput" type="password" class="form-input key-input" placeholder="AILR-XXXX-XXXX 或 TEAM-XXXX-XXXX" required>
+          <div id="gateErrorMsg" class="gate-error hidden"></div>
+          <button id="gateSubmitBtn" type="submit" class="btn btn-primary btn-full">驗證金鑰並開啟簡報 →</button>
+        </form>
+        <div class="gate-footer-note">
+          <a href="../index.html" style="color:#0284C7;text-decoration:none;font-weight:700;">← 返回知識庫首頁</a>
+          <span>60 天輪替保護</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 授權後 15 頁麥肯錫 10 分鐘簡報 ==================== -->
+  <div id="protectedAppRoot" class="hidden" style="display:flex;flex-direction:column;min-height:100vh;">
+
+    <header class="deck-toolbar">
+      <div class="deck-toolbar-left">
+        <a href="../index.html" class="deck-back-link">← 返回 AI 學習知識庫</a>
+        <span class="deck-doc-title">AI-04｜《ima×WorkBuddy實戰：讓懂你的AI高效做事》10 分鐘麥肯錫導讀</span>
+        <span id="slideCounter" class="pill pill-gold">第 1 / 15 頁</span>
+      </div>
+      <div class="deck-toolbar-right">
+        <span id="keyRotationPill" class="rotation-pill">金鑰有效</span>
+        <button id="deckTimerBtn" type="button" class="timer-badge" title="點擊開始／暫停 10 分鐘簡報計時（每頁約 40 秒）">▶ 10分簡報 10:00</button>
+        <button id="deckTimerResetBtn" type="button" class="deck-btn" title="重設計時器">↺</button>
+        <button id="openDeckSearchBtn" type="button" class="deck-btn" title="簡報內關鍵字搜尋（快捷鍵 /）">🔍 搜尋 (/)</button>
+        <button id="openOverviewBtn" type="button" class="deck-btn" title="15 頁總覽跳頁（快捷鍵 G）">⊞ 總覽 (G)</button>
+        <button id="toggleNotesBtn" type="button" class="deck-btn deck-btn--active" title="開關三段式講稿（快捷鍵 N）">📝 講稿 (N)</button>
+        <button id="fullscreenBtn" type="button" class="deck-btn">⛶ 全螢幕</button>
+      </div>
+    </header>
+    <div class="progress-track"><div id="deckProgressFill" class="progress-fill" style="width:6.67%;"></div></div>
+
+    <main class="deck-workspace">
+      <div class="slide-stage">
+
+        <!-- ==================== SLIDE 01: COVER ==================== -->
+        <section class="slide slide--cover active"
+          data-note-conclusion="我們缺少的從來不是先進的 AI 工具，而是「ima 知識庫（底座）× WorkBuddy（執行總指揮）× Skill（SOP 數位員工）」三者缺一不可的人機協作範式升級。"
+          data-note-detail="孟凡雲《ima×WorkBuddy實戰：讓懂你的AI高效做事》由電子工業出版社 2026 年 11 月出版（ISBN 9787121534010，153 千字）。本書最大特色是「先築基，再聯動」：先把微信生態與辦公素材沉澱進騰訊 ima 知識庫，再由 WorkBuddy 調度 Skill 與連接器完成騰訊文檔／QQ郵箱／會議／問卷的閉環任務交付。"
+          data-note-transition="接下來我們從第一部分 ima 築基篇開始，先釐清 ima 裡的 copilot 與 WorkBuddy 分工，並看看為什麼傳統圖書館分類在 AI 時代已經失效。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 01 · EXECUTIVE COVER BRIEFING｜10 分鐘精華導讀</span>
+              <span class="archetype-tag">封面・核心主張</span>
+            </div>
+            <h1 class="action-title">《ima×WorkBuddy實戰》—— 先築基知識翼，再聯動執行翼，打造懂你且把事做完的雙腦系統</h1>
+          </div>
+          <div class="slide-body">
+            <div class="grid-split">
+              <div class="svg-frame" style="background:#FFFFFF;">
+                <img src="../assets/svg/ima-fig-01-dual-wing-architecture.svg" alt="FIG 01 ima×WorkBuddy×Skill 三角範式與全書四部架構重繪圖">
+              </div>
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div class="card card--navy" style="border:1px solid rgba(255,255,255,0.18);">
+                  <h4>書籍基本資料</h4>
+                  <ul>
+                    <li><strong>作者</strong>：孟凡雲</li>
+                    <li><strong>出版</strong>：電子工業出版社（2026-11）</li>
+                    <li><strong>ISBN</strong>：9787121534010（153 千字・4 部 13 章）</li>
+                    <li><strong>雙軌模式</strong>：紙質方法論＋在線 ima 知識庫實操細節</li>
+                  </ul>
+                </div>
+                <div class="card" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.18);color:#E2E8F0;">
+                  <h4 style="color:#FDE68A;">為什麼大多數人裝了十幾款 AI 卻用不深？</h4>
+                  <p style="color:#E2E8F0;">因為把 AI 當成「臨時查詢入口」，只解決了知道（對話式），沒解決做到（任務式）。本書把 <strong>ima（知識沉澱）</strong>當作 <strong>WorkBuddy（自動化執行）</strong>的地基，打通騰訊生態低摩擦閉環。</p>
+                </div>
+                <div style="font-size:12px;color:#93C5FD;">
+                  ⚖️ <strong>不變軸心</strong>：人從未退場，只是從人工搬運與排版，遷移至任務定義者、質量判斷者與結果責任人。
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰：讓懂你的AI高效做事》前言與內容簡介</span>
+            <span>P01 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 02: CH1 FIRST LOOK AT IMA & COPILOT ==================== -->
+        <section class="slide"
+          data-note-conclusion="ima 是騰訊推出的 AI 時代第二大腦：先分清內部 copilot 主打知識問答與創作，與 WorkBuddy 主打執行自動化的分工，入門先抓穩三個高頻動作。"
+          data-note-detail="第 1 章介紹 ima 多端覆蓋（PC/Web/手機/微信生態一鍵收藏公眾號與群檔案），重點比對 1.3.3 節兩大騰訊 Agent：ima 的 copilot 擅長文檔解析、生成播客、回答庫內問題與寫文章；WorkBuddy 則負責本地檔案操作、多格式交付與跨應用任務執行。新手只需熟練「添加到知識庫、記筆記、新建對話/@指定知識庫」三按鈕即可快速上手。"
+          data-note-transition="把零散網頁與群檔案一鍵收進 ima 很容易，但放久了就會變成第二個混亂硬碟！第 2 章直接從底層邏輯解決分類難題：IRAP 四層動態架構。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 02 · CHAPTER 01｜初識 ima「第二大腦」與 copilot 分工</span>
+              <span class="archetype-tag">版型 2：並列型</span>
+            </div>
+            <h2 class="action-title">分清「copilot（想與寫）」與「WorkBuddy（做與跑）」，用微信生態 1 秒把資訊收進第二大腦</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-3">
+              <div class="card card--navy">
+                <h4>🧠 ima 四大核心能力（1.2 節）</h4>
+                <ul>
+                  <li><strong>知識庫問答</strong>：先 <code>@知識庫</code> 再提問，僅依據你存的資料作答並附溯源。</li>
+                  <li><strong>智能筆記與創作</strong>：生成播客（Podcast）、報告與結構化筆記一氣呵成。</li>
+                  <li><strong>多端無縫入庫</strong>：手機微信看到公眾號文章／群檔案，一鍵分享直接進個人知識庫。</li>
+                </ul>
+              </div>
+              <div class="card card--blue">
+                <h4>⚡ 雙 Agent 核心分工（1.3.3 節）</h4>
+                <ul>
+                  <li><strong>ima copilot（思考＆創作）</strong>：主打知識問答、讀論文、解讀 PPT、起草分析文章。</li>
+                  <li><strong>WorkBuddy（執行＆自動化）</strong>：主打讀寫本機檔案、連接器串接、跑批處理與多格式交付。</li>
+                  <li><strong>進階關係</strong>：先用第 1–4 章打好知識底座，第 5 章起雙工具互通協作。</li>
+                </ul>
+              </div>
+              <div class="card card--gold">
+                <h4>🎯 入門必掌握 3 個關鍵動作（1.4 節）</h4>
+                <ul>
+                  <li><strong>1. 添加到知識庫</strong>：把有效素材先存入庫，別只留在微信收藏夾吃灰。</li>
+                  <li><strong>2. 記筆記</strong>：隨時寫下原始心得與靈感，與外部文檔共同參與檢索。</li>
+                  <li><strong>3. 庫內 <code>@知識庫</code> 對話</strong>：不問公網大雜燴，鎖定專屬語料庫精準出答案。</li>
+                </ul>
+              </div>
+            </div>
+            <div class="callout-strip">
+              <strong>📌 微信生態最低摩擦優勢：</strong> 絕大多數人知識斷鏈是因為「看到好文章還要下載再上傳」。ima 直接嵌入微信「打開／分享菜單」，實現收集零阻力。
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰》第 1 章 1.1–1.5 節（含 圖1-22 雙工具定位對照）</span>
+            <span>P02 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 03: CH2 IRAP ARCHITECTURE ==================== -->
+        <section class="slide"
+          data-note-conclusion="放棄靜態圖書館的學科分類！從 Tiago Forte 的 PARA 升級為面向 AI 時代的 IRAP 四層動態架構，用「用途＋語義檢索」取代翻資料夾。"
+          data-note-detail="第 2 章以做飯場景類比 IRAP 四層（圖 2-2/2-3）：Inbox（購物袋）做低摩擦臨時收件箱；Resources（食材庫）存放未加工原材；Area（操作臺）拆為 01_任務、02_知識、03_歸檔，直接產出可用知識資產；Personal（私房菜譜）專屬存儲個人背景與偏好且嚴禁公開。配合「文件夾＋標籤＋AI 自然語言搜索」三件套，徹底終結存了找不到、重複存放失同步的痛點。"
+          data-note-transition="架構搭好就像廚房分好區，但食材放著不會自己變成菜！第 3–4 章揭露讓知識流轉起來並放大 15 倍價值的「3+1 閉環」與「三層大腦」。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 03 · CHAPTER 02｜IRAP 四層動態架構與建庫三原則</span>
+              <span class="archetype-tag">版型 3：結合論法</span>
+            </div>
+            <h2 class="action-title">從 PARA 進化為 AI 專屬「IRAP 四層架構」：按用途分、按問題找，讓資訊動態代謝</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/ima-fig-02-irap-dynamic-architecture.svg" alt="FIG 02 IRAP 四層動態架構與建庫三項核心原則重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰》第 2 章 圖2-1、圖2-2、圖2-3 與 2.2–2.4 節</span>
+            <span>P03 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 04: CH3 & CH4 KNOWLEDGE FLOW & THREE BRAINS ==================== -->
+        <section class="slide"
+          data-note-conclusion="「資料≠知識資產」——必須經過「提煉→流動→沉澱→再調用」的 3+1 閉環，再把個人 Area 資產共享為「團隊公腦」，透過多人複用放大價值。"
+          data-note-detail="第 3 章（圖 3-1）提出三大流向優先級：當下立刻要用進 Area/01_任務 → 可複用方法進 Area/02_知識（分思考/實操/查詢三類工具）→ 已完結進 Area/03_歸檔，配合流向三問法防囤積。第 4 章（表 4-1）展開個人大腦、團隊公腦、開放大腦三層躍遷，點出「乘法效應」：1 份 SOP 單人用基數為 1，5 人團隊複用並經 3 次迭代即放大為 15 倍價值。"
+          data-note-transition="至此第一部分「ima 知識築基篇」已經圓滿！第 5–6 章我們正式進入第二部分：把執行總指揮官 WorkBuddy 請上場，徹底拆解它的六大能力全景！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 04 · CHAPTER 03–04｜3+1 價值閉環 × 三層大腦團隊乘法效應</span>
+              <span class="archetype-tag">版型 4：因果流程型</span>
+            </div>
+            <h2 class="action-title">只存不轉只是死庫存：「3+1 閉環」提煉知識資產，共享進「團隊公腦」創造 15 倍複用紅利</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/ima-fig-03-knowledge-flow-three-brains.svg" alt="FIG 03 知識價值 3+1 閉環循環與個人團隊開放三層大腦重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰》第 3 章 圖3-1（3.2–3.3 節）與 第 4 章 表4-1（4.2–4.3 節）</span>
+            <span>P04 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 05: CH5-6 WORKBUDDY 6 CAPABILITIES ==================== -->
+        <section class="slide"
+          data-note-conclusion="WorkBuddy 不是單一聊天框，而是由「空間・時間・協作・技能專家團・輸出・記憶」六大維度構成的企業級執行工作站。"
+          data-note-detail="第 5–6 章解析 WorkBuddy 介面（核心功能區/任務管理區/人機對話區/預覽編輯區）與以終端產物（Word/PPT/Excel/動態 HTML 系統）為導向的執行哲學。其中空間維度含本地工作空間、微信遠程遙控與騰訊生態連接器；時間維度支撐批量化與無人定時任務；而第六項「記憶能力」則是全局穿透前五項、讓 AI 從一次性工具進化為專屬老同事的核心引擎。"
+          data-note-transition="既然「記憶能力」能讓 WorkBuddy 越用越懂你，那這套三級記憶檔案具體怎麼配置、衝突時誰聽誰的？下一頁深度拆解！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 05 · CHAPTER 05–06｜WorkBuddy 六大核心能力全景圖</span>
+              <span class="archetype-tag">版型 3：結合論法</span>
+            </div>
+            <h2 class="action-title">解構 WorkBuddy 六大維度能力版圖：打通騰訊生態空間、無人定時批處理與動態系統交付</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/ima-fig-04-workbuddy-six-capabilities.svg" alt="FIG 04 WorkBuddy 六大能力維度全景與三級記憶架構重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰》第 5 章 與 第 6 章 圖6-30 至 圖6-33</span>
+            <span>P05 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 06: CH6.6 MEMORY PRACTICE ==================== -->
+        <section class="slide"
+          data-note-conclusion="記憶養成跟帶新人一樣要靠「主動投餵→定期蒸餾→專案沉澱」；嚴格遵守層級分流與 50% 上下文開新窗原則，三個月後一句話就能懂你。"
+          data-note-detail="第 6.6 節細部拆解三級記憶實操：用戶級記憶四檔（USER/IDENTITY/SOUL/MEMORY.md）寫全局習慣；項目級記憶靠自動「工作日誌（過程流水帳）」＋人工蒸餾出的「項目 MEMORY.md」支撐跨天接力與團隊交接；對話級遵循優先級「對話＞項目＞用戶」，且官方建議上下文達 50% 即開啟新任務，避免晚期失憶。更換電腦須手動遷移 .workbuddy 資料夾。"
+          data-note-transition="工具能力與記憶底座都備妥了，接下來第 7 章教我們從每週工作盤點開始，挑出成功率最高的「第一批 MVP 場景」，並啟動 ima×WorkBuddy 雙翼閉環！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 06 · CHAPTER 06.6｜三級記憶實操養成與日常維護鐵律</span>
+              <span class="archetype-tag">版型 1：展開型</span>
+            </div>
+            <h2 class="action-title">三個月養成「不用多解釋就懂你」的 AI 同事：記憶分層、主動投餵與每月蒸餾 3 步法</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--navy">
+                <h4>🧬 用戶級記憶「四件套」配置順序（6.6.1 節）</h4>
+                <ul>
+                  <li><strong>1. 先填 <code>USER.md</code>（關於你）</strong>：職業背景、業務領域、偏好格式與禁忌。</li>
+                  <li><strong>2. 再定 <code>IDENTITY.md</code>（人設）</strong>：AI 稱呼、角色定位與溝通語氣。</li>
+                  <li><strong>3. 劃清 <code>SOUL.md</code>（規矩底線）</strong>：核心準則、不準編造數據、不刪原檔紅線。</li>
+                  <li><strong>4. 持續養大 <code>MEMORY.md</code></strong>：不一次寫死，靠<strong>「主動投餵（糾正即存規則）→ 每月整理 10 分鐘去重 → 專案結案沉澱」</strong>三步滾雪球。</li>
+                </ul>
+              </div>
+              <div class="card card--blue">
+                <h4>📏 團隊維護三條黃金經驗（6.6.4 節）</h4>
+                <ul>
+                  <li><strong>1. 層級不串門（優先級：對話 ＞ 項目 ＞ 用戶）</strong>：通用偏好放用戶級，特定專案格式規範統一下沉項目級 <code>MEMORY.md</code>，Skill 也可只綁單一工作空間。</li>
+                  <li><strong>2. 區分日誌 vs 規則</strong>：工作日誌只是過程流水帳，超過一個月定期清理，把有複用價值的條目「蒸餾」進項目 <code>MEMORY.md</code>。</li>
+                  <li><strong>3. 上下文 50% 黃金換窗線</strong>：對話佔用率達 <strong>50%</strong> 就點「生成對話記憶」並開新窗，切勿撐到 100% 讓早期要求失憶；換電腦記得備份遷移 <code>.workbuddy</code> 目錄！</li>
+                </ul>
+              </div>
+            </div>
+            <div class="callout-strip">
+              <strong>🤝 團隊交接神技（6.6.2 節）：</strong> 新同事接手專案時，直接把整個專案工作空間資料夾（含 <code>.workbuddy\memory</code>）拷貝給他，WorkBuddy 立刻繼承全部規則、背景與進度，交接零溝通損耗！
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰》第 6 章 6.6.1–6.6.4 節</span>
+            <span>P06 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 07: CH7.2-7.3 QUADRANT & MVP ==================== -->
+        <section class="slide"
+          data-note-conclusion="找 AI 場景別先抄網路清單，要先盤點自己一週時間去向：鎖定第二象限「高頻低複雜」任務，用 MVP 方式單場景連跑 3 次再擴張。"
+          data-note-detail="第 7.2 節借鏡彼得・德魯克時間記錄與戴維・艾倫 GTD，提出任務盤點三步（實時記一週→歸類提純→標註頻率與耗時），再畫出頻率×複雜度四象限（圖 7-7）。第二象限「高頻低複雜」規則清、出錯代價低、1–2 週即可完成 3 次驗證且全年省 50h+，是新手首選；第 7.3 節（表 7-5/7-6）則提供綜合任務金律：先 Plan 模式確定方案再 Craft 執行，首尾用強模型、中間整理用高性價比模型。"
+          data-note-transition="選好場景與模式後，第 7.4–7.5 節正式完成全書最關鍵的聯動閉環：用四要素指令把 WorkBuddy 接上 ima 知識庫，走通「取—用—存」！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 07 · CHAPTER 07.2–07.3｜四象限場景篩選 × ima＋WorkBuddy 雙翼閉環</span>
+              <span class="archetype-tag">版型 6：對比矩陣型</span>
+            </div>
+            <h2 class="action-title">一週時間盤點 → 搶攻「高頻低複雜」MVP 場景 → 打通 ima＋WorkBuddy「取—用—存」閉環</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/ima-fig-05-quadrant-closed-loop.svg" alt="FIG 05 頻率×複雜度四象限篩選與 ima＋WorkBuddy 取用存閉環重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰》第 7 章 圖7-7 至 圖7-16、表7-5/7-6</span>
+            <span>P07 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 08: CH7.4-7.5 PRECISE INSTRUCTIONS & CONFIG ==================== -->
+        <section class="slide"
+          data-note-conclusion="消除返工的關鍵是寫齊「背景角色・任務目標・材料來源・標準約束」四要素；不會寫就用自帶「增強提示詞」與「元提示詞」反向生成，並靠動態換模型控成本。"
+          data-note-detail="第 7.3–7.5 節整合實戰技巧：① 寫指令常缺的是材料來源（強制只許用庫內資料且標註報告頁碼）與受眾標準；② 懶得寫完可點對話框「增強提示詞」一鍵補結構，或用「元提示詞」讓 WorkBuddy 先幫你設計提問框架；③ 每次只調一個變量，先定大綱再改細節；④ 手工改幾字比重新對話省時間且省積分；⑤ 雙工具取用資料善用「標籤限縮範圍」，避免一次掛載整個大庫稀釋 RAG 精度。"
+          data-note-transition="第二部分「雙工具聯動」已經能讓你穩穩完成各項單點任務；第三部分第 8–9 章進一步教我們用 Skill 與專家團把重複勞動徹底自動化！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 08 · CHAPTER 07.3–07.5｜指令心法、避坑提示與任務委託查表三步</span>
+              <span class="archetype-tag">版型 7：實戰模板型</span>
+            </div>
+            <h2 class="action-title">精準指令四要素模板 ＋ 增強／元提示詞技巧 ＋ 四條「高 ROI 省積分」協作心法</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--navy">
+                <h4>📝 通用四要素填空模板（7.4.1 節）</h4>
+                <div style="background:#0F3554;padding:12px;border-radius:8px;font-size:12.5px;color:#E2E8F0;line-height:1.7;">
+                  我是<span style="color:#38BDF8;font-weight:700;">【角色身份】</span>，需製作<span style="color:#38BDF8;font-weight:700;">【內容產物】</span>，供<span style="color:#38BDF8;font-weight:700;">【受眾在何場景】</span>使用。<br>
+                  請基於<span style="color:#FBBF24;font-weight:700;">【ima 庫＋指定標籤／文件】</span>完成任務：<br>
+                  1. 結構：<span style="color:#CBD5E1;">【固定板塊】</span>　2. 篇幅：<span style="color:#CBD5E1;">【字數】</span><br>
+                  3. 風格：<span style="color:#CBD5E1;">【語氣口徑】</span>　4. 紅線：<span style="color:#FCA5A5;">【標註出處＋無數據寫待核實，禁編造】</span><br>
+                  輸出為【格式】，存入【工作空間】並回存 ima。
+                </div>
+                <p style="margin-top:10px;font-size:12px;color:#CBD5E1;">✨ <strong>懶人起手式</strong>：寫一句粗略需求 → 點右下角<strong>「增強提示詞」</strong>自動補全四要素結構，再人工核對材料路徑即可！</p>
+              </div>
+              <div class="card card--blue">
+                <h4>🧭 減少返工與省積分的 5 條心法（7.3–7.5 節）</h4>
+                <ul>
+                  <li><strong>1. 先 Plan 後 Craft（綜合任務）</strong>：長鏈路先用 Plan 模式對齊計算口徑與步驟，確認後再切 Craft 動手。</li>
+                  <li><strong>2. 首尾強模型、中間省著用</strong>：開頭解析與結尾結論用旗艦模型；中間格式清洗切高性價比模型。</li>
+                  <li><strong>3. 漸進每次只改一變量</strong>：鎖定框架後單修一個板塊，別同句話混改結構＋語氣＋排版。</li>
+                  <li><strong>4. 手動微調優於反覆調教</strong>：最後幾句措辭手改只需 10 秒，別燒幾輪對話重新生成。</li>
+                  <li><strong>5. RAG 檢索標籤限縮（7.5.3 節）</strong>：取資料別整庫全掛，用「指定知識庫＋標籤」精準命中防雜訊。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰》第 7 章 7.3–7.5 節（表7-5/7-6、圖7-8/7-9）</span>
+            <span>P08 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 09: CH8.1-8.2 SKILL & PROGRESSIVE LOADING ==================== -->
+        <section class="slide"
+          data-note-conclusion="Skill 是寫給 AI 工具的標準化「崗位說明書」，靠三層漸進加載機制做到裝上百個技能也不卡頓；Skill 是大腦 SOP，MCP 則是連通外部軟體的手腳。"
+          data-note-detail="第 8.1–8.2 節解析 Skill 與 Prompt、MCP 的區別（表 8-1）：Prompt 解決單次臨時指令，Skill 固化一類固定 SOP（2026 年 Claude Code、WorkBuddy、ima 已採統一資料夾標準），MCP 負責連通騰訊文檔/QQ郵箱/ima 知識庫等手腳接口。圖 8-1 三層漸進加載讓對話僅常駐載入幾十 Token 的 description，命中再讀正文，resources 完全按需調取；還推薦了官方 5 款實測好 Skill，並展示兩平臺透過 Claw 配置互通。"
+          data-note-transition="看懂原理與安裝別人做好的 Skill 後，第 8.3–8.4 節教你不用寫一行程式，用三步做出專屬 Skill 並靠失敗用例越改越好！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 09 · CHAPTER 08.1–08.2｜Skill 三層漸進加載與生態工具分工</span>
+              <span class="archetype-tag">版型 5：架構數據型</span>
+            </div>
+            <h2 class="action-title">Skill 是給 AI 讀的「崗位說明書」：靠三層漸進加載零負擔運作，與 MCP 構成腦與手協同</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/ima-fig-06-skill-progressive-loading.svg" alt="FIG 06 Skill 三層漸進加載機制與 Prompt/Skill/MCP 分工重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰》第 8 章 圖8-1、表8-1、表8-2 與 8.1–8.4 節</span>
+            <span>P09 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 10: CH8.2-8.4 PRACTICAL SKILLS & DESIGN PHILOSOPHY ==================== -->
+        <section class="slide"
+          data-note-conclusion="別把低頻一次性雜務做成 Skill；挑高頻固定任務用三步法封裝，把觸發詞寫滿 description，並從真實「失敗用例」累積測試集與三行更新日誌。"
+          data-note-detail="第 8.2.4 節精選官方及社區好用 Skill（presentation-architect、guizang-PPT-Skill、tencent-pptx、gzh-design 公眾號排版、humanizer-zh-moli 原生去 AI 味、ima-skill-creator）。第 8.3 節歸納教科書級設計哲學：漸進披露、決策樹優於散文、確定性工作交腳本兜底、內置自檢閉環。同時強調安全紅線：來路不明的第三方 Skill 絕不安裝，更禁用於涉密任務。"
+          data-note-transition="當個人 Skill 累積到 3–5 個服務同一大目標時，單一技能已不夠應付跨領域複雜活——第 9 章帶我們從工具進化為「專家與專家團」組織！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 10 · CHAPTER 08.2–08.4｜精選開源 Skill 武器庫與設計四哲學</span>
+              <span class="archetype-tag">版型 6：對比矩陣型</span>
+            </div>
+            <h2 class="action-title">實戰選 Skill 清單 × 優質 Skill 四大設計哲學：決策樹優先、腳本兜底與寫滿觸發詞</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card">
+                <h4>🧰 書中親測推薦的高效 Skill 武器庫（8.2 節）</h4>
+                <table class="mini-table">
+                  <thead>
+                    <tr>
+                      <th>Skill 名稱</th>
+                      <th>核心定位與實戰亮點</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>ima-skill-creator</strong></td>
+                      <td>零代碼創建自定義 Skill 的元工具，說清需求 3 步自動註冊</td>
+                    </tr>
+                    <tr>
+                      <td><strong>tencent-pptx / presentation-architect</strong></td>
+                      <td>藍圖六步轉大綱＋騰訊官方版面優化、配色與圖表統一</td>
+                    </tr>
+                    <tr>
+                      <td><strong>guizang-PPT-Skill</strong></td>
+                      <td>網頁版橫向翻頁 PPT（推薦「靛藍瓷」東方質感適合分享）</td>
+                    </tr>
+                    <tr>
+                      <td><strong>gzh-design</strong></td>
+                      <td>Markdown/DOCX 一鍵轉微信公眾號可直接貼上的美觀排版</td>
+                    </tr>
+                    <tr>
+                      <td><strong>humanizer-zh-moli</strong></td>
+                      <td>中文原生去 AI 味神器（4 模式×36 項檢查，嚴守原文事實）</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="card card--navy">
+                <h4>🏛️ 借鏡 anthropics/skills 的四條設計哲學（8.3.3 節）</h4>
+                <ul>
+                  <li><strong>1. 寫準 description 當「門臉」</strong>：寫全「核心問題＋中英文同義觸發詞（如會議紀要/meeting notes）＋輸出格式」，觸發率倍增。</li>
+                  <li><strong>2. 決策樹優於散文說明</strong>：<code>SKILL.md</code> 開頭放分流表（新建 vs 修改、模式選擇），別寫成冗長作文讓 AI 猜。</li>
+                  <li><strong>3. 確定性邏輯交腳本兜底</strong>：公式計算、格式校驗、轉檔用 Python/腳本，模型專心做語意判斷與生成。</li>
+                  <li><strong>4. 自檢閉環與安全紅線</strong>：指令尾端強制加自檢核對清單；來路不明第三方 Skill 嚴禁安裝於涉密工作空間！</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰》第 8 章 8.2.3–8.4.4 節（含 ima Claw 互通配置）</span>
+            <span>P10 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 11: CH9 EXPERTS, TEAMS & DATA+VIEW COCKPIT ==================== -->
+        <section class="slide"
+          data-note-conclusion="能力進階遵循「打磨單一技能 → 建領域專家（Agent.md）→ 建 1+N 專家團」路徑；將專家團接上原始數據底表與 HTML 視圖層，即建成動態更新的企業經營駕駛艙。"
+          data-note-detail="第 9 章明確三層定義：技能是工具（怎麼做）、專家是員工（該用什麼做，內含 300+ 內置專家與 Agent.md）、專家團是由 1 名主理人統籌 N 名專家的組織（誰做與如何分工，遵循主理人不越俎代庖原則，積分約單專家 3–5×）。四種編排拓撲中日常主推集中編排與流水線，並以「企業經營駕駛艙（數據層權限隔離只讀對應表＋視圖層 HTML 儀表盤自動刷新）」展現系統級交付威力。"
+          data-note-transition="全套方法論與進階武器皆已齊備，第四部分第 10–13 章直接展現四種真實職業人群如何把 ima×WorkBuddy 變成每日生產線！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 11 · CHAPTER 09｜技能→專家→專家團（1+N）與系統級駕駛艙</span>
+              <span class="archetype-tag">版型 4：因果流程型</span>
+            </div>
+            <h2 class="action-title">從工具走向 AI 組織：1+N 專家團四種編排拓撲 ×「數據層＋視圖層」企業經營駕駛艙</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/ima-fig-07-expert-team-cockpit.svg" alt="FIG 07 技能到專家團 1+N 架構與企業駕駛艙雙層系統重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰》第 9 章 圖9-1 至 圖9-5、表9-1 與 9.1–9.2 節</span>
+            <span>P11 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 12: CH10 & CH11 OFFICE WORKERS & CONSULTANTS ==================== -->
+        <section class="slide"
+          data-note-conclusion="對職場人與諮詢顧問而言，雙工具不是用來聊天，而是要把重複公文與週報串成全自動流水線，讓顧問每做一個專案就讓案例庫長厚一層。"
+          data-note-detail="第 10 章鎖定職場人四大痛點（資料管理 4 入口→30 秒可查、風格樣本庫＋公文 Skill、會議速記→紀要→自動匯入週報「只改不寫」、多表數據核對由人專注驗收），並串接成全自動辦公流水線。第 11 章針對諮詢顧問打造兩套系統：① 五階段自主生長案例庫；②「1 主理人＋6 領域專家」深度研究團直連 ima 知識庫出報告，並設死嚴格的人工核驗與數據真實性紅線。"
+          data-note-transition="看完職場人與顧問，接下來看第 12–13 章另外兩大高強度知識生產者——高校教師與自媒體人如何設計自己的專屬流水線！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 12 · CHAPTER 10–11｜應用場景 I：職場辦公流水線與諮詢深度研究系統</span>
+              <span class="archetype-tag">版型 2：並列型</span>
+            </div>
+            <h2 class="action-title">實戰落地 I：職場人「存寫紀要數據」四合一流水線 × 諮詢顧問「1+6 深度研究專家團」</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--blue">
+                <h4>💼 Ch 10｜職場人四個高頻場景串聯流水線</h4>
+                <ul>
+                  <li><strong>1. 資料管理</strong>：微信／瀏覽器／筆記／上傳 4 通道入 ima，實現關鍵資料 <strong>30 秒跨文檔秒查</strong>。</li>
+                  <li><strong>2. 公文寫作</strong>：沉澱單位優良樣本庫＋封裝「公文 Skill」，15 分鐘出統一文風初稿。</li>
+                  <li><strong>3. 會議紀要＋週報</strong>：錄音轉寫→結構化決議待辦→自動入庫，週五實現週報<strong>「只改不寫」</strong>。</li>
+                  <li><strong>4. 數據核對</strong>：雜亂 Excel 清洗彙總＋異常標記交給 WorkBuddy，<strong>人工只負責最終驗收</strong>。</li>
+                </ul>
+              </div>
+              <div class="card card--navy">
+                <h4>📊 Ch 11｜諮詢顧問的複利與研究系統</h4>
+                <ul>
+                  <li><strong>系統 1｜自主生長的案例庫</strong>：三步建庫連接＋對話迭代工作法＋五階段自動歸檔，每個結案自動沉澱方法論與指標口徑，克服經驗隨人流失。</li>
+                  <li><strong>系統 2｜深度研究專家團（1 名主理人＋6 名專家）</strong>：直連 ima 私有案例庫與行業研報，並行拆解產出研究報告。</li>
+                  <li><strong>⚠️ 顧問紅線（11.3.4 節）</strong>：必須建置人工核驗節點與數據真實性強制標註機制，禁任何無出處推論。</li>
+                </ul>
+              </div>
+            </div>
+            <div class="callout-strip">
+              <strong>💡 顧問給所有團隊的啟示（11.2.2 節）：</strong> 並非每次都要開 1+6 專家團！輕量案例檢索用 ima＋單 Skill 省時省費；跨多產業深度調研才召喚專家團聯合作戰。
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰》第 10 章 10.1–10.6 節 與 第 11 章 11.1–11.4 節</span>
+            <span>P12 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 13: CH12 & CH13 TEACHERS & CREATORS ==================== -->
+        <section class="slide"
+          data-note-conclusion="高校教師用「雙庫＋課題專家團」打通備課、科研與指導全學期產線；自媒體人則必須「固化個人語感與人設，外化排版與配圖」，且只用 1 個調度專家反而更勝專家團。"
+          data-note-detail="第 12 章整合教師三條工作線（教學雙庫分層出題＋講義課件、科研庫立項分析→文獻矩陣→技術路線圖→課題專家團出申報初稿、畢業論文指導與成績達成度分析）成全學期教研產線。第 13 章針對自媒體高頻創作，用爆款素材庫＋7 環節創作 Skill（選題/結構/初稿/去AI味/標題/配圖/gzh-design排版），特別點出「為何只用 1 個調度專家不用專家團」：個人文章最重人設靈魂統一與成本控管，人工保留靈感與最終改稿。"
+          data-note-transition="全書 13 章至此全部串聯！最後第 14–15 頁，我們一起看清本書結語最深刻的底層思想「雙腦循環」與「四能力三底線」，並對齊全站四本書籍的核心行動！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 13 · CHAPTER 12–13｜應用場景 II：高校教研生產線與自媒體人設寫作線</span>
+              <span class="archetype-tag">版型 2：並列型</span>
+            </div>
+            <h2 class="action-title">實戰落地 II：高校「教學＋科研＋指導」教研資產庫 × 自媒體「1 調度專家＋7 環節去 AI 味」產線</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--gold">
+                <h4>🎓 Ch 12｜高校教師三條工作線整成一條教研產線</h4>
+                <ul>
+                  <li><strong>線 1｜備課教學資產化</strong>：「理論資源庫＋課程實作庫」雙庫結構＋分層出題 Skill＋講義 PPT 初稿一鍵生成。</li>
+                  <li><strong>線 2｜科研與課題申報</strong>：匯入歷年立項名單與政策庫孵化選題 → 文獻矩陣 → 技術路線圖 → <strong>課題專家團</strong>輔助初稿。</li>
+                  <li><strong>線 3｜學生指導與學情</strong>：建立指導常見問題庫＋成績單清洗與課程目標達成度自動計算，重複答疑不再崩潰。</li>
+                </ul>
+              </div>
+              <div class="card card--navy">
+                <h4>✍️ Ch 13｜自媒體創作：固化個人特性，外化執行工作</h4>
+                <ul>
+                  <li><strong>反 AI 八股解法</strong>：把個人過往高互動原文、金句、常用語氣與選題庫存成 ima 專屬「個人語感資料庫」。</li>
+                  <li><strong>7 環節創作 Skill 鏈</strong>：靈感入庫 → 選題大綱 → 寫作初稿 → 人工精修注入觀點 → <code>humanizer</code> 去 AI 味 → 配圖 → <code>gzh-design</code> 排版。</li>
+                  <li><strong>為何不用專家團？（13.2.4 節）</strong>：多專家易撕裂文章口吻且積分貴 3–5 倍；用 <strong>1 個調度專家</strong>串接 7 個 Skill＋人親自潤色最穩！</li>
+                </ul>
+              </div>
+            </div>
+            <div class="callout-strip">
+              <strong>⚠️ 創作者底線：</strong> 「初稿可以交給工具加速，但核心觀點、真實案例與文字呼吸感必須由作者親自打磨——沒有靈魂的文章讀者一眼就看穿。」
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰》第 12 章（12.1–12.5）與 第 13 章（13.1–13.4）</span>
+            <span>P13 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 14: EPILOGUE DUAL-BRAIN & 4 PERSONAS ==================== -->
+        <section class="slide"
+          data-note-conclusion="貫穿全書最可遷移的核心概念是「雙腦循環」：透過「載入→外化沉澱→內化賦能」，把每次使用 AI 的對話轉化為個人與組織可複用的數字大腦資產。"
+          data-note-detail="結語提出三大洞察：①「雙腦循環」解決人們用不深 AI 的根因（用完即走、不留資產）；②「知識付費 2.0」從賣靜態課程轉向賣可調用的知識庫、可執行的 Skill 與知識號經營資產；③ 兩大演進趨勢（開放平臺觸達智能眼鏡／耳機等硬體＋AI 自主操控電腦螢幕）讓 Agent 邁向具身與常在，但人類更須守住四能力與三底線。"
+          data-note-transition="最後一頁，我們將孟凡雲的四大能力與三條底線，結合本知識庫四本經典書籍（AI-01 至 AI-04），整合成團隊明天就能開工的完整落地清單！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 14 · PART 4 &amp; EPILOGUE｜四大場景總覽與「雙腦循環」終極底座</span>
+              <span class="archetype-tag">版型 8：趨勢與架構收斂</span>
+            </div>
+            <h2 class="action-title">一圖看懂四大職業產線 ×「雙腦循環」底座：知識付費邁向 2.0，Agent 突破對話框走向常在</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/ima-fig-08-personas-dual-brain.svg" alt="FIG 08 四大職業人群藍圖與雙腦循環底座重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰》第 10–13 章 與 結語（雙腦循環・知識付費 2.0・未來趨勢）</span>
+            <span>P14 / 15</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 15: TEAM ACTION & 4-BOOK INTEGRATION ==================== -->
+        <section class="slide"
+          data-note-conclusion="工具會持續迭代，但「人負責任務定義、專業判斷與事實安全底線」的價值永不退場；本週立刻用四書合體藍圖跑通第一個團隊雙腦閉環。"
+          data-note-detail="將《ima×WorkBuddy實戰》納入本知識庫四書拼圖：AI-01《學習助手》提供精準提問思維模型；AI-02《讀懂 Token》守住注意力密度、幻覺查核與成本常識；AI-03《Codex實戰100例》打通沙箱、批處理、本地工具與 GitHub 開發流程；AI-04《ima×WorkBuddy實戰》補上微信／騰訊辦公生態內的 IRAP 動態知識庫與團隊公腦 SOP 閉環。"
+          data-note-transition="感謝聆聽！現在可返回首頁搜尋任一框架或 Skill 關鍵字，並於團隊共學筆記區分享你第一個實測落地的 IRAP 知識庫或 Skill 心得！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 15 · FOUR-BOOK SYNTHESIS &amp; ACTION PLAN｜知識庫四書合體行動藍圖</span>
+              <span class="archetype-tag">版型 8：行動與體系收斂</span>
+            </div>
+            <h2 class="action-title">四書拼圖完構「AI 學習與實戰作業系統」：本週啟動 IRAP 建庫＋MVP 場景三連測＋Skill 沉澱</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--navy">
+                <h4>🧩 AI 學習知識庫四書互補總圖（AI-01 → AI-04）</h4>
+                <ul style="font-size:12.5px;line-height:1.68;">
+                  <li><strong>AI-01《學習助手》</strong>：解決<strong>「怎麼問」</strong>（四層次、元敘事、經典思維模型）。</li>
+                  <li><strong>AI-02《讀懂 Token》</strong>：解決<strong>「為何會忘與怎麼省」</strong>（工作臺面、歷史稅、3 問幻覺防線）。</li>
+                  <li><strong>AI-03《Codex實戰100例》</strong>：解決<strong>「進資料夾與 GitHub 交付」</strong>（沙箱、多智能體、網頁小工具、Triggers）。</li>
+                  <li><strong>AI-04《ima×WorkBuddy實戰》</strong>：解決<strong>「知識底座 × 辦公自動化雙腦閉環」</strong>（IRAP 動態架構、團隊公腦 15×、三級記憶、Skill＋專家團）。</li>
+                </ul>
+              </div>
+              <div class="card card--blue">
+                <h4>🚀 個人與團隊本週立刻落地的 3 個起手動作</h4>
+                <ol style="margin:0;padding-left:18px;font-size:12.5px;line-height:1.68;">
+                  <li><strong>搭好 IRAP 目錄＋初始化三級記憶</strong>：把收件箱（Inbox）、原始素材（Resources）、任務與複用資產（Area）及個人禁忌（Personal/SOUL）一次性歸位。</li>
+                  <li><strong>挑 1 個「高頻低複雜」MVP 場景連跑 3 次</strong>：例如「每週會議紀要＋週報整理」，對齊四要素指令與「取—用—存」迴流，跑順再擴編。</li>
+                  <li><strong>團隊共編共享 SOP Skill</strong>：將最熟練的一套標準排版、彙報或研究方法寫進 <code>SKILL.md</code>（寫滿 <code>description</code> 觸發詞），上傳團隊共享知識庫實現 5 人×3 迭代的 15 倍複利！</li>
+                </ol>
+              </div>
+            </div>
+            <div class="callout-strip">
+              <strong>⚖️ 永遠的最後叮嚀（結語四能力 × 三底線）：</strong> 培養專業判斷力、問題拆解力、系統思維與持續學習力；堅守事實不編造、安全最小必要、決策權歸人三條紅線！
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：孟凡雲《ima×WorkBuddy實戰》全書總結與結語 ＋ AI 學習知識庫四書聯動規劃</span>
+            <span>P15 / 15 · END OF BRIEFING</span>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 3-Part McKinsey Presenter Notes Panel -->
+      <aside id="presenterNotesPanel" class="notes-panel">
+        <div class="notes-panel-title">🎤 麥肯錫逐頁三段式講稿備忘錄（按 N 開關｜建議每頁 40 秒）</div>
+        <div class="notes-grid">
+          <div class="notes-block">
+            <strong>① 本頁結論</strong>
+            <span id="noteConclusion">—</span>
+          </div>
+          <div class="notes-block">
+            <strong>② 補充說明（忠於原文）</strong>
+            <span id="noteDetail">—</span>
+          </div>
+          <div class="notes-block">
+            <strong>③ 下一頁轉場</strong>
+            <span id="noteTransition">—</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Bottom Slide Controls -->
+      <nav class="deck-nav" aria-label="投影片切換控制">
+        <button id="prevSlideBtn" type="button" class="btn btn-ghost btn-sm">← 上一頁</button>
+        <div id="slideDots" class="slide-dots"></div>
+        <button id="nextSlideBtn" type="button" class="btn btn-accent btn-sm">下一頁 →</button>
+      </nav>
+    </main>
+  </div>
+
+  <!-- Overview Grid Modal -->
+  <div id="overviewModal" class="deck-modal hidden">
+    <div class="deck-modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h3 style="margin:0;color:#051C2C;">15 頁投影片快速總覽（點擊跳轉）</h3>
+        <button id="closeOverviewBtn" type="button" class="btn btn-outline btn-sm">關閉 ✕</button>
+      </div>
+      <div id="overviewGrid" class="overview-grid"></div>
+    </div>
+  </div>
+
+  <!-- In-Deck Keyword Search Modal -->
+  <div id="deckSearchModal" class="deck-modal hidden">
+    <div class="deck-modal-box" style="max-width:660px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3 style="margin:0;color:#051C2C;">🔍 簡報內關鍵字即時搜尋</h3>
+        <button id="closeDeckSearchBtn" type="button" class="btn btn-outline btn-sm">關閉 ✕</button>
+      </div>
+      <input id="deckSearchInput" type="search" class="form-input" placeholder="輸入關鍵字（含投影片內文與講稿）：例如 IRAP、雙腦循環、三級記憶、取用存、專家團、漸進加載…">
+      <div id="deckSearchResults"></div>
+    </div>
+  </div>
+
+  <!-- SVG Zoom Modal -->
+  <div id="svgZoomModal" class="modal-backdrop hidden">
+    <div class="modal-box modal-box--svg">
+      <div class="modal-header">
+        <h3 id="svgZoomTitle">SVG 圖解放大檢視</h3>
+        <button id="closeSvgZoomBtn" type="button" class="btn btn-ghost btn-sm">關閉 ✕</button>
+      </div>
+      <div class="modal-body" style="background:#F8FAFC;text-align:center;">
+        <img id="svgZoomImg" src="" alt="" style="width:100%;height:auto;border-radius:8px;border:1px solid #CBD5E1;background:#FFFFFF;">
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../assets/js/auth-gate.js"></script>
+  <script src="../assets/js/deck.js"></script>
+</body>
+</html>

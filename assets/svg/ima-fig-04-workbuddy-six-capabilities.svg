@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 04 · WorkBuddy 六大核心能力全景 × 三級記憶層級架構（第 6 章 圖6-31/6-33 重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">六大維度定義「在哪・何時・與誰・用何法・產出何物」，三級記憶讓 AI 越用越懂你</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top Section: 6 Capabilities Grid -->
+  <text x="48" y="122" font-size="14" font-weight="800" fill="#051C2C">一、WorkBuddy 六大底層能力維度（圖 6-33）</text>
+
+  <rect x="48" y="136" width="276" height="92" rx="8" fill="#F0F9FF" stroke="#0284C7"/>
+  <text x="64" y="160" font-size="13.5" font-weight="800" fill="#0284C7">1. 空間能力（在哪裡幹）</text>
+  <text x="64" y="182" font-size="11.5" fill="#334155">• 本地工作空間（數字工位）</text>
+  <text x="64" y="200" font-size="11.5" fill="#334155">• 微信助理遠程派工＋騰訊文檔/郵箱連接器</text>
+  <text x="64" y="218" font-size="11" font-weight="700" fill="#0369A1">打通本地、雲端與微信生態壁壘</text>
+
+  <rect x="342" y="136" width="276" height="92" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="358" y="160" font-size="13.5" font-weight="800" fill="#051C2C">2. 時間能力（什麼時候幹）</text>
+  <text x="358" y="182" font-size="11.5" fill="#334155">• 批量化處理（從處理 1 個到 1 批）</text>
+  <text x="358" y="200" font-size="11.5" fill="#334155">• 定時任務自動化觸發（人不在場照跑）</text>
+  <text x="358" y="218" font-size="11" font-weight="700" fill="#475569">實現從單次操作到全天候運轉</text>
+
+  <rect x="636" y="136" width="276" height="92" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="652" y="160" font-size="13.5" font-weight="800" fill="#051C2C">3. 協作能力（和誰一起幹）</text>
+  <text x="652" y="182" font-size="11.5" fill="#334155">• 人機共寫（從 AI 代筆升級同屏共編）</text>
+  <text x="652" y="200" font-size="11.5" fill="#334155">• 團隊共創（個人產物沉澱為團隊資產）</text>
+  <text x="652" y="218" font-size="11" font-weight="700" fill="#475569">保持人類主導權與微調效率</text>
+
+  <rect x="48" y="238" width="276" height="92" rx="8" fill="#FFFBEB" stroke="#F59E0B"/>
+  <text x="64" y="262" font-size="13.5" font-weight="800" fill="#B45309">4. 技能與專家團（用什麼方法）</text>
+  <text x="64" y="284" font-size="11.5" fill="#78350F">• 技能（Skill）：SOP 工具解決「怎麼做」</text>
+  <text x="64" y="302" font-size="11.5" fill="#78350F">• 專家／專家團：1+N 決定「誰做・怎分工」</text>
+  <text x="64" y="320" font-size="11" font-weight="700" fill="#92400E">從單點技能躍遷為組織級生產力</text>
+
+  <rect x="342" y="238" width="276" height="92" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="358" y="262" font-size="13.5" font-weight="800" fill="#051C2C">5. 輸出能力（產出什麼結果）</text>
+  <text x="358" y="284" font-size="11.5" fill="#334155">• 多格式文件：Word / PPT / Excel / HTML</text>
+  <text x="358" y="302" font-size="11.5" fill="#334155">• 系統級交付：動態經營駕駛艙儀表板</text>
+  <text x="358" y="320" font-size="11" font-weight="700" fill="#475569">一切操作以終端可交付成果為導向</text>
+
+  <rect x="636" y="238" width="276" height="92" rx="8" fill="#051C2C"/>
+  <text x="652" y="262" font-size="13.5" font-weight="800" fill="#38BDF8">6. 記憶能力（如何越用越懂你）</text>
+  <text x="652" y="284" font-size="11.5" fill="#E2E8F0">• 全局影響前 5 項能力的底座機制</text>
+  <text x="652" y="302" font-size="11.5" fill="#E2E8F0">• 三級記憶分層覆蓋＋主動投餵蒸餾</text>
+  <text x="652" y="320" font-size="11" font-weight="700" fill="#FBBF24">把「一次性工具」變成「長期老同事」</text>
+
+  <!-- Bottom Section: Three-Level Memory Hierarchy & Priority -->
+  <text x="48" y="362" font-size="14" font-weight="800" fill="#051C2C">二、WorkBuddy 三級記憶架構與衝突優先級：對話級 ＞ 項目級 ＞ 用戶級（6.6 節）</text>
+
+  <rect x="48" y="376" width="276" height="128" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="64" y="400" font-size="13" font-weight="800" fill="#051C2C">Level 1｜用戶級記憶（.workbuddy 根目錄）</text>
+  <text x="64" y="422" font-size="11.5" fill="#334155">• <tspan font-weight="700">USER.md</tspan>：職業背景與個人偏好</text>
+  <text x="64" y="440" font-size="11.5" fill="#334155">• <tspan font-weight="700">IDENTITY.md</tspan>：AI 名稱與協作人設</text>
+  <text x="64" y="458" font-size="11.5" fill="#334155">• <tspan font-weight="700">SOUL.md</tspan>：工作準則與行為禁忌邊界</text>
+  <text x="64" y="476" font-size="11.5" fill="#0284C7">• <tspan font-weight="700">MEMORY.md</tspan>：跨項目經驗（每月定期整理）</text>
+  <text x="64" y="495" font-size="10.5" fill="#B45309">優先級最低（通用底線）｜換機需手動拷貝</text>
+
+  <rect x="342" y="376" width="276" height="128" rx="10" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="358" y="400" font-size="13" font-weight="800" fill="#0369A1">Level 2｜項目級記憶（工作空間\.workbuddy）</text>
+  <text x="358" y="424" font-size="11.5" fill="#051C2C">• <tspan font-weight="700">工作日誌</tspan>：自動留存操作與進度流水帳</text>
+  <text x="358" y="444" font-size="11.5" fill="#051C2C">• <tspan font-weight="700">項目 MEMORY.md</tspan>：人工「蒸餾」之固定</text>
+  <text x="366" y="460" font-size="11.5" fill="#051C2C">口徑、欄位規範與協作約定</text>
+  <text x="358" y="482" font-size="11" font-weight="700" fill="#0284C7">團隊交接拷貝資料夾即無縫銜接上下文！</text>
+  <text x="358" y="497" font-size="10.5" fill="#0369A1">優先級中（覆蓋全局通用設定）</text>
+
+  <rect x="636" y="376" width="276" height="128" rx="10" fill="#051C2C"/>
+  <text x="652" y="400" font-size="13" font-weight="800" fill="#FBBF24">Level 3｜對話級記憶（優先級最高！）</text>
+  <text x="652" y="424" font-size="11.5" fill="#E2E8F0">• 單一對話框內即時指令與多輪修改歷史</text>
+  <text x="652" y="444" font-size="11.5" fill="#E2E8F0">• 衝突裁決：具體優先通用、即時優先長期</text>
+  <text x="652" y="466" font-size="11.5" font-weight="700" fill="#38BDF8">★ 官方建議黃金線：上下文達 50% 即開新窗</text>
+  <text x="652" y="486" font-size="11" fill="#CBD5E1">對話結束可點「生成對話記憶」沉澱至用戶級</text>
+
+  <text x="48" y="526" font-size="11" fill="#94A3B8">資料來源：孟凡雲《ima×WorkBuddy實戰》（2026）第 6 章 圖6-30 至 圖6-33、6.1–6.6 節 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

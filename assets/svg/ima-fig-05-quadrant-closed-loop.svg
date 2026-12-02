@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 05 · 頻率×複雜度四象限篩選 × ima＋WorkBuddy「取—用—存」閉環（第 7 章 圖7-7/7-12/7-16 重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">先攻「高頻低複雜」MVP 任務，再用「取—用—存」閉環讓知識庫越用越厚</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Half: 2x2 Quadrant Matrix (Fig 7-7) -->
+  <text x="48" y="122" font-size="14" font-weight="800" fill="#051C2C">一、一週工作盤點後的四象限篩選矩陣（圖 7-7）</text>
+
+  <!-- Q2 (Top Left - High Freq, Low Complex) -->
+  <rect x="48" y="138" width="212" height="172" rx="8" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/>
+  <rect x="48" y="138" width="212" height="28" rx="6" fill="#0284C7"/>
+  <text x="154" y="157" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">★ 第二象限：高頻 × 低複雜</text>
+  <text x="62" y="184" font-size="12" font-weight="800" fill="#0369A1">WorkBuddy 優先承接主戰場！</text>
+  <text x="62" y="206" font-size="11.5" fill="#051C2C">• 週報彙總 / 紀要整理 / 數據核對</text>
+  <text x="62" y="226" font-size="11.5" fill="#051C2C">• 每週省 1 小時 ＝ 全年省 50h+</text>
+  <text x="62" y="246" font-size="11.5" fill="#051C2C">• 規則清、低錯價、1–2 週測 3 次</text>
+  <text x="62" y="274" font-size="11" font-weight="700" fill="#0369A1">MVP 法則：單選 1 場景連跑 3 次，</text>
+  <text x="62" y="292" font-size="11" font-weight="700" fill="#0369A1">跑通固化成 Skill 後再擴展！</text>
+
+  <!-- Q1 (Top Right - High Freq, High Complex) -->
+  <rect x="268" y="138" width="212" height="172" rx="8" fill="#F8FAFC" stroke="#051C2C" stroke-width="1.5"/>
+  <rect x="268" y="138" width="212" height="28" rx="6" fill="#051C2C"/>
+  <text x="374" y="157" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">第一象限：高頻 × 高複雜</text>
+  <text x="282" y="184" font-size="12" font-weight="800" fill="#051C2C">策略：人主導、AI 輔助外圍</text>
+  <text x="282" y="206" font-size="11.5" fill="#334155">• 商務談判 / 核心方案 / 深度溝通</text>
+  <text x="282" y="226" font-size="11.5" fill="#334155">• AI 扛資料蒐集、要點提煉與初稿</text>
+  <text x="282" y="246" font-size="11.5" fill="#334155">• 人保留策略判斷與最終拍板權</text>
+  <text x="282" y="282" font-size="11" font-weight="700" fill="#475569">口訣：首尾模型用最強，中間交高性價比</text>
+
+  <!-- Q3 (Bottom Left - Low Freq, Low Complex) -->
+  <rect x="48" y="318" width="212" height="172" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="48" y="318" width="212" height="28" rx="6" fill="#64748B"/>
+  <text x="154" y="337" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">第三象限：低頻 × 低複雜</text>
+  <text x="62" y="366" font-size="12" font-weight="800" fill="#475569">策略：優先刪減／臨時 Prompt</text>
+  <text x="62" y="388" font-size="11.5" fill="#64748B">• 年度偶發雜務、臨時小轉換</text>
+  <text x="62" y="408" font-size="11.5" fill="#64748B">• 不值得投入寫 Skill（ROI 負）</text>
+  <text x="62" y="428" font-size="11.5" fill="#64748B">• 臨時直接用增強提示詞一次解決</text>
+
+  <!-- Q4 (Bottom Right - Low Freq, High Complex) -->
+  <rect x="268" y="318" width="212" height="172" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="268" y="318" width="212" height="28" rx="6" fill="#D97706"/>
+  <text x="374" y="337" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">第四象限：低頻 × 高複雜</text>
+  <text x="282" y="366" font-size="12" font-weight="800" fill="#B45309">策略：進階協同，新手別首選</text>
+  <text x="282" y="388" font-size="11.5" fill="#78350F">• 季度述職 / 重大投標 / 深度研報</text>
+  <text x="282" y="408" font-size="11.5" fill="#78350F">• 驗證週期長，易打擊初期信心</text>
+  <text x="282" y="428" font-size="11.5" fill="#78350F">• 建議先 Plan 模式確定方案再 Craft</text>
+  <text x="282" y="458" font-size="11" font-weight="700" fill="#92400E">複雜任務適配：首尾強模型＋Skill 串聯</text>
+
+  <!-- Right Half: ima + WorkBuddy "Fetch-Use-Store" Loop (Fig 7-12 & 7-16) -->
+  <rect x="496" y="114" width="416" height="376" rx="10" fill="#051C2C"/>
+  <text x="516" y="142" font-size="14" font-weight="800" fill="#38BDF8">二、雙翼「取—用—存」高效工作閉環（圖 7-12 &amp; 7-16）</text>
+  <text x="516" y="162" font-size="11.5" fill="#CBD5E1">執行翼需要知識翼：ima（資料館長）✕ WorkBuddy（項目經理）</text>
+
+  <!-- Step 1: 取 -->
+  <rect x="516" y="180" width="376" height="86" rx="8" fill="#0F3554" stroke="#38BDF8"/>
+  <text x="534" y="204" font-size="13.5" font-weight="800" fill="#38BDF8">STEP 1｜取（一次授權，雙模式調庫）</text>
+  <text x="534" y="226" font-size="11.5" fill="#FFFFFF">• 微信掃碼綁定 ima 連接器，個人／共享／訂閱庫一次打通</text>
+  <text x="534" y="246" font-size="11.5" fill="#CBD5E1">• ① 圖形點選特定檔案 ｜ ② 自然語言指定「庫＋標籤」（防雜訊）</text>
+
+  <!-- Step 2: 用 -->
+  <rect x="516" y="278" width="376" height="96" rx="8" fill="#0284C7"/>
+  <text x="534" y="302" font-size="13.5" font-weight="800" fill="#FFFFFF">STEP 2｜用（四要素精準指令，有據可依輸出）</text>
+  <text x="534" y="324" font-size="11.5" fill="#E0F2FE">• 指令 4 要素：背景與角色＋任務目標＋材料來源＋標準約束</text>
+  <text x="534" y="344" font-size="11.5" fill="#FFFFFF">• 紅線：所有數據嚴格取自庫內原材，強制標註「報告名＋頁碼」</text>
+  <text x="534" y="362" font-size="11" font-weight="700" fill="#FEF3C7">不會寫可用「增強提示詞」或「元提示詞」反向生成框架！</text>
+
+  <!-- Step 3: 存 -->
+  <rect x="516" y="386" width="376" height="90" rx="8" fill="#1E293B" stroke="#F59E0B"/>
+  <text x="534" y="410" font-size="13.5" font-weight="800" fill="#FBBF24">STEP 3｜存（優質成果迴流，知識庫越用越厚）</text>
+  <text x="534" y="432" font-size="11.5" fill="#E2E8F0">• 定稿報告、驗證過的指令模板、覆盤結論 → 上傳回存 ima</text>
+  <text x="534" y="452" font-size="11.5" fill="#EF4444">• ⛔ 過程草稿、臨時數據與被推翻版本「不回存」防汙染！</text>
+
+  <text x="48" y="526" font-size="11" fill="#94A3B8">資料來源：孟凡雲《ima×WorkBuddy實戰》（2026）第 7 章 圖7-7 至 圖7-16、7.2–7.5 節 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

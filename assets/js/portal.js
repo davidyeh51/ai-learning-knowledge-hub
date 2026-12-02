@@ -21,6 +21,14 @@
   };
 
   const SVG_GALLERY = [
+    { book: 'AI-04', file: 'assets/svg/ima-fig-01-dual-wing-architecture.svg', code: 'AI-04 · FIG 01', title: 'ima（知識翼）× WorkBuddy（執行翼）× Skill 三角範式', ref: '前言 ＋ 1.3.3 節重繪', slide: 'decks/ima-workbuddy.html#slide-1' },
+    { book: 'AI-04', file: 'assets/svg/ima-fig-02-irap-dynamic-architecture.svg', code: 'AI-04 · FIG 02', title: '從靜態圖書館到 PARA，升級 AI 時代 IRAP 四層動態架構', ref: '第 2 章 圖2-1 至 圖2-3', slide: 'decks/ima-workbuddy.html#slide-3' },
+    { book: 'AI-04', file: 'assets/svg/ima-fig-03-knowledge-flow-three-brains.svg', code: 'AI-04 · FIG 03', title: 'Resources→Area 3+1 閉環 × 個人/團隊公腦/開放大腦', ref: '第 3 章 圖3-1 ＋ 第 4 章 表4-1', slide: 'decks/ima-workbuddy.html#slide-4' },
+    { book: 'AI-04', file: 'assets/svg/ima-fig-04-workbuddy-six-capabilities.svg', code: 'AI-04 · FIG 04', title: 'WorkBuddy 六大能力全景 × 三級記憶層級與優先級', ref: '第 6 章 圖6-30 至 圖6-33', slide: 'decks/ima-workbuddy.html#slide-5' },
+    { book: 'AI-04', file: 'assets/svg/ima-fig-05-quadrant-closed-loop.svg', code: 'AI-04 · FIG 05', title: '頻率×複雜度四象限篩選 ×「取—用—存」工作閉環', ref: '第 7 章 圖7-7/7-12/7-16', slide: 'decks/ima-workbuddy.html#slide-7' },
+    { book: 'AI-04', file: 'assets/svg/ima-fig-06-skill-progressive-loading.svg', code: 'AI-04 · FIG 06', title: 'Skill 三層漸進加載 × Prompt/Skill/MCP 分工 × 三層迭代', ref: '第 8 章 圖8-1 ＋ 表8-1/8-2', slide: 'decks/ima-workbuddy.html#slide-9' },
+    { book: 'AI-04', file: 'assets/svg/ima-fig-07-expert-team-cockpit.svg', code: 'AI-04 · FIG 07', title: '技能→專家→1+N 專家團四種拓撲 × 企業駕駛艙系統', ref: '第 9 章 圖9-3/9-4 重繪', slide: 'decks/ima-workbuddy.html#slide-11' },
+    { book: 'AI-04', file: 'assets/svg/ima-fig-08-personas-dual-brain.svg', code: 'AI-04 · FIG 08', title: '四大職業實戰藍圖 ×「雙腦循環」底座與四能力三底線', ref: '第 10–13 章 ＋ 結語重繪', slide: 'decks/ima-workbuddy.html#slide-14' },
     { book: 'AI-03', file: 'assets/svg/codex-fig-01-positioning-architecture.svg', code: 'AI-03 · FIG 01', title: 'Codex「AI 工程師」定位 × 主線案例 6 部曲價值鏈', ref: '前言 ＋ 圖1-1 重繪', slide: 'decks/codex-100-cases.html#slide-1' },
     { book: 'AI-03', file: 'assets/svg/codex-fig-02-boundary-project-structure.svg', code: 'AI-03 · FIG 02', title: '能力邊界三類紅綠燈 × 項目對話目錄三層歸檔', ref: '表2-1 ＋ 圖1-8 重繪', slide: 'decks/codex-100-cases.html#slide-2' },
     { book: 'AI-03', file: 'assets/svg/codex-fig-03-instruction-agentsmd.svg', code: 'AI-03 · FIG 03', title: '一條高效指令 5 要素 × AGENTS.md 雙層記憶架構', ref: '圖4-1 ＋ 圖6-1/6-2 重繪', slide: 'decks/codex-100-cases.html#slide-4' },
@@ -297,12 +305,13 @@
     });
   }
 
-  /* ---------------- 26 Redrawn SVG Gallery ---------------- */
+  /* ---------------- 34 Redrawn SVG Gallery ---------------- */
   function renderSvgBookTabs() {
     const wrap = document.getElementById('svgBookTabs');
     if (!wrap) return;
     const tabs = [
       { id: 'all', label: `全部圖解 (${SVG_GALLERY.length})` },
+      { id: 'AI-04', label: 'AI-04 ima×WorkBuddy (8)' },
       { id: 'AI-03', label: 'AI-03 Codex實戰 (8)' },
       { id: 'AI-02', label: 'AI-02 讀懂 Token (8)' },
       { id: 'AI-01', label: 'AI-01 學習助手 (10)' },
@@ -333,7 +342,7 @@
         </div>
         <div class="svg-info">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
-            <span class="pill ${item.book === 'AI-03' ? 'pill-gold' : item.book === 'AI-02' ? 'pill-blue' : 'pill-navy'}">${esc(item.code)}</span>
+            <span class="pill ${item.book === 'AI-04' ? 'pill-green' : item.book === 'AI-03' ? 'pill-gold' : item.book === 'AI-02' ? 'pill-blue' : 'pill-navy'}">${esc(item.code)}</span>
             <span style="font-size:11px;color:#64748B;">${esc(item.ref)}</span>
           </div>
           <div style="font-weight:800;font-size:14px;color:#051C2C;">${esc(item.title)}</div>

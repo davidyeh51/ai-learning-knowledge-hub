@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 02 · 從靜態圖書館到 PARA，再到面向 AI 時代的 IRAP 四層動態架構（第 2 章 圖2-1/2-2/2-3 重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">別再用圖書館學科分類存檔案！用「IRAP 四層代謝＋語義檢索」打造活的知識庫</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left: Paradigm Evolution -->
+  <rect x="48" y="114" width="276" height="222" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="68" y="142" font-size="14" font-weight="800" fill="#051C2C">思維躍遷三部曲（2.2 節）</text>
+  <rect x="64" y="158" width="244" height="46" rx="6" fill="#FEF2F2"/>
+  <text x="76" y="177" font-size="12" font-weight="800" fill="#B91C1C">1. 傳統圖書館（已過時）</text>
+  <text x="76" y="195" font-size="11" fill="#7F1D1D">按學科固定單一位置 → 多場景難複用／找路徑累</text>
+
+  <rect x="64" y="212" width="244" height="46" rx="6" fill="#FFFBEB"/>
+  <text x="76" y="231" font-size="12" font-weight="800" fill="#B45309">2. PARA 方法（Tiago Forte）</text>
+  <text x="76" y="249" font-size="11" fill="#78350F">按用途＋活躍度（Projects/Areas/Resources/Archives）</text>
+
+  <rect x="64" y="266" width="244" height="56" rx="6" fill="#E0F2FE" stroke="#0284C7"/>
+  <text x="76" y="285" font-size="12" font-weight="800" fill="#0369A1">3. AI 時代 IRAP 架構（本書升級）</text>
+  <text x="76" y="303" font-size="11" fill="#051C2C">補齊「AI 語義無路徑檢索」與「個人上下文</text>
+  <text x="76" y="317" font-size="11" fill="#051C2C">專屬檔案（Personal）」兩大核心缺口</text>
+
+  <!-- Right: 4 Layers of IRAP (Kitchen Cooking Analogy Fig 2-3) -->
+  <text x="344" y="132" font-size="14" font-weight="800" fill="#051C2C">IRAP 四層新陳代謝架構（做飯場景類比 · 圖 2-2 &amp; 2-3）</text>
+
+  <!-- I -->
+  <rect x="344" y="148" width="132" height="188" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+  <circle cx="410" cy="178" r="18" fill="#475569"/>
+  <text x="410" y="184" text-anchor="middle" font-size="16" font-weight="900" fill="#FFFFFF">I</text>
+  <text x="410" y="214" text-anchor="middle" font-size="13.5" font-weight="800" fill="#051C2C">Inbox 收件箱</text>
+  <text x="410" y="234" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0284C7">🛒 購物袋（入口）</text>
+  <text x="358" y="260" font-size="11" fill="#334155">• 所有新增素材的</text>
+  <text x="366" y="276" font-size="11" fill="#334155">臨時統一緩存區</text>
+  <text x="358" y="298" font-size="11" fill="#334155">• 降低收集摩擦力</text>
+  <text x="358" y="318" font-size="11" fill="#64748B">• 空閒時定期清空</text>
+
+  <!-- R -->
+  <rect x="488" y="148" width="132" height="188" rx="8" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5"/>
+  <circle cx="554" cy="178" r="18" fill="#0284C7"/>
+  <text x="554" y="184" text-anchor="middle" font-size="16" font-weight="900" fill="#FFFFFF">R</text>
+  <text x="554" y="214" text-anchor="middle" font-size="13.5" font-weight="800" fill="#051C2C">Resources 資源庫</text>
+  <text x="554" y="234" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0369A1">🥬 食材庫（原料）</text>
+  <text x="502" y="260" font-size="11" fill="#334155">• 存放未經加工的</text>
+  <text x="510" y="276" font-size="11" fill="#334155">基礎原始素材</text>
+  <text x="502" y="298" font-size="11" fill="#334155">• 僅作分類儲備</text>
+  <text x="502" y="318" font-size="11" fill="#0369A1">• 等待依任務調取</text>
+
+  <!-- A -->
+  <rect x="632" y="148" width="138" height="188" rx="8" fill="#051C2C" stroke="#0284C7" stroke-width="2"/>
+  <circle cx="701" cy="178" r="18" fill="#38BDF8"/>
+  <text x="701" y="184" text-anchor="middle" font-size="16" font-weight="900" fill="#051C2C">A</text>
+  <text x="701" y="214" text-anchor="middle" font-size="13.5" font-weight="800" fill="#FFFFFF">Area 領域知識庫</text>
+  <text x="701" y="234" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FBBF24">🍳 操作臺（產出）</text>
+  <text x="646" y="260" font-size="11" fill="#E2E8F0">• 可直接落地的資產</text>
+  <text x="646" y="280" font-size="11" fill="#38BDF8">  01_任務（進行中）</text>
+  <text x="646" y="298" font-size="11" fill="#38BDF8">  02_知識（複用）</text>
+  <text x="646" y="316" font-size="11" fill="#CBD5E1">  03_歸檔（歷史）</text>
+
+  <!-- P -->
+  <rect x="782" y="148" width="130" height="188" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8"/>
+  <circle cx="847" cy="178" r="18" fill="#D97706"/>
+  <text x="847" y="184" text-anchor="middle" font-size="16" font-weight="900" fill="#FFFFFF">P</text>
+  <text x="847" y="214" text-anchor="middle" font-size="13.5" font-weight="800" fill="#051C2C">Personal 檔案館</text>
+  <text x="847" y="234" text-anchor="middle" font-size="11.5" font-weight="700" fill="#B45309">📖 私房菜譜（偏好）</text>
+  <text x="796" y="260" font-size="11" fill="#78350F">• 個人專屬上下文、</text>
+  <text x="804" y="276" font-size="11" fill="#78350F">風格與工作偏好</text>
+  <text x="796" y="298" font-size="11" fill="#B45309">• 讓 AI 產出貼近你</text>
+  <text x="796" y="318" font-size="11" font-weight="700" fill="#B91C1C">• 嚴禁公開與共享</text>
+
+  <!-- Bottom Section: 3 Principles + 3-Piece Combo -->
+  <rect x="48" y="358" width="864" height="144" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="68" y="388" font-size="14" font-weight="800" fill="#051C2C">建庫三項核心原則（2.2.4 節）×「文件夾＋標籤＋搜索」三件套協同（2.4.1 節）</text>
+
+  <rect x="68" y="404" width="260" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="84" y="428" font-size="12.5" font-weight="800" fill="#0284C7">原則 1｜按用途分，不按學科分</text>
+  <text x="84" y="450" font-size="11.5" fill="#334155">問自己「我何時、要用它做什麼」，</text>
+  <text x="84" y="468" font-size="11.5" fill="#334155">取代「這屬於哪個傳統學科目錄」。</text>
+
+  <rect x="350" y="404" width="260" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="366" y="428" font-size="12.5" font-weight="800" fill="#0284C7">原則 2｜按問題找，不按路徑找</text>
+  <text x="366" y="450" font-size="11.5" fill="#334155">放棄死背多層目錄路徑，善用</text>
+  <text x="366" y="468" font-size="11.5" fill="#334155">@知識庫＋標籤＋AI 自然語言秒級檢索。</text>
+
+  <rect x="632" y="404" width="260" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="648" y="428" font-size="12.5" font-weight="800" fill="#0284C7">原則 3｜讓信息動態流動起來</text>
+  <text x="648" y="450" font-size="11.5" fill="#334155">Inbox 存入 → Resources 儲備 →</text>
+  <text x="648" y="468" font-size="11.5" fill="#334155">Area 提煉落地 → Personal 沉澱偏好。</text>
+
+  <text x="48" y="526" font-size="11" fill="#94A3B8">資料來源：孟凡雲《ima×WorkBuddy實戰》（2026）第 2 章 圖2-1 至 圖2-3、2.2–2.4 節 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

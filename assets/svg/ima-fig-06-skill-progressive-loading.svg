@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 06 · Skill 三層漸進加載 × Prompt / Skill / MCP 分工 × 三層迭代定位法（第 8 章 圖8-1 &amp; 表8-1/8-2 重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">Skill 靠「三層漸進加載」做到裝 100 個也不卡頓，靠「失敗用例」持續迭代變資產</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Half: 3-Layer Progressive Loading (Fig 8-1) -->
+  <rect x="48" y="114" width="424" height="248" rx="10" fill="#051C2C"/>
+  <text x="68" y="142" font-size="14" font-weight="800" fill="#38BDF8">一、Skill 三層漸進加載機制（圖 8-1）：省 Token 不卡頓</text>
+
+  <!-- Layer 1 -->
+  <rect x="68" y="158" width="384" height="54" rx="8" fill="#0284C7"/>
+  <text x="84" y="180" font-size="12.5" font-weight="800" fill="#FFFFFF">L1 描述層（description）· 僅數十 Token／常駐加載</text>
+  <text x="84" y="200" font-size="11.5" fill="#E0F2FE">類比書名與書號：決定「技能是否可見、能否精準觸發」（寫滿同義關鍵詞！）</text>
+
+  <!-- Layer 2 -->
+  <rect x="68" y="222" width="384" height="58" rx="8" fill="#0F3554" stroke="#38BDF8"/>
+  <text x="84" y="244" font-size="12.5" font-weight="800" fill="#FBBF24">L2 正文層（instructions）· 命中時才讀取（決策樹＞散文）</text>
+  <text x="84" y="264" font-size="11.5" fill="#CBD5E1">類比目錄與正文：寫清執行步驟、約束規則、自檢閉環，決定輸出合規度</text>
+
+  <!-- Layer 3 -->
+  <rect x="68" y="290" width="384" height="56" rx="8" fill="#1E293B" stroke="#64748B"/>
+  <text x="84" y="312" font-size="12.5" font-weight="800" fill="#E2E8F0">L3 資源層（scripts / references / assets）· 默認零佔用</text>
+  <text x="84" y="332" font-size="11.5" fill="#94A3B8">類比圖書館書庫：執行到需要時才按需調取，確定性計算／校驗交給腳本兜底</text>
+
+  <!-- Right Half: Prompt vs Skill vs MCP (Table 8-1) -->
+  <rect x="488" y="114" width="424" height="248" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="508" y="142" font-size="14" font-weight="800" fill="#051C2C">二、Prompt vs Skill vs MCP 本質分工（表 8-1）</text>
+
+  <rect x="508" y="158" width="384" height="56" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="524" y="180" font-size="13" font-weight="800" fill="#475569">💬 Prompt（臨時發揮 · 服務「單次任務」）</text>
+  <text x="524" y="200" font-size="11.5" fill="#64748B">隨寫隨用、靠人手動微調；適用一次性改寫、低頻雜務</text>
+
+  <rect x="508" y="222" width="384" height="62" rx="6" fill="#E0F2FE" stroke="#0284C7"/>
+  <text x="524" y="244" font-size="13" font-weight="800" fill="#0369A1">📋 Skill（標準化 SOP · 服務「一類任務」）</text>
+  <text x="524" y="264" font-size="11.5" fill="#051C2C">大腦中的工作經驗手冊（崗位說明書），可綁腳本模板且跨平台互通</text>
+
+  <rect x="508" y="292" width="384" height="54" rx="6" fill="#FFFBEB" stroke="#F59E0B"/>
+  <text x="524" y="314" font-size="13" font-weight="800" fill="#B45309">🔌 MCP（手腳與橋樑 · 服務「外部工具接入」）</text>
+  <text x="524" y="334" font-size="11.5" fill="#78350F">Skill 是「腦（規則步驟）」× MCP 是「手（接騰訊文檔/QQ郵箱/ima）」</text>
+
+  <!-- Bottom Section: 3-Step Creation + 3-Layer Failure Iteration (8.3-8.4) -->
+  <text x="48" y="392" font-size="14" font-weight="800" fill="#051C2C">三、零代碼「三步造 Skill」× 失敗用例驅動「三層定位迭代法」（8.3–8.4 節）</text>
+
+  <rect x="48" y="408" width="276" height="94" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="64" y="432" font-size="12.5" font-weight="800" fill="#0284C7">造 Skill 三步法（ima-skill-creator）</text>
+  <text x="64" y="454" font-size="11.5" fill="#334155">1. 用「名稱＋人群＋能力＋格式」模板描述</text>
+  <text x="64" y="474" font-size="11.5" fill="#334155">2. 確認草稿參數 → 自動註冊至技能列表</text>
+  <text x="64" y="494" font-size="11.5" fill="#334155">3. 真實業務試跑 2–3 輪對症微調定型</text>
+
+  <rect x="342" y="408" width="276" height="94" rx="8" fill="#FFFBEB" stroke="#F59E0B"/>
+  <text x="358" y="432" font-size="12.5" font-weight="800" fill="#B45309">三層定位排查表（表 8-2）</text>
+  <text x="358" y="454" font-size="11.5" fill="#78350F">• 叫不動 / 觸發歪 → 修 <tspan font-weight="700">L1 description</tspan></text>
+  <text x="358" y="474" font-size="11.5" fill="#78350F">• 步驟漏 / 格式跑偏 → 修 <tspan font-weight="700">L2 instructions</tspan></text>
+  <text x="358" y="494" font-size="11.5" fill="#78350F">• 模板錯 / 算式不穩 → 修 <tspan font-weight="700">L3 scripts/模板</tspan></text>
+
+  <rect x="636" y="408" width="276" height="94" rx="8" fill="#F0F9FF" stroke="#0284C7"/>
+  <text x="652" y="432" font-size="12.5" font-weight="800" fill="#0369A1">版本紀錄三要素（防愈改愈糟）</text>
+  <text x="652" y="454" font-size="11.5" fill="#051C2C">每次改版寫 3 行日誌：改了什麼／對應</text>
+  <text x="652" y="474" font-size="11.5" fill="#051C2C">哪個失敗用例／複測前後效果對比；</text>
+  <text x="652" y="494" font-size="11.5" font-weight="700" fill="#0284C7">成熟後上架團隊／知識號變共享資產！</text>
+
+  <text x="48" y="526" font-size="11" fill="#94A3B8">資料來源：孟凡雲《ima×WorkBuddy實戰》（2026）第 8 章 圖8-1、表8-1/8-2 與 8.1–8.4 節 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

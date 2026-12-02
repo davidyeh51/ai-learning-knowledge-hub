@@ -2,7 +2,7 @@
   "hubTitle": "AI 學習知識庫",
   "hubSubtitle": "麥肯錫結構化 10 分鐘導讀簡報 ✕ 原書圖表重繪 SVG ✕ 全域關鍵字檢索 ✕ 60 天輪替金鑰控管",
   "audience": "個人與共學團隊專用",
-  "version": "v1.2.0",
+  "version": "v1.3.0",
   "updatedAt": "2026-12-02",
   "categories": [
     { "id": "all", "label": "全部領域" },
@@ -120,7 +120,7 @@
       "category": "agent-practice",
       "categoryLabel": "AI 工具實戰與自動化",
       "status": "published",
-      "badge": "最新上架",
+      "badge": "已完整上架",
       "readingTime": "10 分鐘完整簡報",
       "slidesCount": 15,
       "svgCount": 8,
@@ -159,8 +159,56 @@
     },
     {
       "id": "ai-004",
-      "slug": "ai-leadership-agent-governance",
+      "slug": "ima-workbuddy-meng-fanyun",
       "code": "AI-04",
+      "title": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "subtitle": "先築基 IRAP 動態知識庫，再聯動 WorkBuddy 執行閉環、Skill 與專家團的人機協作手冊",
+      "author": "孟凡雲｜電子工業出版社（2026-11）",
+      "sourceMeta": "ISBN 9787121534010・全書 153 千字・4 部 13 章・8 張原書重繪 SVG",
+      "category": "agent-practice",
+      "categoryLabel": "AI 工具實戰與自動化",
+      "status": "published",
+      "badge": "最新上架",
+      "readingTime": "10 分鐘完整簡報",
+      "slidesCount": 15,
+      "svgCount": 8,
+      "promptsCount": 0,
+      "coverSvg": "assets/svg/ima-fig-01-dual-wing-architecture.svg",
+      "deckUrl": "decks/ima-workbuddy.html",
+      "publishedDate": "2026-12-02",
+      "coreThesis": "先用騰訊 ima 搭建面向 AI 的 IRAP 四層動態知識庫（Inbox/Resources/Area/Personal）作為知識翼，再聯動執行翼 WorkBuddy（六大能力＋三級記憶）與可複用 Skill 數位員工，透過「取—用—存」與「雙腦循環」實現從對話要建議到任務交成果的範式躍遷。",
+      "keyPillars": [
+        "IRAP 四層動態架構（從 PARA 升級）× Resources→Area 3+1 閉環 × 團隊公腦 15× 乘法效應",
+        "WorkBuddy 六大能力全景 × 三級記憶層級優先級（對話級 ＞ 項目級 ＞ 用戶級，50% 開新窗）",
+        "頻率×複雜度四象限篩選（MVP 高頻低複雜優先）× 四要素精準指令 × ima+WorkBuddy「取—用—存」",
+        "Skill 三層漸進加載 × 1+N 專家團 4 種協作拓撲 × 四大職業產線與結語「雙腦循環」底座"
+      ],
+      "teamActions": [
+        {
+          "action": "依 IRAP 四層結構建立個人／團隊共用資料夾與 WorkBuddy 三級記憶（USER/IDENTITY/SOUL/MEMORY.md），並嚴守 Personal 隱私不外洩。",
+          "owner": "個人＆全體成員"
+        },
+        {
+          "action": "先做一週時間盤點，挑選 1 項第二象限「高頻低複雜」任務（如會議紀要＋週報）連跑 3 次真實測試，走通 ima「取—用—存」閉環。",
+          "owner": "團隊 MVP 試點"
+        },
+        {
+          "action": "將高頻固定 SOP 寫成含豐富觸發詞的 SKILL.md（搭配「失敗用例＋三行更新日誌」迭代），共享團隊公腦實現多人複利。",
+          "owner": "知識資產沉澱"
+        }
+      ],
+      "modules": [
+        { "range": "P01–P04", "name": "三角範式・IRAP 架構・3+1 與公腦", "desc": "copilot vs WorkBuddy、IRAP 四層動態架構、知識流向與 15× 團隊公腦", "slide": 1 },
+        { "range": "P05–P06", "name": "WorkBuddy 六大能力與三級記憶", "desc": "空間/時間/協作/技能/輸出/記憶全景、四檔初始化與 50% 換窗線", "slide": 5 },
+        { "range": "P07–P08", "name": "四象限篩選・精準指令・取用存閉環", "desc": "MVP 高頻低複雜任務、四要素模板與增強元提示詞、RAG 標籤限縮", "slide": 7 },
+        { "range": "P09–P11", "name": "Skill 三層漸進・專家團與駕駛艙", "desc": "description 觸發秘訣、開源 Skill 清單、1+N 專家團拓撲與數據視圖系統", "slide": 9 },
+        { "range": "P12–P15", "name": "四大職業產線・雙腦循環・四書行動", "desc": "職場/顧問/教師/自媒體產線、知識付費 2.0、雙腦循環與四書落地", "slide": 12 }
+      ]
+    },
+    {
+      "id": "ai-005",
+      "slug": "ai-leadership-agent-governance",
+      "code": "AI-05",
       "title": "《AI 時代領導力・人才轉型與 Agent 治理專題》",
       "subtitle": "預留擴充席位｜整合 A2.9.2 既有 5 篇深度洞見（VISTA、80/20、FDE、李宏毅三能力）",
       "author": "孫憶明・AIA 陳伶志・精誠・李宏毅・一天一AI 調查彙整",
@@ -182,9 +230,9 @@
       "modules": []
     },
     {
-      "id": "ai-005",
+      "id": "ai-006",
       "slug": "dedao-ai-learning-circle",
-      "code": "AI-05",
+      "code": "AI-06",
       "title": "《得到：AI 學習圈》實戰案例與工作流合輯",
       "subtitle": "預留擴充席位｜工作區「得到：AI學習圈」課程精華與團隊落地劇本",
       "author": "待匯入課程筆記與實戰案例",

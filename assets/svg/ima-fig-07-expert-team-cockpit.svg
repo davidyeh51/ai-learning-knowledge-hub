@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="48" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.5">FIG 07 · 從技能到專家團（1+N 架構）× 4 種編排拓撲 × 企業駕駛艙系統（第 9 章 圖9-3/9-4 重繪）</text>
+  <text x="48" y="80" font-size="24" font-weight="800" fill="#051C2C">把權限逐步交給 AI 組織：主理人只管調度不越俎代庖，打造「數據層＋視圖層」自動駕駛艙</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top Section: 3-Stage Evolution -->
+  <rect x="48" y="114" width="272" height="148" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="66" y="140" font-size="13.5" font-weight="800" fill="#0284C7">階梯 1｜技能（Skill · 工具）</text>
+  <text x="66" y="164" font-size="12" font-weight="700" fill="#051C2C">解決「怎麼做」</text>
+  <text x="66" y="186" font-size="11.5" fill="#334155">• 人類手動判斷場景並點選召喚</text>
+  <text x="66" y="206" font-size="11.5" fill="#334155">• 嚴格按單一固定 SOP 執行</text>
+  <text x="66" y="238" font-size="11" font-weight="700" fill="#475569">建議：先打磨 3–5 個單一技能起步</text>
+
+  <polygon points="326,184 338,184 338,178 348,187 338,196 338,190 326,190" fill="#0284C7"/>
+
+  <rect x="352" y="114" width="268" height="148" rx="10" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="370" y="140" font-size="13.5" font-weight="800" fill="#0369A1">階梯 2｜專家（Agent.md · 員工）</text>
+  <text x="370" y="164" font-size="12" font-weight="700" fill="#051C2C">解決「該用什麼做」</text>
+  <text x="370" y="186" font-size="11.5" fill="#334155">• 擁有領域知識與 Agent.md 人設</text>
+  <text x="370" y="206" font-size="11.5" fill="#334155">• 自主挑選並組合多個 Skill 執行</text>
+  <text x="370" y="238" font-size="11" font-weight="700" fill="#0284C7">成本提醒：自主思考較耗積分</text>
+
+  <polygon points="626,184 638,184 638,178 648,187 638,196 638,190 626,190" fill="#0284C7"/>
+
+  <rect x="652" y="114" width="260" height="148" rx="10" fill="#051C2C"/>
+  <text x="670" y="140" font-size="13.5" font-weight="800" fill="#FBBF24">階梯 3｜專家團（1+N · 組織）</text>
+  <text x="670" y="164" font-size="12" font-weight="700" fill="#FFFFFF">解決「誰來做・如何分工」</text>
+  <text x="670" y="186" font-size="11.5" fill="#CBD5E1">• 1 名主理人＋N 名專職領域專家</text>
+  <text x="670" y="206" font-size="11.5" fill="#38BDF8">• 主理人只做拆解調度與彙總交單</text>
+  <text x="670" y="238" font-size="11" font-weight="700" fill="#FBBF24">積分約單專家 3–5 倍（複雜跨界才開）</text>
+
+  <!-- Bottom Left: 4 Orchestration Topologies & Rules (9.2.1) -->
+  <rect x="48" y="280" width="424" height="222" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="68" y="308" font-size="14" font-weight="800" fill="#051C2C">一、專家團 4 大協作拓撲與編排鐵律（圖 9-4）</text>
+
+  <rect x="64" y="324" width="188" height="58" rx="6" fill="#E0F2FE"/>
+  <text x="76" y="344" font-size="12" font-weight="800" fill="#0369A1">★ 1. 集中編排（高可控）</text>
+  <text x="76" y="362" font-size="11" fill="#051C2C">主理人統一派單並行，專家</text>
+  <text x="76" y="376" font-size="11" fill="#051C2C">間無私下交互（辦公首選）</text>
+
+  <rect x="264" y="324" width="192" height="58" rx="6" fill="#E0F2FE"/>
+  <text x="276" y="344" font-size="12" font-weight="800" fill="#0369A1">★ 2. 流水線（固定工序）</text>
+  <text x="276" y="362" font-size="11" fill="#051C2C">A 產出接 B 再接 C 串行，</text>
+  <text x="276" y="376" font-size="11" fill="#051C2C">每棒顯式交接標準文件欄位</text>
+
+  <rect x="64" y="390" width="188" height="54" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="76" y="410" font-size="12" font-weight="700" fill="#475569">3. 層級委派（大型協作）</text>
+  <text x="76" y="428" font-size="11" fill="#64748B">逐級拆解分派、逐級彙報</text>
+
+  <rect x="264" y="390" width="192" height="54" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="276" y="410" font-size="12" font-weight="700" fill="#475569">4. 自主協作（多角辯證）</text>
+  <text x="276" y="428" font-size="11" fill="#64748B">平等互辯＋強制仲裁與終止</text>
+
+  <text x="68" y="468" font-size="11.5" font-weight="700" fill="#B91C1C">安全護欄：單一職責＋「生成→評審→修正→定稿」閉環＋輪次／積分止損線</text>
+  <text x="68" y="488" font-size="11" fill="#475569">（絕大多數常規場景用「集中編排」＋「流水線」兩種即夠用）</text>
+
+  <!-- Bottom Right: Data Layer + View Layer System Architecture (9.2.2-9.2.3) -->
+  <rect x="488" y="280" width="424" height="222" rx="10" fill="#051C2C"/>
+  <text x="508" y="308" font-size="14" font-weight="800" fill="#38BDF8">二、「專家團＋資料庫」雙層系統架構（企業經營駕駛艙）</text>
+
+  <rect x="508" y="324" width="384" height="72" rx="8" fill="#0F3554" stroke="#38BDF8"/>
+  <text x="524" y="346" font-size="12.5" font-weight="800" fill="#FBBF24">視圖層（HTML 網頁單一前端入口）</text>
+  <text x="524" y="366" font-size="11.5" fill="#FFFFFF">• 經營儀表盤／趨勢圖／經營健康評分／風險紅綠燈預警</text>
+  <text x="524" y="384" font-size="11.5" fill="#CBD5E1">• 主理人自動彙總問題歸因與優化行動建議</text>
+
+  <rect x="508" y="408" width="384" height="78" rx="8" fill="#1E293B" stroke="#64748B"/>
+  <text x="524" y="430" font-size="12.5" font-weight="800" fill="#38BDF8">數據層（業務原始底表 · 專家權限嚴格隔離）</text>
+  <text x="524" y="450" font-size="11.5" fill="#E2E8F0">• 利潤／現金流／銷售／回款／庫存／人資底表（主鍵關聯）</text>
+  <text x="524" y="468" font-size="11.5" fill="#FBBF24">★ 核心優勢：換入新月度底表，視圖層結論與圖表自動刷新！</text>
+
+  <text x="48" y="526" font-size="11" fill="#94A3B8">資料來源：孟凡雲《ima×WorkBuddy實戰》（2026）第 9 章 圖9-1 至 圖9-5、表9-1 與 9.1–9.2 節 ｜ 麥肯錫零雜訊重繪</text>
+</svg>

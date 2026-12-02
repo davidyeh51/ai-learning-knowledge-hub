@@ -1506,6 +1506,446 @@
         "三書聯動"
       ],
       "url": "decks/codex-100-cases.html#slide-14"
+    },
+    {
+      "id": "i01",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P01",
+      "archetype": "封面・核心主張",
+      "title": "先築基知識翼，再聯動執行翼，打造懂你且把事做完的雙腦系統",
+      "summary": "孟凡雲（電子工業出版社 2026-11，15.3 萬字）以「ima 知識庫＋WorkBuddy 執行指揮官＋Skill 數位員工」三角範式打通騰訊微信與辦公生態，實現從對話式建議升級至任務式交付。",
+      "keywords": [
+        "ima",
+        "WorkBuddy",
+        "孟凡雲",
+        "知識翼",
+        "執行翼",
+        "Skill",
+        "騰訊生態",
+        "雙腦系統"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-1"
+    },
+    {
+      "id": "i02",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P02",
+      "archetype": "版型 2：並列型",
+      "title": "分清「copilot（想與寫）」與「WorkBuddy（做與跑）」，用微信生態 1 秒把資訊收進第二大腦",
+      "summary": "第 1 章比較 ima copilot（知識問答、讀論文、播客、寫文章）與 WorkBuddy（執行自動化）的分工，並掌握添加到知識庫、記筆記與 @知識庫 對話三大高頻動作。",
+      "keywords": [
+        "copilot",
+        "WorkBuddy分工",
+        "第二大腦",
+        "微信生態",
+        "公眾號入庫",
+        "Podcast"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-2"
+    },
+    {
+      "id": "i03",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P03",
+      "archetype": "版型 3：結合論法",
+      "title": "從 PARA 進化為 AI 專屬「IRAP 四層架構」：按用途分、按問題找，讓資訊動態代謝",
+      "summary": "第 2 章以做飯場景類比 IRAP 四層（Inbox 購物袋、Resources 食材庫、Area 操作臺含 01_任務/02_知識/03_歸檔、Personal 私房菜譜嚴禁共享），搭配文件夾＋標籤＋語義檢索。",
+      "keywords": [
+        "IRAP",
+        "PARA",
+        "Inbox",
+        "Resources",
+        "Area",
+        "Personal",
+        "動態架構",
+        "語義檢索"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-3"
+    },
+    {
+      "id": "i04",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P04",
+      "archetype": "版型 4：因果流程型",
+      "title": "只存不轉只是死庫存：「3+1 閉環」提煉知識資產，共享進「團隊公腦」創造 15 倍複用紅利",
+      "summary": "第 3–4 章解析提煉→流動→沉澱→再調用 3+1 閉環、流向三問法與優先級，以及個人大腦→團隊公腦（5 人×3 次迭代＝15 倍乘法效應）→開放大腦（知識付費 2.0）三層躍遷。",
+      "keywords": [
+        "3+1閉環",
+        "團隊公腦",
+        "開放大腦",
+        "乘法效應",
+        "流向三問法",
+        "知識流動"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-4"
+    },
+    {
+      "id": "i05",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P05",
+      "archetype": "版型 3：結合論法",
+      "title": "解構 WorkBuddy 六大維度能力版圖：打通騰訊生態空間、無人定時批處理與動態系統交付",
+      "summary": "第 5–6 章統整 WorkBuddy 六大能力維度：空間（數字工位/微信遙控/騰訊文檔與QQ郵箱連接器）、時間（批量與定時）、協作、技能專家團、輸出（HTML 駕駛艙）與記憶能力。",
+      "keywords": [
+        "六大能力",
+        "工作空間",
+        "微信助理",
+        "連接器",
+        "定時任務",
+        "人機共寫"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-5"
+    },
+    {
+      "id": "i06",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P06",
+      "archetype": "版型 1：展開型",
+      "title": "三個月養成「不用多解釋就懂你」的 AI 同事：記憶分層、主動投餵與每月蒸餾 3 步法",
+      "summary": "第 6.6 節解析用戶級（USER/IDENTITY/SOUL/MEMORY.md）、項目級（工作日誌＋項目 MEMORY.md）與對話級記憶，優先級為對話＞項目＞用戶，上下文達 50% 即開新窗。",
+      "keywords": [
+        "三級記憶",
+        "USER.md",
+        "SOUL.md",
+        "IDENTITY.md",
+        "MEMORY.md",
+        "工作日誌",
+        "50%開新窗"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-6"
+    },
+    {
+      "id": "i07",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P07",
+      "archetype": "版型 6：對比矩陣型",
+      "title": "一週時間盤點 → 搶攻「高頻低複雜」MVP 場景 → 打通 ima＋WorkBuddy「取—用—存」閉環",
+      "summary": "第 7.2–7.3 節用德魯克一週盤點三步＋頻率×複雜度四象限鎖定第二象限高頻低複雜 MVP（單場景連跑 3 次），並串接 ima 知識翼與 WorkBuddy 執行翼實現取—用—存閉環。",
+      "keywords": [
+        "四象限",
+        "高頻低複雜",
+        "MVP",
+        "取用存",
+        "閉環",
+        "時間盤點",
+        "德魯克"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-7"
+    },
+    {
+      "id": "i08",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P08",
+      "archetype": "版型 7：實戰模板型",
+      "title": "精準指令四要素模板 ＋ 增強／元提示詞技巧 ＋ 四條「高 ROI 省積分」協作心法",
+      "summary": "第 7.3–7.5 節提供背景角色・任務目標・材料來源・標準約束四要素模板、增強與元提示詞、先 Plan 後 Craft、首尾強模型與 RAG 標籤限縮檢索防幻覺技巧。",
+      "keywords": [
+        "四要素指令",
+        "增強提示詞",
+        "元提示詞",
+        "Plan模式",
+        "Craft模式",
+        "標籤限縮",
+        "省積分"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-8"
+    },
+    {
+      "id": "i09",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P09",
+      "archetype": "版型 5：架構數據型",
+      "title": "Skill 是給 AI 讀的「崗位說明書」：靠三層漸進加載零負擔運作，與 MCP 構成腦與手協同",
+      "summary": "第 8.1–8.2 節解析 Skill 三層漸進加載（description 幾十 Token、instructions 正文按需讀取、resources 零佔用），比較 Prompt vs Skill vs MCP 及 Claw 兩平臺互通配置。",
+      "keywords": [
+        "Skill",
+        "漸進加載",
+        "description",
+        "instructions",
+        "resources",
+        "MCP",
+        "Claw配置"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-9"
+    },
+    {
+      "id": "i10",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P10",
+      "archetype": "版型 6：對比矩陣型",
+      "title": "實戰選 Skill 清單 × 優質 Skill 四大設計哲學：決策樹優先、腳本兜底與寫滿觸發詞",
+      "summary": "第 8.2–8.4 節推薦 ima-skill-creator、tencent-pptx、guizang-PPT-Skill、gzh-design、humanizer-zh-moli 去 AI 味神器，並提出決策樹、腳本兜底與失敗用例三層定位迭代法。",
+      "keywords": [
+        "tencent-pptx",
+        "gzh-design",
+        "humanizer",
+        "設計哲學",
+        "失敗用例",
+        "三層定位法"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-10"
+    },
+    {
+      "id": "i11",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P11",
+      "archetype": "版型 4：因果流程型",
+      "title": "從工具走向 AI 組織：1+N 專家團四種編排拓撲 ×「數據層＋視圖層」企業經營駕駛艙",
+      "summary": "第 9 章比較技能（工具）、專家（Agent.md 員工）與 1+N 專家團（主理人調度），剖析集中編排／流水線／層級／自主 4 種拓撲與數據層＋HTML 視圖層動態經營駕駛艙。",
+      "keywords": [
+        "專家",
+        "專家團",
+        "1+N架構",
+        "Agent.md",
+        "編排拓撲",
+        "集中編排",
+        "流水線",
+        "經營駕駛艙"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-11"
+    },
+    {
+      "id": "i12",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P12",
+      "archetype": "版型 2：並列型",
+      "title": "實戰落地 I：職場人「存寫紀要數據」四合一流水線 × 諮詢顧問「1+6 深度研究專家團」",
+      "summary": "第 10–11 章示範職場人 30 秒檢索、公文 Skill、會議紀要轉週報「只改不寫」與數據核對流水線；及諮詢顧問五階段案例庫＋1 主理人 6 專家深度研究團。",
+      "keywords": [
+        "職場人",
+        "辦公流水線",
+        "公文寫作",
+        "會議紀要",
+        "諮詢顧問",
+        "案例庫",
+        "1+6專家團"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-12"
+    },
+    {
+      "id": "i13",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P13",
+      "archetype": "版型 2：並列型",
+      "title": "實戰落地 II：高校「教學＋科研＋指導」教研資產庫 × 自媒體「1 調度專家＋7 環節去 AI 味」產線",
+      "summary": "第 12–13 章展示教師雙庫＋課題專家團＋成績達成分析；及自媒體語感素材庫＋7 環節創作 Skill＋僅用 1 個調度專家保護人設與口吻統一的心法。",
+      "keywords": [
+        "高校教師",
+        "教研生產線",
+        "課題申報",
+        "自媒體",
+        "去AI味",
+        "調度專家",
+        "人設固化"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-13"
+    },
+    {
+      "id": "i14",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P14",
+      "archetype": "版型 8：趨勢與架構收斂",
+      "title": "一圖看懂四大職業產線 ×「雙腦循環」底座：知識付費邁向 2.0，Agent 突破對話框走向常在",
+      "summary": "結語提煉全書核心「雙腦循環（載入→外化沉澱→內化賦能）」，解析知識號變現的知識付費 2.0 與 Agent 觸達智能硬體、自主操控電腦的未來趨勢。",
+      "keywords": [
+        "雙腦循環",
+        "數字大腦",
+        "知識付費2.0",
+        "知識號",
+        "具身化",
+        "Agent趨勢"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-14"
+    },
+    {
+      "id": "i15",
+      "type": "slide",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "P15",
+      "archetype": "版型 8：行動與體系收斂",
+      "title": "四書拼圖完構「AI 學習與實戰作業系統」：本週啟動 IRAP 建庫＋MVP 場景三連測＋Skill 沉澱",
+      "summary": "總結結語四大培養能力與事實／安全／人本三底線，整合 AI-01 至 AI-04 四書互補體系與團隊本週立刻落地的三項行動。",
+      "keywords": [
+        "四書合體",
+        "四能力三底線",
+        "事實底線",
+        "安全底線",
+        "人本底線",
+        "團隊行動"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-15"
+    },
+    {
+      "id": "isvg01",
+      "type": "svg",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "FIG 01",
+      "archetype": "SVG 重繪圖",
+      "title": "ima（知識翼）× WorkBuddy（執行翼）× Skill 三角範式",
+      "summary": "重繪前言三角範式與全書四部分 13 章全景路線圖（先築基，再聯動 → 進階系統 → 四大職業產線）。",
+      "keywords": [
+        "SVG",
+        "雙翼",
+        "三角範式",
+        "全書架構"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-1"
+    },
+    {
+      "id": "isvg02",
+      "type": "svg",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "FIG 02",
+      "archetype": "SVG 重繪圖",
+      "title": "從靜態圖書館到 PARA，升級 AI 時代 IRAP 四層動態架構",
+      "summary": "重繪第 2 章圖 2-1 至圖 2-3：做飯類比 Inbox/Resources/Area/Personal 與建庫三項核心原則。",
+      "keywords": [
+        "SVG",
+        "IRAP",
+        "PARA",
+        "圖2-2",
+        "圖2-3"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-3"
+    },
+    {
+      "id": "isvg03",
+      "type": "svg",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "FIG 03",
+      "archetype": "SVG 重繪圖",
+      "title": "Resources→Area 3+1 閉環 × 個人/團隊公腦/開放大腦",
+      "summary": "重繪第 3 章圖 3-1 提煉-流動-沉澱-再調用循環、流向三問法與第 4 章表 4-1 團隊 15 倍乘法效應。",
+      "keywords": [
+        "SVG",
+        "圖3-1",
+        "表4-1",
+        "3+1閉環",
+        "團隊公腦"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-4"
+    },
+    {
+      "id": "isvg04",
+      "type": "svg",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "FIG 04",
+      "archetype": "SVG 重繪圖",
+      "title": "WorkBuddy 六大能力全景 × 三級記憶層級與優先級",
+      "summary": "重繪第 6 章圖 6-30 至 6-33 六大能力維度與用戶級/項目級/對話級記憶架構及衝突優先級規則。",
+      "keywords": [
+        "SVG",
+        "圖6-33",
+        "六大能力",
+        "三級記憶",
+        "SOUL.md"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-5"
+    },
+    {
+      "id": "isvg05",
+      "type": "svg",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "FIG 05",
+      "archetype": "SVG 重繪圖",
+      "title": "頻率×複雜度四象限篩選 ×「取—用—存」工作閉環",
+      "summary": "重繪第 7 章圖 7-7 四象限篩選矩陣（優先攻克高頻低複雜 MVP）與圖 7-12/7-16 取-用-存雙翼閉環。",
+      "keywords": [
+        "SVG",
+        "圖7-7",
+        "圖7-16",
+        "四象限",
+        "取用存"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-7"
+    },
+    {
+      "id": "isvg06",
+      "type": "svg",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "FIG 06",
+      "archetype": "SVG 重繪圖",
+      "title": "Skill 三層漸進加載 × Prompt/Skill/MCP 分工 × 三層迭代",
+      "summary": "重繪第 8 章圖 8-1 三層漸進加載、表 8-1 Prompt/Skill/MCP 分工與表 8-2 失敗用例三層定位排查法。",
+      "keywords": [
+        "SVG",
+        "圖8-1",
+        "表8-1",
+        "表8-2",
+        "漸進加載"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-9"
+    },
+    {
+      "id": "isvg07",
+      "type": "svg",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "FIG 07",
+      "archetype": "SVG 重繪圖",
+      "title": "技能→專家→1+N 專家團四種拓撲 × 企業駕駛艙系統",
+      "summary": "重繪第 9 章圖 9-3 1+N 專家團架構、圖 9-4 四種編排拓撲與數據層＋HTML 視圖層企業經營駕駛艙。",
+      "keywords": [
+        "SVG",
+        "圖9-3",
+        "圖9-4",
+        "專家團",
+        "駕駛艙"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-11"
+    },
+    {
+      "id": "isvg08",
+      "type": "svg",
+      "bookCode": "AI-04",
+      "bookTitle": "《ima×WorkBuddy實戰：讓懂你的AI高效做事》",
+      "page": "FIG 08",
+      "archetype": "SVG 重繪圖",
+      "title": "四大職業實戰藍圖 ×「雙腦循環」底座與四能力三底線",
+      "summary": "統整第 10–13 章職場/顧問/教師/自媒體實戰配置與結語「雙腦循環（載入・外化・內化）」及四能力三底線。",
+      "keywords": [
+        "SVG",
+        "雙腦循環",
+        "四大職業",
+        "四能力三底線",
+        "結語"
+      ],
+      "url": "decks/ima-workbuddy.html#slide-14"
     }
   ]
 }
