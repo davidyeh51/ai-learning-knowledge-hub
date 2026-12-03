@@ -402,3 +402,108 @@ body.deck-page {
   .slide { padding: 20px; min-height: auto; }
   .action-title { font-size: 18px; }
 }
+
+/* ===== PowerPoint-Style Fullscreen Projection Mode ===== */
+body.is-fullscreen {
+  background: #060911;
+  overflow: hidden;
+}
+
+body.is-fullscreen .deck-toolbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 90;
+  background: rgba(11, 16, 32, 0.88);
+  backdrop-filter: blur(10px);
+  opacity: 0;
+  transition: opacity 0.22s ease;
+  padding: 6px 18px;
+}
+
+body.is-fullscreen:hover .deck-toolbar,
+body.is-fullscreen .deck-toolbar:hover,
+body.is-fullscreen .deck-toolbar:focus-within {
+  opacity: 1;
+}
+
+body.is-fullscreen .deck-workspace {
+  height: 100vh;
+  max-width: 100%;
+  margin: 0;
+  padding: 16px 28px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+body.is-fullscreen .slide-stage {
+  width: 100%;
+  max-width: 1320px;
+  max-height: calc(100vh - 82px);
+  display: flex;
+  flex-direction: column;
+}
+
+body.is-fullscreen .slide {
+  padding: 28px 40px 22px;
+  min-height: calc(100vh - 86px);
+  max-height: calc(100vh - 86px);
+  overflow-y: auto;
+  border-radius: 16px;
+}
+
+body.is-fullscreen .action-title {
+  font-size: clamp(22px, 2.2vw, 30px);
+}
+
+body.is-fullscreen .svg-frame img {
+  max-height: calc(100vh - 280px);
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto;
+  display: block;
+}
+
+/* Hide speaker notes by default in fullscreen just like PowerPoint Slide Show */
+body.is-fullscreen .notes-panel {
+  display: none !important;
+}
+
+/* Explicit peek overlay if speaker presses N while in single-screen fullscreen */
+body.is-fullscreen .notes-panel.fs-peek {
+  display: block !important;
+  position: fixed;
+  left: 24px;
+  right: 24px;
+  bottom: 58px;
+  max-width: 1200px;
+  margin: 0 auto;
+  z-index: 95;
+  background: rgba(11, 16, 32, 0.94);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 168, 83, 0.45);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.65);
+}
+
+body.is-fullscreen .deck-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: rgba(11, 16, 32, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  opacity: 0.35;
+  transition: opacity 0.22s ease;
+  z-index: 88;
+}
+
+body.is-fullscreen .deck-nav:hover {
+  opacity: 1;
+}

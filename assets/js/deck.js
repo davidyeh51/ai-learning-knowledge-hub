@@ -10,7 +10,7 @@
   let slides = [];
   let currentIndex = 0;
   let notesVisible = true;
-  let timerSeconds = 600; // 10 minutes
+  let timerSeconds = 900; // 15 minutes
   let timerRunning = false;
   let timerHandle = null;
 
@@ -25,7 +25,7 @@
   function updateTimerDisplay() {
     const el = document.getElementById('deckTimerBtn');
     if (!el) return;
-    el.textContent = `${timerRunning ? '⏸' : '▶'} 10分簡報 ${formatMMSS(timerSeconds)}`;
+    el.textContent = `${timerRunning ? '⏸' : '▶'} 15分簡報 ${formatMMSS(timerSeconds)}`;
     el.style.color = timerSeconds <= 60 ? '#FCA5A5' : '#7DD3FC';
   }
 
@@ -177,7 +177,7 @@
     document.getElementById('deckTimerResetBtn')?.addEventListener('click', () => {
       clearInterval(timerHandle);
       timerRunning = false;
-      timerSeconds = 600;
+      timerSeconds = 900;
       updateTimerDisplay();
     });
 
@@ -251,5 +251,117 @@
   document.addEventListener('DOMContentLoaded', () => {
     Auth.onReady(() => initDeck());
     Auth.init();
+  });
+})();
+
+/* ===== PowerPoint-Style Fullscreen + Dual-Screen Presenter Sync ===== */
+(function () {
+  const ch = ('BroadcastChannel' in window) ? new BroadcastChannel('ai_learn_presenter_v1') : null;
+
+  function broadcastCurrentState() {
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const activeIdx = Math.max(0, slides.findIndex((s) => s.classList.contains('active')));
+    const cur = slides[activeIdx];
+    const next = slides[activeIdx + 1];
+    const timerBtnText = document.getElementById('deckTimerBtn')?.textContent || '15:00';
+    const match = timerBtnText.match(/(\d{2}:\d{2})/);
+    const payload = {
+      docTitle: document.querySelector('.deck-doc-title')?.textContent?.trim() || document.title,
+      index: activeIdx,
+      total: slides.length || 20,
+      eyebrow: cur?.querySelector('.slide-eyebrow')?.textContent?.trim() || '',
+      title: cur?.querySelector('.action-title')?.textContent?.trim() || '',
+      sub: cur?.getAttribute('data-note-conclusion')?.trim() || '',
+      nextEyebrow: next?.querySelector('.slide-eyebrow')?.textContent?.trim() || '',
+      nextTitle: next?.querySelector('.action-title')?.textContent?.trim() || '',
+      timerText: match ? match[1] : '15:00',
+      note1: document.getElementById('noteConclusion')?.textContent?.trim() || '—',
+      note2: document.getElementById('noteDetail')?.textContent?.trim() || '—',
+      note3: document.getElementById('noteTransition')?.textContent?.trim() || '—'
+    };
+    if (ch) ch.postMessage({ type: 'STATE', payload });
+    try {
+      localStorage.setItem('ai_learn_presenter_state', JSON.stringify(payload));
+    } catch (e) {}
+  }
+
+  function openPresenterWindow() {
+    window.open('../presenter.html', 'aiLearnPresenterView', 'width=1120,height=720,resizable=yes,scrollbars=yes');
+    setTimeout(broadcastCurrentState, 350);
+  }
+
+  function syncFullscreenUI() {
+    const isFs = Boolean(document.fullscreenElement);
+    document.body.classList.toggle('is-fullscreen', isFs);
+    const notesPanel = document.getElementById('presenterNotesPanel');
+    if (!isFs) {
+      notesPanel?.classList.remove('fs-peek');
+    }
+    const fsBtn = document.getElementById('fullscreenBtn');
+    if (fsBtn) {
+      fsBtn.textContent = isFs ? '✕ 退出全螢幕' : '⛶ 全螢幕';
+    }
+  }
+
+  document.addEventListener('fullscreenchange', syncFullscreenUI);
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const toolbarRight = document.querySelector('.deck-toolbar-right');
+    let pvBtn = document.getElementById('presenterViewBtn');
+    if (!pvBtn && toolbarRight) {
+      pvBtn = document.createElement('button');
+      pvBtn.id = 'presenterViewBtn';
+      pvBtn.type = 'button';
+      pvBtn.className = 'deck-btn';
+      pvBtn.title = '開啟雙螢幕 PowerPoint 演講者視圖 (P)';
+      pvBtn.textContent = '🖥️ 演講者';
+      const fsBtn = document.getElementById('fullscreenBtn');
+      toolbarRight.insertBefore(pvBtn, fsBtn || null);
+    }
+    pvBtn?.addEventListener('click', openPresenterWindow);
+
+    document.getElementById('toggleNotesBtn')?.addEventListener('click', () => {
+      if (document.fullscreenElement) {
+        const notesPanel = document.getElementById('presenterNotesPanel');
+        notesPanel?.classList.toggle('fs-peek');
+      }
+    });
+
+    const stage = document.querySelector('.slide-stage');
+    const timerBtn = document.getElementById('deckTimerBtn');
+    const counter = document.getElementById('slideCounter');
+    const obs = new MutationObserver(() => setTimeout(broadcastCurrentState, 0));
+    if (stage) obs.observe(stage, { attributes: true, subtree: true, attributeFilter: ['class'] });
+    if (timerBtn) obs.observe(timerBtn, { childList: true, characterData: true, subtree: true });
+    if (counter) obs.observe(counter, { childList: true, characterData: true, subtree: true });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.target && ['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return;
+      if (e.key === 'p' || e.key === 'P') {
+        e.preventDefault();
+        openPresenterWindow();
+      }
+    });
+
+    function handleCmd(cmd) {
+      if (cmd === 'next') document.getElementById('nextSlideBtn')?.click();
+      else if (cmd === 'prev') document.getElementById('prevSlideBtn')?.click();
+      else if (cmd === 'toggleTimer') document.getElementById('deckTimerBtn')?.click();
+      else if (cmd === 'resetTimer') document.getElementById('deckTimerResetBtn')?.click();
+      else if (cmd === 'ping') broadcastCurrentState();
+    }
+
+    if (ch) {
+      ch.onmessage = (ev) => {
+        if (ev.data?.type === 'CMD') handleCmd(ev.data.cmd);
+      };
+    }
+    window.addEventListener('storage', (ev) => {
+      if (ev.key === 'ai_learn_presenter_cmd' && ev.newValue) {
+        try { handleCmd(JSON.parse(ev.newValue).cmd); } catch (e) {}
+      }
+    });
+
+    setTimeout(broadcastCurrentState, 150);
   });
 })();

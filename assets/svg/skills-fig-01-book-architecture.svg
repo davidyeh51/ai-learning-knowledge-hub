@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="46" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.4">FIG 01 · FULL BOOK ARCHITECTURE（第 1–7 章全書脈絡重繪）</text>
+  <text x="48" y="78" font-size="24" font-weight="800" fill="#051C2C">《圖解 Agent Skills》7 章構成「原理封裝 → 動手自建 → 多端常駐自動化 → 體系進化」四階藍圖</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top Stage 1: Ch 1-2 -->
+  <rect x="48" y="114" width="420" height="162" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="2"/>
+  <rect x="48" y="114" width="420" height="32" rx="10" fill="#0284C7"/>
+  <text x="64" y="135" font-size="13.5" font-weight="800" fill="#FFFFFF">第一階｜底層原理與結構標準（第 1–2 章）</text>
+  <text x="64" y="168" font-size="13.5" font-weight="700" fill="#051C2C">Ch 1 起源：Claude Code 痛點催生「能力封裝」範式轉移</text>
+  <text x="64" y="190" font-size="12.5" fill="#334155">• 打破每次全量加載工具參數、重複造輪子的 Token 浪費困境</text>
+  <text x="64" y="218" font-size="13.5" font-weight="700" fill="#051C2C">Ch 2 核心：SKILL.md ＋ 漸進式披露三級加載</text>
+  <text x="64" y="240" font-size="12.5" fill="#334155">• 對照 Prompt「說什麼」／Skill「怎麼做」／MCP「怎麼連」</text>
+  <text x="64" y="262" font-size="12.5" fill="#0284C7" font-weight="700">• 級別 1 元數據常駐 → 級別 2 觸發指令 → 級別 3 按需資源腳本</text>
+
+  <!-- Arrow 1->2 -->
+  <polygon points="474,191 486,191 486,184 498,195 486,206 486,199 474,199" fill="#051C2C"/>
+
+  <!-- Top Stage 2: Ch 3-4 -->
+  <rect x="504" y="114" width="408" height="162" rx="12" fill="#F8FAFC" stroke="#051C2C" stroke-width="2"/>
+  <rect x="504" y="114" width="408" height="32" rx="10" fill="#051C2C"/>
+  <text x="520" y="135" font-size="13.5" font-weight="800" fill="#FFFFFF">第二階｜開箱調用與自主開發進階（第 3–4 章）</text>
+  <text x="520" y="168" font-size="13.5" font-weight="700" fill="#051C2C">Ch 3 上手：OpenCode 環境 ＋ 五大必裝開源技能</text>
+  <text x="520" y="190" font-size="12.5" fill="#334155">• find-skills、skill-creator、docx/xlsx/pptx/pdf、frontend、remotion</text>
+  <text x="520" y="218" font-size="13.5" font-weight="700" fill="#051C2C">Ch 4 自建：6 項可維護鐵則 × TRAE 內容產線實戰</text>
+  <text x="520" y="240" font-size="12.5" fill="#334155">• 正文 ≤500 行、禁嵌套引用、第三人稱精準觸發、腳本內錯誤自癒</text>
+  <text x="520" y="262" font-size="12.5" fill="#0284C7" font-weight="700">• 打造「選題→大綱→初稿→審核→發佈」五技能聯動流水線</text>
+
+  <!-- Down Arrow -->
+  <polygon points="704,280 712,280 712,292 719,292 708,304 697,292 704,292" fill="#0D9488"/>
+  <polygon points="254,280 262,280 262,292 269,292 258,304 247,292 254,292" fill="#D97706"/>
+
+  <!-- Bottom Stage 3: Ch 5-6 -->
+  <rect x="48" y="308" width="528" height="172" rx="12" fill="#ECFDF5" stroke="#0D9488" stroke-width="2"/>
+  <rect x="48" y="308" width="528" height="32" rx="10" fill="#0D9488"/>
+  <text x="64" y="329" font-size="13.5" font-weight="800" fill="#FFFFFF">第三階｜零代碼平臺與 7×24 全自動 Agent 協同（第 5–6 章）</text>
+  <text x="64" y="362" font-size="13.5" font-weight="700" fill="#051C2C">Ch 5 扣子 (Coze) 低門檻實踐：一句話建技能 ＋ 技能商店複用</text>
+  <text x="64" y="384" font-size="12.5" fill="#334155">• 四大落地：小學文言文助手、週報/季報轉PPT、兒童有聲繪本、長期目標規劃</text>
+  <text x="64" y="412" font-size="13.5" font-weight="700" fill="#051C2C">Ch 6 OpenClaw 自託管助理：記憶＋定時＋飛書多 Agent 團隊</text>
+  <text x="64" y="434" font-size="12.5" fill="#334155">• 6 大工作區配置檔（AGENTS/SOUL/HEARTBEAT 等）＋ Cron/Heartbeat 雙調度</text>
+  <text x="64" y="458" font-size="12.5" fill="#0F766E" font-weight="700">• 基於飛書 5 機器人實現「主管＋PM＋設計＋開發＋運營」多 Agent 分工協作</text>
+
+  <!-- Stage 4: Ch 7 -->
+  <rect x="596" y="308" width="316" height="172" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <rect x="596" y="308" width="316" height="32" rx="10" fill="#D97706"/>
+  <text x="612" y="329" font-size="13.5" font-weight="800" fill="#FFFFFF">第四階｜風險邊界與個人能力體系（第 7 章）</text>
+  <text x="612" y="362" font-size="13.5" font-weight="700" fill="#78350F">三大紅線認知：</text>
+  <text x="612" y="384" font-size="12.5" fill="#334155">1. 受限底層模型上限，無法取代主觀決斷</text>
+  <text x="612" y="406" font-size="12.5" fill="#334155">2. 錯誤組合導致鏈條中斷或資料錯亂</text>
+  <text x="612" y="428" font-size="12.5" fill="#334155">3. SKILL.md 與傳參必須脫敏並管控權限</text>
+  <text x="612" y="458" font-size="12.5" font-weight="700" fill="#B45309">賦能閉環：精準篩選→深度用→迭代→沉澱</text>
+
+  <!-- Footer ribbon -->
+  <rect x="48" y="492" width="864" height="32" rx="6" fill="#051C2C"/>
+  <text x="480" y="513" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FDE68A">全書核心主張：AI 時代的分水嶺不在會幾個工具，而在能否將零散提示詞沉澱為「可複用、可組合、常駐運行」的能力體系</text>
+</svg>

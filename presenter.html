@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>演講者模式 Presenter View｜AI 學習知識庫</title>
+  <link rel="stylesheet" href="assets/css/portal.css" />
+  <style>
+    body {
+      margin: 0;
+      background: #070b14;
+      color: #e2e8f0;
+      font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans TC", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .pv-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 20px;
+      background: #0d1526;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      flex-wrap: wrap;
+    }
+    .pv-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .pv-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .pv-btn {
+      background: #17233c;
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 8px;
+      padding: 7px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .pv-btn:hover { background: #1e3154; border-color: #d4a853; }
+    .pv-btn--gold {
+      background: rgba(212, 168, 83, 0.18);
+      border-color: rgba(212, 168, 83, 0.55);
+      color: #f6d58e;
+    }
+    .pv-timer {
+      font-variant-numeric: tabular-nums;
+      font-size: 20px;
+      font-weight: 800;
+      color: #f6d58e;
+      padding: 4px 12px;
+      border-radius: 8px;
+      background: rgba(212, 168, 83, 0.12);
+      border: 1px solid rgba(212, 168, 83, 0.35);
+    }
+    .pv-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 16px;
+      padding: 16px 20px;
+      max-width: 1480px;
+      width: 100%;
+      margin: 0 auto;
+      box-sizing: border-box;
+    }
+    .pv-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .pv-card {
+      background: #0e1628;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .pv-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #94a3b8;
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .pv-current-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.4;
+      margin: 4px 0 8px;
+    }
+    .pv-current-sub {
+      font-size: 13px;
+      color: #94a3b8;
+      line-height: 1.6;
+    }
+    .pv-next-box {
+      background: #0a101e;
+      border: 1px dashed rgba(255, 255, 255, 0.16);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .pv-next-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #cbd5e1;
+      margin-top: 4px;
+    }
+    .pv-notes {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .pv-note-block {
+      background: #0a1120;
+      border-left: 3px solid #d4a853;
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .pv-note-block h4 {
+      margin: 0 0 6px;
+      font-size: 13px;
+      color: #f6d58e;
+    }
+    .pv-note-block p {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #f1f5f9;
+    }
+    .pv-status {
+      font-size: 12px;
+      color: #34d399;
+    }
+    @media (max-width: 900px) {
+      .pv-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="pv-header">
+    <div class="pv-brand">
+      <span class="pill pill-gold">PowerPoint 演講者視窗</span>
+      <span id="pvDocTitle">等待簡報主視窗連線...</span>
+      <span id="pvCounter" class="pill pill-blue">-- / --</span>
+    </div>
+    <div class="pv-controls">
+      <span id="pvTimer" class="pv-timer">15:00</span>
+      <button id="pvTimerBtn" class="pv-btn pv-btn--gold" type="button">▶ 開始/暫停</button>
+      <button id="pvResetBtn" class="pv-btn" type="button">↺ 重設 15m</button>
+      <button id="pvPrevBtn" class="pv-btn" type="button">← 上一頁</button>
+      <button id="pvNextBtn" class="pv-btn pv-btn--gold" type="button">下一頁 →</button>
+    </div>
+  </header>
+
+  <main class="pv-grid">
+    <section class="pv-col">
+      <div class="pv-card">
+        <div class="pv-label">
+          <span>目前投影頁面（觀眾畫面）</span>
+          <span id="pvStatus" class="pv-status">● 已準備同步</span>
+        </div>
+        <div id="pvEyebrow" style="font-size:12px;color:#d4a853;font-weight:700;">—</div>
+        <div id="pvCurrentTitle" class="pv-current-title">請在主簡報視窗切換頁面或開啟全螢幕投影</div>
+        <div id="pvCurrentSub" class="pv-current-sub">雙視窗透過瀏覽器同源頻道即時雙向同步：可在主螢幕按「全螢幕」投影給觀眾，本視窗留在筆電螢幕看講稿與下一頁預告。</div>
+      </div>
+
+      <div class="pv-card">
+        <div class="pv-label"><span>下一頁預告 (Next Slide Preview)</span></div>
+        <div class="pv-next-box">
+          <div id="pvNextEyebrow" style="font-size:11px;color:#60a5fa;font-weight:700;">NEXT</div>
+          <div id="pvNextTitle" class="pv-next-title">—</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pv-card pv-notes">
+      <div class="pv-label"><span>演講者三段式逐字講稿（僅演講者可見）</span><span>建議每頁 45 秒</span></div>
+      <div class="pv-note-block">
+        <h4>① 觀點拋出</h4>
+        <p id="pvNote1">—</p>
+      </div>
+      <div class="pv-note-block" style="border-left-color:#38bdf8;">
+        <h4>② 證據支撐</h4>
+        <p id="pvNote2">—</p>
+      </div>
+      <div class="pv-note-block" style="border-left-color:#34d399;">
+        <h4>③ 轉折過渡</h4>
+        <p id="pvNote3">—</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const ch = ('BroadcastChannel' in window) ? new BroadcastChannel('ai_learn_presenter_v1') : null;
+    function sendCmd(cmd) {
+      if (ch) ch.postMessage({ type: 'CMD', cmd });
+      try {
+        localStorage.setItem('ai_learn_presenter_cmd', JSON.stringify({ cmd, ts: Date.now() }));
+      } catch (e) {}
+    }
+    function applyState(s) {
+      if (!s) return;
+      document.getElementById('pvDocTitle').textContent = s.docTitle || '簡報同步中';
+      document.getElementById('pvCounter').textContent = `第 ${s.index + 1} / ${s.total} 頁`;
+      document.getElementById('pvEyebrow').textContent = s.eyebrow || '';
+      document.getElementById('pvCurrentTitle').textContent = s.title || '';
+      document.getElementById('pvCurrentSub').textContent = s.sub || '';
+      document.getElementById('pvNextEyebrow').textContent = s.nextEyebrow || '已到最後一頁';
+      document.getElementById('pvNextTitle').textContent = s.nextTitle || '簡報結束｜感謝聆聽';
+      document.getElementById('pvTimer').textContent = s.timerText || '15:00';
+      document.getElementById('pvNote1').textContent = s.note1 || '—';
+      document.getElementById('pvNote2').textContent = s.note2 || '—';
+      document.getElementById('pvNote3').textContent = s.note3 || '—';
+    }
+    if (ch) {
+      ch.onmessage = (ev) => {
+        if (ev.data?.type === 'STATE') applyState(ev.data.payload);
+      };
+    }
+    window.addEventListener('storage', (ev) => {
+      if (ev.key === 'ai_learn_presenter_state' && ev.newValue) {
+        try { applyState(JSON.parse(ev.newValue)); } catch (e) {}
+      }
+    });
+    try {
+      const cached = localStorage.getItem('ai_learn_presenter_state');
+      if (cached) applyState(JSON.parse(cached));
+    } catch (e) {}
+    sendCmd('ping');
+
+    document.getElementById('pvPrevBtn').addEventListener('click', () => sendCmd('prev'));
+    document.getElementById('pvNextBtn').addEventListener('click', () => sendCmd('next'));
+    document.getElementById('pvTimerBtn').addEventListener('click', () => sendCmd('toggleTimer'));
+    document.getElementById('pvResetBtn').addEventListener('click', () => sendCmd('resetTimer'));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); sendCmd('next'); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); sendCmd('prev'); }
+    });
+  </script>
+</body>
+</html>

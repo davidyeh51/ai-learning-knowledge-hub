@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="46" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.4">FIG 03 · PROMPT vs SKILL vs MCP（第 2.1.2 節 圖 2-4～2-6 &amp; 表 2-1 重繪）</text>
+  <text x="48" y="78" font-size="24" font-weight="800" fill="#051C2C">別搞混三者邊界！Prompt 是「口頭指令」、Skill 是「操作裝備」、MCP 是「標準插座」</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- 3 Pillars -->
+  <!-- Pillar 1: Prompt -->
+  <rect x="48" y="116" width="272" height="270" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <rect x="48" y="116" width="272" height="40" rx="10" fill="#D97706"/>
+  <text x="184" y="142" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF">1. 提示詞 (Prompt)</text>
+  <text x="184" y="180" text-anchor="middle" font-size="15" font-weight="800" fill="#92400E">💬 核心類比：口頭指令</text>
+  <text x="68" y="210" font-size="13" font-weight="700" fill="#051C2C">解決問題：「說什麼」(What)</text>
+  <text x="68" y="236" font-size="12.5" fill="#334155">• 聲明式引導：告訴模型任務目標、</text>
+  <text x="68" y="256" font-size="12.5" fill="#334155">  角色人設、約束條件與輸出格式。</text>
+  <text x="68" y="284" font-size="12.5" fill="#334155">• 局限性：偏向單次臨時對話，每次</text>
+  <text x="68" y="304" font-size="12.5" fill="#334155">  換新視窗要重貼規則、不帶執行器。</text>
+  <rect x="68" y="324" width="232" height="44" rx="6" fill="#FFFFFF" stroke="#FCD34D"/>
+  <text x="184" y="344" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400E">實例：「國慶赴北京旅遊 3 天，</text>
+  <text x="184" y="360" text-anchor="middle" font-size="11.5" fill="#78350F">喜歡戶外、預算 2000 元請規劃」</text>
+
+  <!-- Pillar 2: Skill (Center Star) -->
+  <rect x="344" y="110" width="272" height="282" rx="12" fill="#051C2C" stroke="#0284C7" stroke-width="2.5"/>
+  <rect x="344" y="110" width="272" height="42" rx="10" fill="#0284C7"/>
+  <text x="480" y="137" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF">★ 2. 技能 (Agent Skill)</text>
+  <text x="480" y="176" text-anchor="middle" font-size="15" font-weight="800" fill="#FBBF24">🧰 核心類比：工具裝備＋手冊</text>
+  <text x="364" y="206" font-size="13" font-weight="700" fill="#FFFFFF">解決問題：「怎麼做」(How)</text>
+  <text x="364" y="232" font-size="12.5" fill="#CBD5E1">• 結構化封裝：領域知識＋腳本規則＋</text>
+  <text x="364" y="252" font-size="12.5" fill="#CBD5E1">  多步驟流程打包成目錄級能力單元。</text>
+  <text x="364" y="280" font-size="12.5" fill="#CBD5E1">• 獨特優勢：漸進式三級加載省 Token、</text>
+  <text x="364" y="300" font-size="12.5" fill="#CBD5E1">  跨平臺複用、可組合形成生產流水線。</text>
+  <rect x="364" y="324" width="232" height="48" rx="6" fill="#0F2942" stroke="#38BDF8"/>
+  <text x="480" y="344" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7DD3FC">載體：SKILL.md ＋ scripts/ ＋ references/</text>
+  <text x="480" y="362" text-anchor="middle" font-size="11.5" fill="#E2E8F0">一次開發 → 次次穩定調用執行</text>
+
+  <!-- Pillar 3: MCP -->
+  <rect x="640" y="116" width="272" height="270" rx="12" fill="#ECFDF5" stroke="#0D9488" stroke-width="2"/>
+  <rect x="640" y="116" width="272" height="40" rx="10" fill="#0D9488"/>
+  <text x="776" y="142" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF">3. 上下文協議 (MCP)</text>
+  <text x="776" y="180" text-anchor="middle" font-size="15" font-weight="800" fill="#0F766E">🔌 核心類比：標準電源插座</text>
+  <text x="660" y="210" font-size="13" font-weight="700" fill="#051C2C">解決問題：「怎麼連」(Connect)</text>
+  <text x="660" y="236" font-size="12.5" fill="#334155">• 統一通信標準：讓任意模型以一致</text>
+  <text x="660" y="256" font-size="12.5" fill="#334155">  接口安全存取本地檔、資料庫、API。</text>
+  <text x="660" y="284" font-size="12.5" fill="#334155">• 生態定位：無論手機、吹風機或冰箱，</text>
+  <text x="660" y="304" font-size="12.5" fill="#334155">  只要符合插座規則即可直接通電調用。</text>
+  <rect x="660" y="324" width="232" height="44" rx="6" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="776" y="344" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F766E">實例：對接 GitHub / 飛書日曆 / 數據庫</text>
+  <text x="776" y="360" text-anchor="middle" font-size="11.5" fill="#334155">無需替每家工具重寫適配膠水代碼</text>
+
+  <!-- Synergy Loop Banner -->
+  <rect x="48" y="408" width="864" height="106" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="70" y="436" font-size="14" font-weight="800" fill="#051C2C">🔄 三者如何協同構成完整 Agent 執行閉環？</text>
+  <rect x="70" y="452" width="230" height="42" rx="8" fill="#FEF3C7" stroke="#F59E0B"/>
+  <text x="185" y="478" text-anchor="middle" font-size="12.5" font-weight="700" fill="#92400E">1. Prompt 接收人類意圖「要什麼」</text>
+  <polygon points="306,471 324,471 324,466 336,473 324,480 324,475 306,475" fill="#051C2C"/>
+  <rect x="342" y="452" width="256" height="42" rx="8" fill="#E0F2FE" stroke="#0284C7"/>
+  <text x="470" y="478" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0369A1">2. Skill 喚醒 SOP 與經驗「怎麼辦」</text>
+  <polygon points="604,471 622,471 622,466 634,473 622,480 622,475 604,475" fill="#051C2C"/>
+  <rect x="640" y="452" width="252" height="42" rx="8" fill="#D1FAE5" stroke="#0D9488"/>
+  <text x="766" y="478" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065F46">3. MCP 插座安全讀寫真實系統交付</text>
+</svg>

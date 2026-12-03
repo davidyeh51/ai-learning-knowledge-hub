@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="46" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.4">FIG 02 · WHY SKILLS EMERGED（第 1–2 章 圖 2-1～2-3 重繪）</text>
+  <text x="48" y="78" font-size="24" font-weight="800" fill="#051C2C">為何有 Agent 還要 Skill？解決「工具無法複用、上下文塞爆、經驗難傳承」三大困境</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Col 1: Traditional Agent -->
+  <rect x="48" y="116" width="268" height="360" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+  <rect x="48" y="116" width="268" height="36" rx="10" fill="#475569"/>
+  <text x="182" y="139" text-anchor="middle" font-size="14" font-weight="800" fill="#FFFFFF">階段 1｜原生 Agent 錦囊包</text>
+  <text x="66" y="176" font-size="13" font-weight="700" fill="#051C2C">「天才實習生」四件裝備（圖 2-1）：</text>
+  <rect x="66" y="190" width="232" height="44" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="78" y="210" font-size="12.5" font-weight="700" fill="#051C2C">① Planning 規劃拆解</text>
+  <text x="78" y="226" font-size="11.5" fill="#475569">將大目標切分成先查景點再訂房</text>
+  <rect x="66" y="242" width="232" height="44" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="78" y="262" font-size="12.5" font-weight="700" fill="#051C2C">② Memory 長短期記憶</text>
+  <text x="78" y="278" font-size="11.5" fill="#475569">對話窗＋向量庫筆記本記住偏好</text>
+  <rect x="66" y="294" width="232" height="44" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="78" y="314" font-size="12.5" font-weight="700" fill="#051C2C">③ Tool Use 工具調用</text>
+  <text x="78" y="330" font-size="11.5" fill="#475569">從「只說不做」進化到呼叫外部 API</text>
+  <rect x="66" y="346" width="232" height="44" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="78" y="366" font-size="12.5" font-weight="700" fill="#051C2C">④ ReAct 行動與反思</text>
+  <text x="78" y="382" font-size="11.5" fill="#475569">依據執行結果自我核對、動態重排</text>
+  <text x="182" y="426" text-anchor="middle" font-size="12" fill="#475569">僅停留在單次工具調用，缺乏標準封裝</text>
+
+  <!-- Arrow 1 -->
+  <polygon points="322,290 338,290 338,283 352,294 338,305 338,298 322,298" fill="#DC2626"/>
+
+  <!-- Col 2: Agent's 3 Pain Points -->
+  <rect x="356" y="116" width="252" height="360" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <rect x="356" y="116" width="252" height="36" rx="10" fill="#DC2626"/>
+  <text x="482" y="139" text-anchor="middle" font-size="14" font-weight="800" fill="#FFFFFF">階段 2｜遭遇三大困境（圖 2-2）</text>
+  <rect x="372" y="170" width="220" height="86" rx="8" fill="#FFFFFF" stroke="#FCA5A5"/>
+  <text x="384" y="194" font-size="13" font-weight="800" fill="#991B1B">痛點 1｜重複造輪子</text>
+  <text x="384" y="216" font-size="12" fill="#450A0A">旅遊/農業/外賣都要查天氣，</text>
+  <text x="384" y="236" font-size="12" fill="#450A0A">卻因返回格式強耦合各寫一套！</text>
+  <rect x="372" y="268" width="220" height="90" rx="8" fill="#FFFFFF" stroke="#FCA5A5"/>
+  <text x="384" y="292" font-size="13" font-weight="800" fill="#991B1B">痛點 2｜上下文全量擠爆</text>
+  <text x="384" y="314" font-size="12" fill="#450A0A">未用的工具參數結構每輪全塞</text>
+  <text x="384" y="334" font-size="12" fill="#450A0A">進對話窗→浪費 Token＋誘發幻覺</text>
+  <rect x="372" y="370" width="220" height="86" rx="8" fill="#FFFFFF" stroke="#FCA5A5"/>
+  <text x="384" y="394" font-size="13" font-weight="800" fill="#991B1B">痛點 3｜調優經驗難傳承</text>
+  <text x="384" y="416" font-size="12" fill="#450A0A">踩坑積累的工具搭配與手冊，</text>
+  <text x="384" y="436" font-size="12" fill="#450A0A">散落腦中或一次性對話無法沉澱</text>
+
+  <!-- Arrow 2 -->
+  <polygon points="614,290 630,290 630,283 644,294 630,305 630,298 614,298" fill="#0284C7"/>
+
+  <!-- Col 3: Skill Breakthrough -->
+  <rect x="648" y="116" width="264" height="360" rx="12" fill="#051C2C" stroke="#0284C7" stroke-width="2.5"/>
+  <rect x="648" y="116" width="264" height="36" rx="10" fill="#0284C7"/>
+  <text x="780" y="139" text-anchor="middle" font-size="14" font-weight="800" fill="#FFFFFF">階段 3｜Skill 破局升級（圖 2-3）</text>
+  <text x="668" y="178" font-size="13.5" font-weight="800" fill="#FBBF24">領域知識 ＋ 工具 ＋ 流程 = 能力單元</text>
+  <rect x="666" y="196" width="228" height="72" rx="8" fill="#0F2942" stroke="#38BDF8"/>
+  <text x="680" y="220" font-size="13" font-weight="700" fill="#FFFFFF">🪪 職業技能證書＋經驗手冊</text>
+  <text x="680" y="242" font-size="12" fill="#CBD5E1">把業界最佳實踐封進 SKILL.md</text>
+  <text x="680" y="258" font-size="11.5" fill="#7DD3FC">讓 AI 從「聊天百科」變「數字員工」</text>
+  <rect x="666" y="282" width="228" height="72" rx="8" fill="#0F2942" stroke="#38BDF8"/>
+  <text x="680" y="306" font-size="13" font-weight="700" fill="#FFFFFF">🧩 積木式單一接口封裝</text>
+  <text x="680" y="328" font-size="12" fill="#CBD5E1">對外單一觸發、對內封裝多腳本</text>
+  <text x="680" y="344" font-size="11.5" fill="#7DD3FC">非技術人員也能搭積木跨平臺遷移</text>
+  <rect x="666" y="368" width="228" height="82" rx="8" fill="#0D9488"/>
+  <text x="780" y="394" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">Claude Code 關鍵突破</text>
+  <text x="780" y="416" text-anchor="middle" font-size="12" fill="#ECFDF5">漸進式披露（Progressive Disclosure）</text>
+  <text x="780" y="436" text-anchor="middle" font-size="12" fill="#ECFDF5">不暴露全量，只在需要時按需加載</text>
+
+  <text x="480" y="514" text-anchor="middle" font-size="13" font-weight="700" fill="#475569">範式躍遷：Prompt「一次性問答」 → Tool Calling「調個工具」 → Agent Skills「標準化、可複用業務能力包」</text>
+</svg>

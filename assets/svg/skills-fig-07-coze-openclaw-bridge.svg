@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="46" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.4">FIG 07 · COZE ZERO-CODE PLATFORM &amp; OPENCLAW ENGINE（第 5–6 章 圖 6-1～6-2 重繪）</text>
+  <text x="48" y="78" font-size="24" font-weight="800" fill="#051C2C">低門檻「扣子（Coze）」一句話生技能 ＋ 7×24 自託管「OpenClaw」記憶與排程大腦</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Half: Coze Low-Code -->
+  <rect x="48" y="114" width="414" height="400" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="2"/>
+  <rect x="48" y="114" width="414" height="36" rx="10" fill="#0284C7"/>
+  <text x="255" y="137" text-anchor="middle" font-size="14.5" font-weight="800" fill="#FFFFFF">左翼｜第 5 章 扣子（Coze）零代碼技能工廠</text>
+
+  <rect x="68" y="166" width="374" height="86" rx="8" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="82" y="190" font-size="13" font-weight="800" fill="#0369A1">💬 官方一句話提示詞構造</text>
+  <text x="82" y="212" font-size="12" fill="#334155">我想創建一個【功能名稱】的 Skill，用於【解決什麼問題】，</text>
+  <text x="82" y="232" font-size="12" fill="#334155">當用戶【觸發場景】時使用，輸出【期望格式和內容】</text>
+
+  <rect x="68" y="264" width="374" height="86" rx="8" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="82" y="288" font-size="13" font-weight="800" fill="#0369A1">🔄 外部包一鍵上傳洗標適配（.zip / .skill）</text>
+  <text x="82" y="310" font-size="12" fill="#334155">自動清除 .git / __MACOSX / requirements.txt 等非標檔</text>
+  <text x="82" y="330" font-size="12" fill="#0D9488" font-weight="700">校驗 SKILL.md 後部署 → 亦可一鍵上架扣子技能商店變現</text>
+
+  <rect x="68" y="362" width="374" height="134" rx="8" fill="#051C2C"/>
+  <text x="82" y="388" font-size="13" font-weight="800" fill="#FBBF24">🚀 第 5.3–5.6 節四大生活與辦公實操</text>
+  <text x="82" y="412" font-size="12" fill="#E2E8F0">1. 學習：小學文言文一站式「學・練・備」輸出可下載文檔</text>
+  <text x="82" y="434" font-size="12" fill="#E2E8F0">2. 辦公：單一週報升級 5 類彙報模板＋一鍵轉 PPT / 網頁</text>
+  <text x="82" y="456" font-size="12" fill="#E2E8F0">3. 創作：對話式兒童睡前有聲繪本與連貫視覺繪製</text>
+  <text x="82" y="478" font-size="12" fill="#E2E8F0">4. 目標：長期目標管理模板搭配技能持續跟進執行</text>
+
+  <!-- Right Half: OpenClaw Workspace & Heartbeat -->
+  <rect x="484" y="114" width="428" height="400" rx="12" fill="#ECFDF5" stroke="#0D9488" stroke-width="2"/>
+  <rect x="484" y="114" width="428" height="36" rx="10" fill="#0D9488"/>
+  <text x="698" y="137" text-anchor="middle" font-size="14.5" font-weight="800" fill="#FFFFFF">右翼｜第 6 章 OpenClaw 7×24 自託管記憶核心</text>
+
+  <rect x="504" y="166" width="388" height="186" rx="8" fill="#FFFFFF" stroke="#A7F3D0"/>
+  <text x="518" y="190" font-size="13" font-weight="800" fill="#065F46">🗂️ ~/.openclaw/workspace 核心六檔＋記憶目錄（圖 6-2）</text>
+  <text x="518" y="214" font-size="12" fill="#334155">• <tspan font-weight="700" fill="#051C2C">openclaw.json</tspan>：模型、加載策略與通道總控核心</text>
+  <text x="518" y="236" font-size="12" fill="#334155">• <tspan font-weight="700" fill="#051C2C">MEMORY.md / memory/</tspan>：長期記憶精華＋每日記憶留存</text>
+  <text x="518" y="258" font-size="12" fill="#334155">• <tspan font-weight="700" fill="#0284C7">AGENTS.md &amp; SOUL.md</tspan>：操作規範與內在性格語氣</text>
+  <text x="518" y="280" font-size="12" fill="#334155">• <tspan font-weight="700" fill="#0284C7">USER.md &amp; IDENTITY.md</tspan>：用戶偏好與 Agent 對外名片</text>
+  <text x="518" y="302" font-size="12" fill="#334155">• <tspan font-weight="700" fill="#0284C7">TOOLS.md &amp; HEARTBEAT.md</tspan>：本地工具指南＋週期檢查清單</text>
+  <text x="518" y="330" font-size="11.5" font-weight="700" fill="#0D9488">註：支援飛書／Discord／WhatsApp／Telegram 統一網關路由</text>
+
+  <rect x="504" y="366" width="186" height="130" rx="8" fill="#051C2C"/>
+  <text x="597" y="392" text-anchor="middle" font-size="13" font-weight="800" fill="#38BDF8">⏰ Cron 定時任務</text>
+  <text x="516" y="416" font-size="11.5" fill="#E2E8F0">• 精確時刻執行</text>
+  <text x="516" y="436" font-size="11.5" fill="#E2E8F0">• 與主會話完全隔離</text>
+  <text x="516" y="456" font-size="11.5" fill="#E2E8F0">• 例：每天 09:00 準時</text>
+  <text x="516" y="476" font-size="11.5" fill="#7DD3FC">  推送官網異動／行業早報</text>
+
+  <rect x="704" y="366" width="188" height="130" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <text x="798" y="392" text-anchor="middle" font-size="13" font-weight="800" fill="#B45309">💓 Heartbeat 心跳</text>
+  <text x="716" y="416" font-size="11.5" fill="#334155">• 預設每 30 分鐘甦醒</text>
+  <text x="716" y="436" font-size="11.5" fill="#334155">• 讀 HEARTBEAT.md＋主對話</text>
+  <text x="716" y="456" font-size="11.5" fill="#334155">• 帶著完整上下文巡檢</text>
+  <text x="716" y="476" font-size="11.5" font-weight="700" fill="#92400E">  信箱／日曆有急事才打擾</text>
+</svg>

@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>《圖解Agent Skills：從零構建AI技能庫與多場景實戰》15 分鐘麥肯錫導讀簡報｜AI 學習知識庫</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/portal.css">
+  <link rel="stylesheet" href="../assets/css/deck.css">
+</head>
+<body class="deck-page">
+
+  <!-- ==================== 20 頁麥肯錫 15 分鐘簡報（免金鑰直接開啟） ==================== -->
+  <div id="protectedAppRoot" style="display:flex;flex-direction:column;min-height:100vh;">
+
+    <header class="deck-toolbar">
+      <div class="deck-toolbar-left">
+        <a href="../index.html" class="deck-back-link">← 返回 AI 學習知識庫</a>
+        <span class="deck-doc-title">AI-05｜《圖解Agent Skills：從零構建AI技能庫與多場景實戰》15 分鐘麥肯錫導讀</span>
+        <span id="slideCounter" class="pill pill-gold">第 1 / 20 頁</span>
+      </div>
+      <div class="deck-toolbar-right">
+        <button id="deckTimerBtn" type="button" class="timer-badge" title="點擊開始／暫停 15 分鐘簡報計時（每頁約 45 秒）">▶ 15分簡報 15:00</button>
+        <button id="deckTimerResetBtn" type="button" class="deck-btn" title="重設計時器">↺</button>
+        <button id="openDeckSearchBtn" type="button" class="deck-btn" title="簡報內關鍵字搜尋（快捷鍵 /）">🔍 搜尋 (/)</button>
+        <button id="openOverviewBtn" type="button" class="deck-btn" title="20 頁總覽跳頁（快捷鍵 G）">⊞ 總覽 (G)</button>
+        <button id="toggleNotesBtn" type="button" class="deck-btn deck-btn--active" title="開關三段式講稿（快捷鍵 N）">📝 講稿 (N)</button>
+        <button id="presenterViewBtn" type="button" class="deck-btn" title="開啟雙螢幕 PowerPoint 演講者視圖 (P)">🖥️ 演講者</button>
+        <button id="fullscreenBtn" type="button" class="deck-btn">⛶ 全螢幕</button>
+      </div>
+    </header>
+    <div class="progress-track"><div id="deckProgressFill" class="progress-fill" style="width:5%;"></div></div>
+
+    <main class="deck-workspace">
+      <div class="slide-stage">
+
+        <!-- ==================== SLIDE 01: COVER ==================== -->
+        <section class="slide slide--cover active"
+          data-note-conclusion="AI 時代真正的分水嶺不是會寫幾句提示詞，而是能否把重複做法沉澱為『可複用、可組合、常駐執行』的 Agent Skill 能力單元。"
+          data-note-detail="顧曉《圖解Agent Skills：從零構建AI技能庫與多場景實戰》由電子工業出版社 2026 年 4 月出版（ISBN 9787121526046，96 千字、共 7 章）。全書貫通底層原理（SKILL.md 與漸進式披露）、OpenCode／TRAE 開發實作、零代碼扣子（Coze）實踐，以及 7×24 自託管 OpenClaw 與飛書多 Agent 協同團隊。"
+          data-note-transition="先用一張麥肯錫骨架圖鳥瞰全書 7 章四個階段如何打通個人到團隊的 AI 技能系統。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 01 · EXECUTIVE COVER BRIEFING｜15 分鐘精華導讀</span>
+              <span class="archetype-tag">封面・核心主張</span>
+            </div>
+            <h1 class="action-title">《圖解Agent Skills》—— 從零構建可複用 AI 技能庫，讓 Agent 從「只會聊天」升級為 7×24「數字員工團隊」</h1>
+          </div>
+          <div class="slide-body">
+            <div class="grid-split">
+              <div class="svg-frame" style="background:#FFFFFF;">
+                <img src="../assets/svg/skills-fig-01-book-architecture.svg" alt="FIG 01 圖解Agent Skills 全書 7 章四階骨架圖">
+              </div>
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div class="card card--navy" style="border:1px solid rgba(255,255,255,0.18);">
+                  <h4>書籍基本資料</h4>
+                  <ul>
+                    <li><strong>作者</strong>：顧曉</li>
+                    <li><strong>出版</strong>：電子工業出版社（2026-04）</li>
+                    <li><strong>ISBN</strong>：9787121526046（96 千字・推薦序＋前言＋7 章）</li>
+                    <li><strong>五書拼圖定位</strong>：為 AI-01～04 補上最完整的「標準化 Skill 工程＋多端常駐平台」實戰磚塊</li>
+                  </ul>
+                </div>
+                <div class="card" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.18);color:#E2E8F0;">
+                  <h4 style="color:#FDE68A;">為什麼必須從「寫提示詞」升級到「建技能庫」？</h4>
+                  <p style="color:#E2E8F0;">DeepLearning.AI × Anthropic 課程黃金法則：<strong>「當你在不同對話裡反覆輸入同一段提示詞時，就該把它封裝成 Skill。」</strong>唯有標準化封裝，經驗才會積累複利，不隨關掉視窗而歸零。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills：從零構建AI技能庫與多場景實戰》版權頁・推薦序・目錄</span>
+            <span>P01 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 02: ARCHITECTURE ==================== -->
+        <section class="slide"
+          data-note-conclusion="全書 7 章嚴謹依循『原理規範 → 開箱實操 → 自建產線 → 零代碼/常駐運行 → 邊界進化』邏輯遞進。"
+          data-note-detail="第 1–2 章建立底層心智（為甚麼誕生 Skill、SKILL.md 與三級加載）；第 3–4 章打通從使用者（OpenCode + 五大開源必裝技能）進階到開發者（TRAE 流水線）的橋樑；第 5 章照顧零程式背景者改用扣子（Coze）；第 6 章靠 OpenClaw ＋飛書機器人落地 7×24 多 Agent 協同；第 7 章拉高至風險邊界與個人能力體系。"
+          data-note-transition="建立全域地圖後，第 1 章回到技術起源現場，看清當年 Claude Code 團隊究竟被什麼工程難題逼出了 Skill 規範。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 02 · FULL BOOK ARCHITECTURE｜全書 7 章結構骨架</span>
+              <span class="archetype-tag">版型 3：結合論法</span>
+            </div>
+            <h2 class="action-title">全書四大階段打通「懂架構（Ch1–2）→ 建產線（Ch3–4）→ 多平臺運行（Ch5–6）→ 管風險（Ch7）」閉環</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/skills-fig-01-book-architecture.svg" alt="FIG 01 全書架構重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》全書目錄與各章脈絡（L225–L7518）</span>
+            <span>P02 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 03: CH1 ORIGIN & PARADIGM SHIFT ==================== -->
+        <section class="slide"
+          data-note-conclusion="Skill 的誕生不是多此一舉，而是 Claude Code 在真實開發中突破工具調用瓶頸的範式革命：從『暴露全部工具』轉向『漸進式能力封裝』。"
+          data-note-detail="第 1 章指出早期工具調用時代每輪必須讓模型硬吞全部工具參數與約束，造成企業級應用效能不穩與 Token 浪費。Claude Code 團隊提出漸進式披露（Progressive Disclosure）：不將全部能力同時暴露給模型，只在『需要時』獲取必要信息，並封裝成對外單一接口、對內結合流程與錯誤處理的能力單元。"
+          data-note-transition="為了看透 Skill 到底如何填補原生 Agent 的不足，第 2.1 節用一張進化圖把三者關係拆得一清二楚。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 03 · CHAPTER 01｜技能起源與開發範式轉型</span>
+              <span class="archetype-tag">版型 5：因果鏈解析</span>
+            </div>
+            <h2 class="action-title">Claude Code 開發痛點催生範式革命：從「零散工具調用」跨向「漸進式能力封裝」</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-3">
+              <div class="card card--navy">
+                <h4>1. 早期痛點：工具調用極限</h4>
+                <ul>
+                  <li><strong>理解負擔重</strong>：模型需同時背誦每個工具的 JSON 參數結構與例外條件。</li>
+                  <li><strong>穩定度下滑</strong>：工具一多，模型選錯參數與幻覺率急劇飆升。</li>
+                </ul>
+              </div>
+              <div class="card card--accent">
+                <h4>2. 核心突破：漸進式披露三原則</h4>
+                <ul>
+                  <li>絕不將全部能力同時暴露給模型上下文。</li>
+                  <li>僅在任務真正匹配「需要時」才載入對應細節。</li>
+                  <li>遵循「遇某類需求→呼叫對應技能解決」邏輯。</li>
+                </ul>
+              </div>
+              <div class="card card--teal">
+                <h4>3. 行業定位躍遷</h4>
+                <ul>
+                  <li><strong>MCP 打通連接底座</strong>，Skill 補齊「流程＋領域知識」上層建築。</li>
+                  <li>人類角色從「反覆貼 Prompt 的工具使用者」升級為「組合能力單元的問題解決者」。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 1.1–1.3 節（L249–L590）</span>
+            <span>P03 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 04: CH2.1 EVOLUTION FROM AGENT TO SKILL ==================== -->
+        <section class="slide"
+          data-note-conclusion="沒有 Skill 時，Agent 面臨三大死穴：查個天氣要重造三次輪子、工具定義塞滿對話窗浪費 Token、老手調試經驗無法傳承。"
+          data-note-detail="第 2.1.1 節把大語言模型比喻為博學但缺乏動手能力的天才實習生，Agent 為他補上『規劃＋記憶＋工具使用＋ReAct 反思』錦囊包。但旅遊、農業、外賣三個助手都需要天氣工具卻回傳不同結構導致不可複用，且全量掛載未用工具拖垮上下文；Skill 就是給 Agent 配上『職業技能證書＋工具箱＋行業經驗手冊』。"
+          data-note-transition="搞清楚 Skill 為什麼必要之後，業界最常混淆的三個名詞——Prompt、Skill 與 MCP——第 2.1.2 節立刻給出精準邊界。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 04 · CHAPTER 2.1.1｜為何有 Agent 還需要 Skill？</span>
+              <span class="archetype-tag">版型 1：演進痛點圖</span>
+            </div>
+            <h2 class="action-title">Agent 配齊規劃與工具仍困於「重複造輪子與塞爆窗口」；Skill 賦予它標準化的職業能力證書</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/skills-fig-02-agent-to-skill-evolution.svg" alt="FIG 02 從 Agent 錦囊包到三大痛點與 Skill 突破">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 2.1.1 節 圖 2-1～2-3（L617–L745）</span>
+            <span>P04 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 05: CH2.1.2 PROMPT vs SKILL vs MCP ==================== -->
+        <section class="slide"
+          data-note-conclusion="一句話分清三巨頭：Prompt 是口頭指令（說什麼）、Skill 是工具裝備與手冊（怎麼做）、MCP 是電源插座標準（怎麼連外部系統）。"
+          data-note-detail="第 2.1.2 節（表 2-1）精確定位三者在 Agent 系統中的分工：Prompt 透過自然語言告知任務目標與格式但屬臨時性；MCP 解決模型與本地檔、數據庫、API 之間統一安全的連接協議；Skill 則居於兩者之間，將流程方法、領域經驗與腳本模組化封裝。三者協同才構成從問答工具躍升為自主問題解決者的閉環。"
+          data-note-transition="明確定位後，我們拆開一個標準化的 Skill 資料夾，看它唯一必填的 SKILL.md 到底該寫什麼。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 05 · CHAPTER 2.1.2｜三大基石三角定位比較</span>
+              <span class="archetype-tag">版型 2：並列對照表</span>
+            </div>
+            <h2 class="action-title">Prompt 管「說什麼」、Skill 管「怎麼做」、MCP 管「怎麼連」—— 三者互不替代、協同閉環</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/skills-fig-03-prompt-skill-mcp.svg" alt="FIG 03 Prompt vs Skill vs MCP 協同對照圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 2.1.2 節 圖 2-4～2-6、表 2-1（L747–L808）</span>
+            <span>P05 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 06: CH2.2 SKILL.MD ANATOMY ==================== -->
+        <section class="slide"
+          data-note-conclusion="標準 Skill 是一個結構化目錄：以唯一的 SKILL.md 當身分證與執行手冊，並靠 scripts/、references/、assets/ 單層扁平擴展。"
+          data-note-detail="第 2.2 節詳解目錄結構：SKILL.md 頂部由 --- 包裹的 YAML 元數據，name 必填且須與父目錄同名（≤64 小寫連字符），description 是權重最高的觸發依據（≤1024 字元）。正文控制在 500 行以內；大型技能（如企業合同審核）必須將細則拆出至 references/ 並由 SKILL.md 直接單層連結，嚴禁多層嵌套導致 Agent 讀取截斷。"
+          data-note-transition="看懂靜態目錄構造後，第 2.3 節揭示讓 Skill 在運作時既省 Token 又極精準的動態核心——漸進式披露三級加載。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 06 · CHAPTER 2.2｜SKILL.md 與分層目錄標準</span>
+              <span class="archetype-tag">版型 3：結構拆解圖</span>
+            </div>
+            <h2 class="action-title">「YAML 元數據＋500 行精簡正文＋無嵌套資源包」：打造讓 Agent 一秒看懂的標準技能包</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/skills-fig-04-skillmd-anatomy.svg" alt="FIG 04 SKILL.md 雙區與資源目錄解剖圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 2.2 節 圖 2-7～2-13（L809–L952）</span>
+            <span>P06 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 07: CH2.3 PROGRESSIVE DISCLOSURE ==================== -->
+        <section class="slide"
+          data-note-conclusion="漸進式披露三級加載就像進餐廳：先看幾十詞的菜單（Level 1）、確定點菜才備料讀正文（Level 2）、按需拿餐具或跑腳本（Level 3）。"
+          data-note-detail="第 2.3 節揭曉為何 Skill 能同時塞下幾十套技能又不撐爆上下文：啟動時僅載入 Level 1 YAML 元數據做意圖匹配；命中後才載入 Level 2 正文指令；遇到需要腳本或細則時觸發 Level 3。特別強大的是，放在 scripts/ 內的腳本可直接由 bash 執行而不必把整段代碼讀入對話窗口，幾乎零額外上下文 Token 成本。"
+          data-note-transition="把三級加載機制消化完畢後，我們快速盤點這套設計給個人與組織帶來的三大不可逆優勢。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 07 · CHAPTER 2.3｜漸進式披露三級加載與調用閉環</span>
+              <span class="archetype-tag">版型 6：核心機制流程圖</span>
+            </div>
+            <h2 class="action-title">Level 1 常駐菜單 → Level 2 觸發食譜 → Level 3 按需資源與腳本 bash 直跑，極致壓榨 Token 效率</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/skills-fig-05-progressive-disclosure.svg" alt="FIG 05 漸進式披露三級加載與餐廳類比流程圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 2.3 節 圖 2-17～2-20（L953–L1145）</span>
+            <span>P07 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 08: CH2.4 CORE ADVANTAGES ==================== -->
+        <section class="slide"
+          data-note-conclusion="Skill 的價值不在於把模型變聰明，而在於把既有能力變穩定、可搭積木組合、且不受單一平臺綁架。"
+          data-note-detail="第 2.4 節總結三大核心優勢：第一，『積木式模塊化複用』（圖 2-21），邊界清晰使非工程師也能拼裝應用；第二，『動態適配與跨場景遷移』（圖 2-22），同一分析技能微調模板即可服務不同部門並隨反饋演進；第三，『標準化與開放性』，寫好一份 SKILL.md 就能跨 Claude Code、OpenCode、TRAE 與扣子自由遷移。"
+          data-note-transition="吃透第 1–2 章底層原理後，第 3 章馬上教你裝好環境，五分鐘內用上社區最受歡迎的五大現成開源技能。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 08 · CHAPTER 2.4｜技能化交付的三大架構優勢</span>
+              <span class="archetype-tag">版型 2：三大支柱</span>
+            </div>
+            <h2 class="action-title">超越單純提示詞：積木式可複用、跨場景動態適配、以及一次編寫多平臺兼容的開放標準</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-3">
+              <div class="card card--navy">
+                <h4>🧱 1. 積木式模塊設計</h4>
+                <ul>
+                  <li><strong>邊界清晰</strong>：每個技能只解決一類穩定子任務，如樂高積木。</li>
+                  <li><strong>零重複開發</strong>：跨部門只需組合現成模塊，大幅壓低開發試錯成本。</li>
+                </ul>
+              </div>
+              <div class="card card--teal">
+                <h4>🔀 2. 跨場景動態適配</h4>
+                <ul>
+                  <li><strong>場景遷移</strong>：「PDF 解析」搭配不同規則檔就能秒切合同審核或論文研讀。</li>
+                  <li><strong>持續演化</strong>：根據日常調用表現單獨微調某塊積木，不牽動全域代碼。</li>
+                </ul>
+              </div>
+              <div class="card card--gold">
+                <h4>🌐 3. 開放標準跨平臺兼容</h4>
+                <ul>
+                  <li><strong>打破廠商鎖定</strong>：統一採 Markdown＋YAML 目錄規範。</li>
+                  <li><strong>一處撰寫到處跑</strong>：通用於 Claude Code、OpenCode、TRAE、Codex 與扣子平臺。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 2.4 節 圖 2-21、圖 2-22（L1147–L1248）</span>
+            <span>P08 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 09: CH3.1-3.2 OPENCODE QUICKSTART & DEBUG ==================== -->
+        <section class="slide"
+          data-note-conclusion="不必等看完全書才開始：裝好 Node.js 與 OpenCode，掌握 Project vs Global 目錄與四步驟排錯，今天就能多技能聯動跑完報表簡報。"
+          data-note-detail="第 3.1–3.2 節實操涵蓋三重點：環境前置先配 Node.js，再安裝 OpenCode 並用 /models 挑選內置 Free 模型或接 API；透過 npx 或將技能放入 .opencode/skills（或 .agents/skills）即可輸入 /skills 調用；多技能協同實戰中，一鍵串接產出 Word、Excel、PPT、路徑圖與 PDF。若出現半途停擺，優先排查『未寫明各步驟銜接』與『任務意圖過於模糊』兩大病灶。"
+          data-note-transition="環境通車後，第 3.3 節揭曉社區開發者公認最值得第一時間安裝的五大高頻開源技能。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 09 · CHAPTER 3.1–3.2｜OpenCode 快速落地與多技能協同排錯</span>
+              <span class="archetype-tag">版型 6：實操流程與排錯</span>
+            </div>
+            <h2 class="action-title">以 OpenCode 零門檻啟動技能實操：打通「單技喚醒 → 五檔齊出協同 → 意圖模糊兩類排錯」</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--navy">
+                <h4>🛠️ 3.1–3.2 環境與調用基本功</h4>
+                <ul>
+                  <li><strong>前置裝機</strong>：備妥 Node.js 與 Git；安裝 OpenCode 後用 <code>/models</code> 選用 Free 或自備 API 模型。</li>
+                  <li><strong>目錄掛載</strong>：支援 Project 專案級與 Global 全局級安裝，存於 <code>.agents/skills</code> 或 <code>.opencode/skills</code>。</li>
+                  <li><strong>多技能並發協同</strong>：一條需求同時串起 Word 報告、Excel 數據表、PPT、架構圖與 PDF 歸檔。</li>
+                </ul>
+              </div>
+              <div class="card" style="border-left:4px solid #D97706;background:#FFFBEB;">
+                <h4 style="color:#92400E;">🩺 3.2.3 新手高頻卡關兩大排查思路</h4>
+                <ul>
+                  <li><strong>病灶一・只觸發前半段</strong>：例如僅執行「文檔解析」後停止，未接著產表出 PPT——原因在於未寫清多技能間的銜接要求。</li>
+                  <li><strong>病灶二・意圖過於模糊無法匹配</strong>：描述中欠缺「動詞＋目標格式」關鍵字，導致 Agent 無法對齊 Level 1 元數據的觸發描述。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 3.1–3.2 節 圖 3-1～3-60（L1271–L2020）</span>
+            <span>P09 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 10: CH3.3 FIVE RECOMMENDED SKILLS ==================== -->
+        <section class="slide"
+          data-note-conclusion="別再從零造輪子——裝上書中精選的『五大開源必備技能』，辦公文檔、美感網頁與代碼生成影片立刻開箱即戰。"
+          data-note-detail="第 3.3 節重磅推薦五大官方與社區高頻技能：① vercel-labs/skills 的 find-skills（用自然語言幫你搜尋與安裝社區技能的元技能）；② anthropics/skills 的 skill-creator（引導補全欄位自動產生自定義技能框架）；③ 同倉開源辦公四件套 docx/xlsx/pptx/pdf；④ frontend-design（擺脫公版 AI 味落地頁審美）；⑤ remotion-best-practices（remotion-dev/skills，用程式產出專業動畫影片）。"
+          data-note-transition="熟練『會用現成技能』後，第 4 章正式跨入進階殿堂：如何編寫好維護的自定義技能與內容流水線。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 10 · CHAPTER 3.3｜社區精選「五大開箱即用核心技能」</span>
+              <span class="archetype-tag">版型 4：技能武器庫矩陣</span>
+            </div>
+            <h2 class="action-title">先裝這五大官方與開源黃金技能：找技能、造技能、全格式辦公、高審美網頁與程式生影片一次齊全</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-3">
+              <div class="card card--teal">
+                <h4>1–2. 元技能雙雄（必裝起手式）</h4>
+                <ul>
+                  <li><strong>find-skills</strong>（<code>vercel-labs/skills</code>）：輸入「找海報技能」即自動搜倉推薦並安裝。</li>
+                  <li><strong>skill-creator</strong>（<code>anthropics/skills</code>）：對話問答補齊設定，自動生成標準技能目錄。</li>
+                </ul>
+              </div>
+              <div class="card card--navy">
+                <h4>3. 辦公四件套（anthropics 開源）</h4>
+                <ul>
+                  <li><strong>docx / xlsx / pptx / pdf</strong>：一網打盡 Word 轉 Markdown、自動填寫員工 Excel 表、編輯 PPT 與 PDF OCR 拆頁轉圖。</li>
+                </ul>
+              </div>
+              <div class="card card--gold">
+                <h4>4–5. 設計與影音高階武器</h4>
+                <ul>
+                  <li><strong>frontend-design</strong>：徹底去除制式「AI 模板感」，輸出高質感產品落地頁。</li>
+                  <li><strong>remotion-best-practices</strong>（<code>remotion-dev/skills</code>）：提供字幕、圖表動畫與音視頻完整程式範例。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 3.3 節 圖 3-61～3-78（L2025–L2260）</span>
+            <span>P10 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 11: CH4 SIX DESIGN RULES & TRAE PIPELINE ==================== -->
+        <section class="slide"
+          data-note-conclusion="寫出能跑的技能很容易，難在寫出可長期複用與維護的技能；搭配 TRAE 五個單一職責技能，可串出穩定內容生產線。"
+          data-note-detail="第 4.1 節將可維護技能濃縮為六大工程守則（精簡去常識、動名詞命名、第三人稱描述、≤500行無嵌套、腳本內錯誤自癒、雙 Agent 互測迭代）。第 4.2.4 節則用 TRAE 演示如何實際把複雜寫作拆為『選題→大綱→初稿→審核→草稿發佈』五個積木，讓每個環節單獨測試、覆盤優化。"
+          data-note-transition="讓我們進一步放大第 4.1 節中最容易被工程師與創作者忽略的『命名、描述與腳本自癒』細部規範。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 11 · CHAPTER 4.1–4.2｜六大設計鐵則 × TRAE 五階段內容流水線</span>
+              <span class="archetype-tag">版型 3：規範＋產線圖</span>
+            </div>
+            <h2 class="action-title">恪守 6 大可維護設計鐵則，在 TRAE 把「選題→大綱→初稿→審核→發佈」封裝成五段組裝產線</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/skills-fig-06-design-6-rules-trae.svg" alt="FIG 06 六大設計原則與 TRAE 五技能流水線重繪圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 4.1–4.2 節 圖 4-1～4-28（L2281–L2950）</span>
+            <span>P11 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 12: CH4 DEEP DIVE — SELF-HEALING & DUAL AGENT ==================== -->
+        <section class="slide"
+          data-note-conclusion="真正專業的 Skill 不會一報錯就癱瘓把問題踢回給使用者——靠『流程驗證清單＋腳本 Exception 自癒＋雙 Agent 互測』實現穩定可靠。"
+          data-note-detail="第 4.1.5–4.1.6 節提出兩個進階實戰心法：第一，『錯誤自癒』：流程層面設可勾選清單與獨立驗證指南，不通過就自動循環修訂；腳本層面嚴禁直接拋未捕獲錯誤給 Agent，必須返回明確可執行提示。第二，『雙 Agent 協同演化』：一個 Agent 當作者設計 SKILL.md，另一個 Agent 模擬真實用戶去執行並記錄『行走路徑』，只把高頻路徑留在核心檔、砍掉零訪問冗餘。"
+          data-note-transition="看懂代碼與 IDE 端高階開發後，如果團隊是非工程背景怎麼辦？第 5 章『扣子（Coze）』實現真正的零代碼一句話建技能。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 12 · CHAPTER 4.1.5–4.1.6｜工程穩定性：自癒容錯與雙 Agent 演化</span>
+              <span class="archetype-tag">版型 7：正反對比＆閉環</span>
+            </div>
+            <h2 class="action-title">錯誤不甩鍋給人與 AI！用「腳本自癒容錯＋驗證指南循環＋雙 Agent 實測路徑追蹤」淬鍊工業級技能</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-3">
+              <div class="card card--navy">
+                <h4>1. 流程層面：驗證清單閉環</h4>
+                <ul>
+                  <li>將複雜任務拆為可逐項打勾步驟。</li>
+                  <li>複雜場景另附「獨立驗證指南」，檢查不通過時自動重試修復才交卷。</li>
+                </ul>
+              </div>
+              <div class="card card--teal">
+                <h4>2. 腳本層面：拒絕拋出裸錯</h4>
+                <ul>
+                  <li><strong>反例 ❌</strong>：腳本崩潰僅輸出 Traceback，把問題全丟給 LLM 瞎猜。</li>
+                  <li><strong>正解 ✅</strong>：腳本內建顯式容錯兜底與重試參數指導。</li>
+                </ul>
+              </div>
+              <div class="card card--gold">
+                <h4>3. 迭代策略：評估優先＋雙 Agent</h4>
+                <ul>
+                  <li><strong>先基準再寫字</strong>：先列典型＋邊界測例基準線。</li>
+                  <li><strong>行走路徑優化</strong>：觀察測試 Agent 讀檔路徑，高頻留正文、冷門刪冗餘。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 4.1.5–4.1.6 節 圖 4-9～4-12（L2427–L2516）</span>
+            <span>P12 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 13: CH5.1-5.2 COZE ZERO-CODE & STORE ==================== -->
+        <section class="slide"
+          data-note-conclusion="不會寫程式也能玩轉 Agent Skills：在『扣子編程』只需套用一句話結構提示詞或上傳外部 .skill 包，即可可視化生成、測評與上架商店。"
+          data-note-detail="第 5.1–5.2 節專為非技術從業者打造低門檻入口：用官方結構公式（我想創建一個【名稱】的 Skill，用於【問題】，當用戶【場景】時使用，輸出【格式】）一鍵生成完整目錄；哪怕只寫簡易提示詞，扣子也會以最佳實踐模板與追問補齊細節。還能上傳外部 .zip/.skill 包自動清洗 .git/__MACOSX 後跨平臺適配部署或上架技能商店。"
+          data-note-transition="看懂零代碼生產流程後，我們檢視顧曉在扣子上落地的四大生活、學習與辦公實戰案例。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 13 · CHAPTER 5.1–5.2｜扣子（Coze）低門檻一句話造技能與跨平臺適配</span>
+              <span class="archetype-tag">版型 6：零代碼工作流</span>
+            </div>
+            <h2 class="action-title">「所說即所得」：套用扣子官方一句話提示詞生成技能，外部 .skill 包上傳自動洗標即部署</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--navy">
+                <h4>💬 5.2.2 扣子一句話標準結構公式</h4>
+                <ul>
+                  <li><strong>萬能公式</strong>：「我想創建一個<strong>【功能名稱】</strong>的 Skill，用於<strong>【解決什麼問題】</strong>，當用戶<strong>【觸發場景】</strong>時使用，輸出<strong>【期望格式和內容】</strong>。」</li>
+                  <li><strong>智能補全兜底</strong>：即使初學者僅給簡易需求，扣子會主動透過多輪追問釐清附件格式與模板邏輯。</li>
+                </ul>
+              </div>
+              <div class="card card--teal">
+                <h4>📦 5.4.2 &amp; 5.2.5 外部適配與商店變現</h4>
+                <ul>
+                  <li><strong>自動清道夫</strong>：上傳 <code>.zip</code> / <code>.skill</code> 壓縮包後，自動剔除 <code>.git</code>、<code>__MACOSX</code>、<code>requirements.txt</code> 等雜項並驗證 <code>SKILL.md</code>。</li>
+                  <li><strong>一鍵上架</strong>：調測完成可直接發布至「扣子技能商店」供團隊與全網用戶 <code>@技能名</code> 調用。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 5.1–5.2、5.4.2 節 圖 5-1～5-49、5-90（L2999–L4920）</span>
+            <span>P13 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 14: CH5.3-5.6 FOUR COZE SCENARIOS ==================== -->
+        <section class="slide"
+          data-note-conclusion="從『小學文言文助手』到『多格式彙報文檔』、『有聲兒童繪本』與『長期目標追蹤』，四個接地氣案例證明技能庫能全面覆蓋學習、辦公與生活。"
+          data-note-detail="第 5.3–5.6 節給出四個即學即用範本：① 學習（5.3）：輸入篇目即產白話、考點、時代背景一站式『學・練・備』可下載檔；② 辦公（5.4）：貼入雜亂日報自動辨識 TXT/Word/Excel/PDF 轉出週報、季報、晉升、述職、年終 5 類報告，並一鍵調用扣子技能生 PPT 與網頁；③ 創作（5.5）：生成兒童睡前有聲故事與連貫繪本；④ 生活（5.6）：搭配長期計劃 4 官方模板持續跟進目標。"
+          data-note-transition="扣子解決了低門檻製作問題，接下來第 6 章進入全書最震撼的『OpenClaw 7×24 小時全自動智能助理』篇！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 14 · CHAPTER 5.3–5.6｜扣子四大真實場景落地典範</span>
+              <span class="archetype-tag">版型 4：四象限案例展</span>
+            </div>
+            <h2 class="action-title">橫跨學習、職場、創作與自我管理：扣子四大典型技能案例一秒把創意變成可交付成品</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--gold">
+                <h4>📚 5.3 學習｜小學文言文一站式「學・練・備」</h4>
+                <p style="font-size:12.5px;">只需輸入篇目名稱，自動輸出含白話解讀、重點難點、考點剖析與時代創作背景的可下載文檔，亦可遷移至各學科預習備課。</p>
+              </div>
+              <div class="card card--navy">
+                <h4>💼 5.4 辦公｜五類彙報文檔＋一鍵轉 PPT／網頁</h4>
+                <p style="font-size:12.5px;">支持 TXT/Word/Excel/PDF 多格式原始紀錄匯入，依場景精準切換「季報（盯數據）／晉升（證價值）／述職（證勝任）／半年／年度總結」五大專屬模板。</p>
+              </div>
+              <div class="card card--teal">
+                <h4>🎨 5.5 創作｜兒童睡前有聲故事＋連貫繪本</h4>
+                <p style="font-size:12.5px;">從純文字對話生成溫馨睡前故事進階到配音與分鏡插圖生成，打造父母與自媒體專屬的繪本生產機。</p>
+              </div>
+              <div class="card card--accent">
+                <h4>🎯 5.6 生活｜長期計劃模板＋技能持續追蹤</h4>
+                <p style="font-size:12.5px;">結合社媒創作、個性化學習、投資追蹤等 4 套官方長期計劃骨架，讓 Agent 主動推進跨週進度而非聊完即忘。</p>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 5.3–5.6 節（L4299–L5650）</span>
+            <span>P14 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 15: CH6.1 COZE+OPENCLAW ARCHITECTURE ==================== -->
+        <section class="slide"
+          data-note-conclusion="OpenClaw 讓技能真正『活起來』常駐運行：靠統一網關接入聊天軟體，靠 ~/.openclaw/workspace 六大記憶檔越用越懂你，再靠 Cron 與 Heartbeat 實現 7×24 主動工作。"
+          data-note-detail="第 6.1 節完整解構開源可自託管的 OpenClaw（原名 Clawdbot/Moltbot）：網關對接 WhatsApp/Telegram/Discord/飛書。~/.openclaw 下以 openclaw.json 為中樞、MEMORY.md 記長期偏好與 memory/ 存每日記憶，並用 AGENTS.md（行為準則）、SOUL.md（性格語氣）、USER.md（了解你是誰）、IDENTITY.md（名片）、TOOLS.md（工具慣例）與 HEARTBEAT.md（30 分鐘巡檢清單）全面定義數位員工。"
+          data-note-transition="看懂底層架構與六個配置檔後，第 6.2–6.5 節比較四種部署方案並演示直接在飛書裡安裝與管理技能。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 15 · CHAPTER 6.1｜扣子雙向生態 × OpenClaw 7×24 自託管核心架構</span>
+              <span class="archetype-tag">版型 3：雙系統架構圖</span>
+            </div>
+            <h2 class="action-title">記憶檔＋六大設定檔＋「Cron 精準隔離 vs Heartbeat 30m 主對話」：讓 AI 助理全年無休主動工作</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/skills-fig-07-coze-openclaw-bridge.svg" alt="FIG 07 扣子低代碼生態與 OpenClaw 工作區與心跳機制架構圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 5–6.1 節 圖 6-1、圖 6-2（L5675–L5866）</span>
+            <span>P15 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 16: CH6.2-6.5 DEPLOYMENT & FEISHU SKILL OPS ==================== -->
+        <section class="slide"
+          data-note-conclusion="想跑起 7×24 OpenClaw 助理不需要複雜運維——支援從扣子一鍵極簡部署到公有云長期駐留，甚至直接在飛書對話窗裝卸技能。"
+          data-note-detail="第 6.2–6.5 節梳理四種部署路徑：① 本機電腦（零成本隱私最高但關機即斷）；② 私有伺服器；③ 第三方/扣子一鍵極簡部署（幾分鐘對接飛書機器人）；④ 公有云 VPS 選購＋配置模型＋配置通道實現真 7×24 在線。管理技能更無須天天進終端敲指令，在飛書或可視化頁面直接用自然語言對話即可完成安裝、查詢與刪除。"
+          data-note-transition="通道與技能管理就緒後，第 6.6 節立刻打開飛書聊天室實測六個震撼工作與投資效率的自動化案例。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 16 · CHAPTER 6.2–6.5｜四大部署方案與飛書對話式技能管理</span>
+              <span class="archetype-tag">版型 2：選型矩陣</span>
+            </div>
+            <h2 class="action-title">依場景任選四種部署路徑，直接在飛書聊天室「開口裝卸技能」，告別繁瑣命令行維運</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--navy">
+                <h4>☁️ 6.2–6.4 四種部署方式怎麼選？</h4>
+                <ul>
+                  <li><strong>① 本地部署 / ② 私有伺服器</strong>：資料 100% 不出內網，適合敏感開發測試。</li>
+                  <li><strong>③ 扣子一鍵極簡部署</strong>：免租主機、幾分鐘拿到公網服務並配對接入飛書機器人。</li>
+                  <li><strong>④ 公有云部署（7×24 主推）</strong>：選購輕量雲主機 → 配大模型 API Key → 串接飛書通道，實現電腦關機照樣半夜跑任務。</li>
+                </ul>
+              </div>
+              <div class="card card--teal">
+                <h4>💬 6.5 自然語言管理技能生命週期</h4>
+                <ul>
+                  <li><strong>三類安裝來源</strong>：內置開箱技能、社區開源技能（ClawHub 等）、自主上傳技能包。</li>
+                  <li><strong>對話即操作</strong>：在飛書視窗直接傳送「幫我安裝 ×× 技能／列出可用技能／刪除某技能」或透過可視化控制台點選，徹底降低非工程師操作門檻。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 6.2–6.5 節（L5867–L6368）</span>
+            <span>P16 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 17: CH6.6 SIX OPENCLAW SCENARIOS ==================== -->
+        <section class="slide"
+          data-note-conclusion="當 Agent 接進日常使用的飛書加上技能與定時任務後，一句聊天就能調動日曆、監控官網、發布網站到 Netlify 甚至分析美股。"
+          data-note-detail="第 6.6 節一口氣示範飛書對話入口六大高實戰場景：① 靈感隨手發給機器人到點準時提醒；② 開通飛書日曆權限後一句話自動排程建事件；③ 定時任務自動化（網站版更監控＋每天定時推行業簡報）；④ 給履歷資訊自動建置個人網站並串 Netlify Access Token 一鍵發布上線；⑤ 自建 stock-analysis 技能串接 Finnhub API 查美股實時報價；⑥ 匯入第 4 章 5 技能全流程對話完成 1500 字爆款內容生產。"
+          data-note-transition="單打獨鬥的 6 大場景已如此強大，壓軸的 6.7 節更展示如何把 5 位專業 Agent 同時拉進飛書打造 AI 協同團隊！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 17 · CHAPTER 6.6｜飛書統一入口六大工作與個人自動化實戰</span>
+              <span class="archetype-tag">版型 4：六場景實戰清單</span>
+            </div>
+            <h2 class="action-title">不用切換十個軟體！靠飛書對接 OpenClaw 一次包辦靈感、日曆、網站部署、股市與內容產線</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-3">
+              <div class="card card--navy">
+                <h4>1–2. 靈感記憶 × 飛書日曆</h4>
+                <ul>
+                  <li><strong>6.6.1 靈感捕捉</strong>：碎片念頭貼入對話，精準時間點主動推播複盤。</li>
+                  <li><strong>6.6.2 日程排程</strong>：開通飛書日曆 API 權限，口語一句「週三下午開會」自動寫入行程表。</li>
+                </ul>
+              </div>
+              <div class="card card--teal">
+                <h4>3–4. 定時情報 × Netlify 建站</h4>
+                <ul>
+                  <li><strong>6.6.3 監控與早報</strong>：Cron 定時盯開源版本更新＋指定信源推每日行業簡報。</li>
+                  <li><strong>6.6.4 個人網站生成</strong>：自動寫網頁並用 Netlify Access Token 一鍵部署交回公網網址。</li>
+                </ul>
+              </div>
+              <div class="card card--gold">
+                <h4>5–6. Finnhub 美股 × 內容產線</h4>
+                <ul>
+                  <li><strong>6.6.5 股票分析系統</strong>：自製 <code>stock-analysis</code> 技能接入 Finnhub 免費 API 查即時財報行情。</li>
+                  <li><strong>6.6.6 5 技能流水線</strong>：在飛書聊著天就跑完微博熱榜篩題→大綱→初稿→審核→發布稿。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 6.6 節 圖 6-53～6-80（L6369–L6660）</span>
+            <span>P17 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 18: CH6.7 MULTI-AGENT FEISHU TEAM ==================== -->
+        <section class="slide"
+          data-note-conclusion="別妄想打造一個無所不能的超級單體 Agent——上下文塞爆必然降質；正確解法是為每個飛書機器人綁定獨立工作區組成 5 人專家團隊。"
+          data-note-detail="第 6.7 節針對常規產品研發拆解『主管（Leader）＋產品（PM）＋設計（UX）＋開發（Dev）＋運營（Ops）』五個角色：每個角色對應飛書開放平臺一個獨立企業自建應用（專屬 App ID／App Secret）以及獨立目錄 workspace-<agent_id>，記憶、人設與權限完全隔離。先以自然語言配置並配對好主 Agent『主管』（如 openclaw pairing approve feishu ...），其餘四位夥伴甚至能請主管 Agent 用對話幫你配置上線。"
+          data-note-transition="走到多 Agent 協同巔峰後，第 7 章拉響三道理性警鐘，告訴你技能的邊界在哪、又如何內化為個人核心競爭力。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 18 · CHAPTER 6.7｜Multi-Agent 協同實戰：飛書五機器人研發團隊</span>
+              <span class="archetype-tag">版型 3：組織編排實操</span>
+            </div>
+            <h2 class="action-title">拒絕單體超級 Agent 失憶降質：用 5 個飛書機器人 ＋ 獨立 workspace 建出「主管領軍」的 AI 研發團隊</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--navy">
+                <h4>👥 1. 五大隔離角色明確分工</h4>
+                <ul>
+                  <li><strong>👑 主管 (Main Agent)</strong>：統籌任務拆解、控進度、驗收決策。</li>
+                  <li><strong>📦 產品 (PM)</strong>：需求拆解、功能優先級與路線圖。</li>
+                  <li><strong>🎨 設計 (UX)</strong>：交互體驗、原型與視覺頁面輸出。</li>
+                  <li><strong>💻 開發 (Dev) &amp; 📣 運營 (Ops)</strong>：技術選型編碼交付 vs 反饋推廣數據。</li>
+                </ul>
+              </div>
+              <div class="card card--accent">
+                <h4>🔐 2. 資料隔離與「主帶副」接入技巧</h4>
+                <ul>
+                  <li><strong>獨立工作區隔離</strong>：每位 Agent 各擁有獨立 <code>workspace-&lt;agent_id&gt;</code>、<code>SOUL.md</code> 與記憶庫，上下文互不汙染。</li>
+                  <li><strong>一主接入再擴四副</strong>：先在飛書開放平臺開好「主管」自建應用完成配對驗證（<code>openclaw pairing approve</code>），再直接叫「主管 Agent」用對話幫你把其餘 4 組 App ID/Secret 接上線！</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 6.7 節 圖 6-81～6-90（L6661–L7090）</span>
+            <span>P18 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 19: CH7 RISKS & CAPABILITY SYSTEM ==================== -->
+        <section class="slide"
+          data-note-conclusion="技能只是基石而非終點！必須清醒避開『當成萬能鑰匙、錯誤串接順序、未脫敏上傳』三大坑，靠四步閉環沉澱不可替代的能力體系。"
+          data-note-detail="第 7.2–7.3 節提出企業導入必讀風險清單：一、技能受限底層模型，不能替代主觀品味、價值權衡或原創學術突破；二、『多技能錯誤組合』比單體失效更致命——例如先做『文字總結』再做『視頻轉文字』會產出無意義空稿，不合規範的文件技能混用甚至會毀損原檔；三、嚴禁把真實敏感業務資料寫死進公開的 SKILL.md。最終應以『精準篩選→深度使用→迭代優化→組合沉澱』閉環從工具人變系統構建者。"
+          data-note-transition="全書 7 章深度導讀即將收官，最後一頁將本書連同知識庫前四本經典融合成團隊本週即可啟程的三項落地行動。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 19 · CHAPTER 7｜三大邊界約束 × 個人與組織四步能力閉環</span>
+              <span class="archetype-tag">版型 8：風險防範與體系圖</span>
+            </div>
+            <h2 class="action-title">認清「技能非萬能、錯誤組合毀檔、資料必脫敏」三大紅線，用四步閉環打造真正屬於自己的能力體系</h2>
+          </div>
+          <div class="slide-body">
+            <div class="svg-frame">
+              <img src="../assets/svg/skills-fig-08-risk-boundaries-matrix.svg" alt="FIG 08 多 Agent 團隊、三大邊界與四步賦能閉環圖">
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 6.7、7.1–7.3 節（L7115–L7480）</span>
+            <span>P19 / 20</span>
+          </div>
+        </section>
+
+        <!-- ==================== SLIDE 20: FIVE-BOOK SYNTHESIS & ACTION PLAN ==================== -->
+        <section class="slide"
+          data-note-conclusion="至此，AI 學習知識庫五部曲全面到位：問對問題（AI-01）× 算清代價（AI-02）× 進夾交付（AI-03）× 雙腦聯動（AI-04）× 技能庫與多 Agent 常駐系統（AI-05）。"
+          data-note-detail="顧曉第 7.4 節給出最實戰結語：別把書看成讀完就闔上的知識，而要從高頻重複的小事寫出你的第一個 SKILL.md 開始，持續迭代與組合。配合本知識庫前四書的提示詞功夫、Token 控費規律、Codex 本地執行與 ima IRAP 記憶架構，團隊已經具備完整的 AI 數位員工開發藍圖。"
+          data-note-transition="15 分鐘導讀簡報到此圓滿完成，歡迎團隊成員搭配搜尋與演講者視圖開始打造第一個專屬團隊技能！">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 20 · FIVE-BOOK SYNTHESIS &amp; ACTION PLAN｜五書合體行動藍圖</span>
+              <span class="archetype-tag">版型 8：總結收斂與落地行動</span>
+            </div>
+            <h2 class="action-title">五書合體構建團隊 AI 作業系統：本週啟動「高頻提示詞轉 Skill ＋ 雙層目錄試點 ＋ 脫敏共享倉庫」</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--navy">
+                <h4>🚀 團隊本週即可落地的 3 項 Skill 工程行動</h4>
+                <ul>
+                  <li><strong>行動 1｜盤點重複 Prompt 封裝首個技能</strong>：從每日週報、會議紀要或格式轉換下手，產出一份 <code>SKILL.md</code>（正文 ≤500 行、第三人稱觸發詞）。</li>
+                  <li><strong>行動 2｜先用現成開源技能打底</strong>：統一安裝 <code>find-skills</code>、<code>skill-creator</code> 與辦公四件套，零代碼成員同步開通「扣子」一句話建技能測試。</li>
+                  <li><strong>行動 3｜建置團隊脫敏技能與記憶規約</strong>：明訂公開技能嚴禁含真實客戶／密鑰數據，多 Agent 按職務切分獨立 <code>workspace</code> 防污染。</li>
+                </ul>
+              </div>
+              <div class="card card--gold">
+                <h4>🧩 AI 學習知識庫五部曲戰略拼圖</h4>
+                <ul>
+                  <li><strong>AI-01《學習助手》</strong>：學會 40 組提示詞框架，把問題問對。</li>
+                  <li><strong>AI-02《一本書讀懂Token》</strong>：算準成本、上下文與幻覺邊界。</li>
+                  <li><strong>AI-03《Codex實戰100例》</strong>：讓 AI 走進工作夾直接產出成品。</li>
+                  <li><strong>AI-04《ima×WorkBuddy》</strong>：以 IRAP 第二大腦＋雙翼協作落地。</li>
+                  <li><strong>AI-05《圖解Agent Skills》</strong>：用漸進式披露標準化封裝全團隊數位員工能力庫！</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：顧曉《圖解Agent Skills》第 7.3–7.4 節 ＆ AI 學習知識庫五書整合框架</span>
+            <span>P20 / 20 · END OF BRIEFING</span>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 3-Part McKinsey Presenter Notes Panel -->
+      <aside id="presenterNotesPanel" class="notes-panel">
+        <div class="notes-panel-title">🎤 麥肯錫逐頁三段式講稿備忘錄（按 N 開關｜建議每頁 45 秒）</div>
+        <div class="notes-grid">
+          <div class="notes-block">
+            <strong>① 本頁結論</strong>
+            <span id="noteConclusion">—</span>
+          </div>
+          <div class="notes-block">
+            <strong>② 補充說明（忠於原文）</strong>
+            <span id="noteDetail">—</span>
+          </div>
+          <div class="notes-block">
+            <strong>③ 下一頁轉場</strong>
+            <span id="noteTransition">—</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Bottom Slide Controls -->
+      <nav class="deck-nav" aria-label="投影片切換控制">
+        <button id="prevSlideBtn" type="button" class="btn btn-ghost btn-sm">← 上一頁</button>
+        <div id="slideDots" class="slide-dots"></div>
+        <button id="nextSlideBtn" type="button" class="btn btn-accent btn-sm">下一頁 →</button>
+      </nav>
+    </main>
+  </div>
+
+  <!-- Overview Grid Modal -->
+  <div id="overviewModal" class="deck-modal hidden">
+    <div class="deck-modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h3 style="margin:0;color:#051C2C;">20 頁投影片快速總覽（點擊跳轉）</h3>
+        <button id="closeOverviewBtn" type="button" class="btn btn-outline btn-sm">關閉 ✕</button>
+      </div>
+      <div id="overviewGrid" class="overview-grid"></div>
+    </div>
+  </div>
+
+  <!-- In-Deck Keyword Search Modal -->
+  <div id="deckSearchModal" class="deck-modal hidden">
+    <div class="deck-modal-box" style="max-width:660px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3 style="margin:0;color:#051C2C;">🔍 簡報內關鍵字即時搜尋</h3>
+        <button id="closeDeckSearchBtn" type="button" class="btn btn-outline btn-sm">關閉 ✕</button>
+      </div>
+      <input id="deckSearchInput" type="search" class="form-input" placeholder="輸入關鍵字（含投影片內文與講稿）：例如 SKILL.md、漸進式披露、MCP、TRAE、扣子、OpenClaw、飛書…">
+      <div id="deckSearchResults"></div>
+    </div>
+  </div>
+
+  <!-- SVG Zoom Modal -->
+  <div id="svgZoomModal" class="modal-backdrop hidden">
+    <div class="modal-box modal-box--svg">
+      <div class="modal-header">
+        <h3 id="svgZoomTitle">SVG 圖解放大檢視</h3>
+        <button id="closeSvgZoomBtn" type="button" class="btn btn-ghost btn-sm">關閉 ✕</button>
+      </div>
+      <div class="modal-body" style="background:#F8FAFC;text-align:center;">
+        <img id="svgZoomImg" src="" alt="" style="width:100%;height:auto;border-radius:8px;border:1px solid #CBD5E1;background:#FFFFFF;">
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../assets/js/auth-gate.js"></script>
+  <script src="../assets/js/deck.js"></script>
+</body>
+</html>

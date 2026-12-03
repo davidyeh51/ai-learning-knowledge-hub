@@ -1,16 +1,34 @@
 {
   "hubTitle": "AI 學習知識庫",
-  "hubSubtitle": "麥肯錫結構化 10 分鐘導讀簡報 ✕ 原書圖表重繪 SVG ✕ 全域關鍵字檢索 ✕ Supabase 團隊雲端共筆",
+  "hubSubtitle": "麥肯錫結構化 15 分鐘導讀簡報 ✕ 原書圖表重繪 SVG ✕ 全域關鍵字檢索 ✕ PowerPoint 演講者視圖 ✕ Supabase 團隊雲端共筆",
   "audience": "個人與共學團隊專用",
-  "version": "v1.3.0",
-  "updatedAt": "2026-12-02",
+  "version": "v1.4.0",
+  "updatedAt": "2026-12-03",
   "categories": [
-    { "id": "all", "label": "全部領域" },
-    { "id": "prompt-learning", "label": "AI 學習方法與提示工程" },
-    { "id": "llm-foundations", "label": "AI 底層原理與 Token" },
-    { "id": "agent-practice", "label": "AI 工具實戰與自動化" },
-    { "id": "leadership-agent", "label": "AI 領導力與 Agent 治理" },
-    { "id": "community-notes", "label": "共學專題與課程精選" }
+    {
+      "id": "all",
+      "label": "全部領域"
+    },
+    {
+      "id": "prompt-learning",
+      "label": "AI 學習方法與提示工程"
+    },
+    {
+      "id": "llm-foundations",
+      "label": "AI 底層原理與 Token"
+    },
+    {
+      "id": "agent-practice",
+      "label": "AI 工具實戰與自動化"
+    },
+    {
+      "id": "leadership-agent",
+      "label": "AI 領導力與 Agent 治理"
+    },
+    {
+      "id": "community-notes",
+      "label": "共學專題與課程精選"
+    }
   ],
   "books": [
     {
@@ -25,8 +43,8 @@
       "categoryLabel": "AI 學習方法與提示工程",
       "status": "published",
       "badge": "首發完整上架",
-      "readingTime": "10 分鐘完整簡報",
-      "slidesCount": 15,
+      "readingTime": "15 分鐘完整簡報",
+      "slidesCount": 20,
       "svgCount": 10,
       "promptsCount": 40,
       "coverSvg": "assets/svg/fig-01-formula-paradigm.svg",
@@ -54,11 +72,36 @@
         }
       ],
       "modules": [
-        { "range": "P01–P02", "name": "封面・核心公式・全書五階架構", "desc": "傳統 vs AI 時代學習公式躍遷、三大痛點與 11 章邏輯骨架", "slide": 1 },
-        { "range": "P03–P05", "name": "原理・提問四層・元敘事與導師", "desc": "Token 拆解與框架三支柱、五要素、元敘事四步反思與布魯姆六層導師", "slide": 3 },
-        { "range": "P06–P08", "name": "實戰運用・四大經典思維模型", "desc": "30天路線圖、先答後解析、刻意練習、SQ3R、POA 公式與第一性原理", "slide": 6 },
-        { "range": "P09–P11", "name": "規劃・全流程・錯題與跨界自學", "desc": "三段規劃模板、限制條件法、NLP 六層解碼、錯題統計與 7 天自學跨界", "slide": 9 },
-        { "range": "P12–P15", "name": "記憶術・康奈爾筆記・脈絡與行動", "desc": "左右腦與 5 大忘因、三大記憶術、康奈爾三區六問、論證鏈與 40 組提示詞", "slide": 12 }
+        {
+          "range": "P01–P04",
+          "name": "封面・公式躍遷・框架十法",
+          "desc": "學習公式、11 章骨架、大模型拆解與 10 大優化＆關鍵詞框架",
+          "slide": 1
+        },
+        {
+          "range": "P05–P08",
+          "name": "提問四層・導師・Markdown與四重聯想",
+          "desc": "通用五要素、元敘事、先答後解析、Markdown 樹與左右腦四重結構",
+          "slide": 5
+        },
+        {
+          "range": "P09–P13",
+          "name": "經典模型・規劃・分層聽課與作文批改",
+          "desc": "刻意練習/SQ3R/POA/第一性原理、三段規劃、三層學生聽課與四維批改",
+          "slide": 9
+        },
+        {
+          "range": "P14–P17",
+          "name": "錯題管理・記憶三術・康奈爾筆記",
+          "desc": "錯題五步與 7 天自學、記憶宮殿與分級訓練、康奈爾三區六問飛輪",
+          "slide": 14
+        },
+        {
+          "range": "P18–P20",
+          "name": "附錄 40 組提示詞・脈絡・總結行動",
+          "desc": "五模組組裝公式、全書因果論證鏈與團隊可複製學習工作流",
+          "slide": 18
+        }
       ]
     },
     {
@@ -73,8 +116,8 @@
       "categoryLabel": "AI 底層原理與 Token",
       "status": "published",
       "badge": "已完整上架",
-      "readingTime": "10 分鐘完整簡報",
-      "slidesCount": 15,
+      "readingTime": "15 分鐘完整簡報",
+      "slidesCount": 20,
       "svgCount": 8,
       "promptsCount": 0,
       "coverSvg": "assets/svg/token-fig-01-energy-chain.svg",
@@ -102,11 +145,36 @@
         }
       ],
       "modules": [
-        { "range": "P01–P03", "name": "封面・全書五階架構・靜默計數器", "desc": "能源→Token→智能價值鏈、三個 Token 對照、成本/速度/效果三角", "slide": 1 },
-        { "range": "P04–P06", "name": "BPE 分詞・內部 4 步・上下文窗口", "desc": "中英文與多模態消耗、溫度採樣參數、工作臺面 O(n²) 與防遺忘 4 招", "slide": 4 },
-        { "range": "P07–P09", "name": "帳單真相・無效 Token・選型避坑", "desc": "歷史稅與 Agent 放大器、緩存/批處理/蒸餾、5 場景配置與 5 大計費陷阱", "slide": 7 },
-        { "range": "P10–P11", "name": "第 6 章六大核心推論與風險濾網", "desc": "幻覺與 RAG、CoT 實證、思考 3 問、密度大於數量、3 問查核與實習生邊界", "slide": 10 },
-        { "range": "P12–P15", "name": "提示詞改寫・Agent 模板・預算與未來", "desc": "5 步瘦身法、Agent 5 規則與對話錨點、ROI 三層工具棧與 6 條不變原理", "slide": 12 }
+        {
+          "range": "P01–P05",
+          "name": "水電煤定位・BPE 與故障 Token",
+          "desc": "能源價值鏈、9 章架構、靜默計數器、多模態、Glitch Token 與文言文實測",
+          "slide": 1
+        },
+        {
+          "range": "P06–P10",
+          "name": "思考引擎・防失憶・緩存百倍價差",
+          "desc": "內部 4 步、工作臺面 4 招、輸出/歷史稅、Cache Hit 與五種無效 Token",
+          "slide": 6
+        },
+        {
+          "range": "P11–P13",
+          "name": "模型舒適區・第 6 章六大鐵律",
+          "desc": "5 類場景選型避坑、幻覺不可消滅論、CoT 空間與高風險 3 問把關",
+          "slide": 11
+        },
+        {
+          "range": "P14–P17",
+          "name": "五步瘦身工坊・多輪治理・對話錨點",
+          "desc": "去客套轉動作實測、Agent 5 條控費護欄、300 字壓縮與 200 Token 錨點",
+          "slide": 14
+        },
+        {
+          "range": "P18–P20",
+          "name": "預算工具棧・免費雷區・五年不變原理",
+          "desc": "ROI 權衡、學生/上班族/開發者免費工具棧、97% 降價曲線與 3 項行動",
+          "slide": 18
+        }
       ]
     },
     {
@@ -121,8 +189,8 @@
       "categoryLabel": "AI 工具實戰與自動化",
       "status": "published",
       "badge": "已完整上架",
-      "readingTime": "10 分鐘完整簡報",
-      "slidesCount": 15,
+      "readingTime": "15 分鐘完整簡報",
+      "slidesCount": 20,
       "svgCount": 8,
       "promptsCount": 0,
       "coverSvg": "assets/svg/codex-fig-01-positioning-architecture.svg",
@@ -150,11 +218,36 @@
         }
       ],
       "modules": [
-        { "range": "P01–P04", "name": "定位邊界・入口避坑・指令與記憶", "desc": "AI 工程師定位、三類紅綠燈、新手 8 坑清單、5 要素指令與 AGENTS.md", "slide": 1 },
-        { "range": "P05–P07", "name": "安全沙箱・並行長任務・擴展生態", "desc": "三色資料分級、三層沙箱、本地/雲端、多智能體並行、插件/Skill/MCP", "slide": 5 },
-        { "range": "P08–P10", "name": "爆款交付：PPT・網頁・視頻・小工具", "desc": "PPT/落地頁/動態圖表、短視頻與海報批量產出、3 分鐘本地專屬小工具", "slide": 8 },
-        { "range": "P11–P13", "name": "批處理・雙瀏覽器・知識庫與 Skill", "desc": "Excel 合併、雙瀏覽器分流、Obsidian 知識庫、SKILL.md 漸進式加載封裝", "slide": 11 },
-        { "range": "P14–P15", "name": "GitHub 開發閉環與三書聯動行動", "desc": "接活寫碼、測試驅動、@codex 審查與 Triggers 自動接單、三書合體行動", "slide": 14 }
+        {
+          "range": "P01–P04",
+          "name": "AI 工程師定位・四大界面與三分層",
+          "desc": "能力邊界三色燈、多端與 Plus 起步、新手 8 坑與「追求目標/計劃模式」",
+          "slide": 1
+        },
+        {
+          "range": "P05–P09",
+          "name": "五要素指令・安全沙箱・Automations",
+          "desc": "AGENTS.md 雙層記憶、案例 9 精煉提綱、三層沙箱、多智能體與定時收件箱",
+          "slide": 5
+        },
+        {
+          "range": "P10–P14",
+          "name": "生態擴充・一稿多用與五要素防亂碼",
+          "desc": "插件/Skill/MCP 分流、PPT/落地頁/短視頻/海報五要素防亂碼對話局改",
+          "slide": 10
+        },
+        {
+          "range": "P15–P17",
+          "name": "自造小工具・批處理與 Obsidian 知識庫",
+          "desc": "3 分鐘造本地工具 5 原則、Excel 合併、瀏覽器防越線與知識後臺",
+          "slide": 15
+        },
+        {
+          "range": "P18–P20",
+          "name": "Skill 封裝・TDD 原生測試與三書合體",
+          "desc": "SKILL.md 模板、@codex 與 Triggers、案例 90 驗收＋Node assert、總結行動",
+          "slide": 18
+        }
       ]
     },
     {
@@ -168,9 +261,9 @@
       "category": "agent-practice",
       "categoryLabel": "AI 工具實戰與自動化",
       "status": "published",
-      "badge": "最新上架",
-      "readingTime": "10 分鐘完整簡報",
-      "slidesCount": 15,
+      "badge": "已完整上架",
+      "readingTime": "15 分鐘完整簡報",
+      "slidesCount": 20,
       "svgCount": 8,
       "promptsCount": 0,
       "coverSvg": "assets/svg/ima-fig-01-dual-wing-architecture.svg",
@@ -198,17 +291,115 @@
         }
       ],
       "modules": [
-        { "range": "P01–P04", "name": "三角範式・IRAP 架構・3+1 與公腦", "desc": "copilot vs WorkBuddy、IRAP 四層動態架構、知識流向與 15× 團隊公腦", "slide": 1 },
-        { "range": "P05–P06", "name": "WorkBuddy 六大能力與三級記憶", "desc": "空間/時間/協作/技能/輸出/記憶全景、四檔初始化與 50% 換窗線", "slide": 5 },
-        { "range": "P07–P08", "name": "四象限篩選・精準指令・取用存閉環", "desc": "MVP 高頻低複雜任務、四要素模板與增強元提示詞、RAG 標籤限縮", "slide": 7 },
-        { "range": "P09–P11", "name": "Skill 三層漸進・專家團與駕駛艙", "desc": "description 觸發秘訣、開源 Skill 清單、1+N 專家團拓撲與數據視圖系統", "slide": 9 },
-        { "range": "P12–P15", "name": "四大職業產線・雙腦循環・四書行動", "desc": "職場/顧問/教師/自媒體產線、知識付費 2.0、雙腦循環與四書落地", "slide": 12 }
+        {
+          "range": "P01–P04",
+          "name": "雙翼範式・IRAP 規則卡與 Inbox 上限",
+          "desc": "copilot vs WorkBuddy、做飯類比、20 份週五清空鐵則與無路徑檢索",
+          "slide": 1
+        },
+        {
+          "range": "P05–P08",
+          "name": "3+1 閉環・空間治理・微信遙控與共寫",
+          "desc": "Teams 15× 公腦、WorkBuddy 6 能力、workspace-governance、ClawBot 與 V5.3.5 同屏",
+          "slide": 5
+        },
+        {
+          "range": "P09–P12",
+          "name": "記憶養成・四象限 MVP・四鐵律防幻覺",
+          "desc": "三級記憶與 50% 換窗、高頻低複雜 MVP、20 頁年終 PPT 佔位符與溯源規範",
+          "slide": 9
+        },
+        {
+          "range": "P13–P16",
+          "name": "Skill 漸進加載・專家團與睿行駕駛艙",
+          "desc": "三層按需載入、MCP 腦手協同、1+N 拓撲與 200 人製造業「1+6+2」9 表系統",
+          "slide": 13
+        },
+        {
+          "range": "P17–P20",
+          "name": "四大職業產線・雙腦循環・多書整合",
+          "desc": "職場/顧問/教研/自媒體產線、知識付費 2.0、雙腦底座與團隊落地步驟",
+          "slide": 17
+        }
       ]
     },
     {
       "id": "ai-005",
-      "slug": "ai-leadership-agent-governance",
+      "slug": "agent-skills-guxiao",
       "code": "AI-05",
+      "title": "《圖解 Agent Skills：從零構建 AI 技能庫與多場景實戰》",
+      "subtitle": "從 SKILL.md 漸進式披露、OpenCode/TRAE 流水線、扣子零代碼到 OpenClaw 7×24 飛書多 Agent 團隊",
+      "author": "顧曉｜電子工業出版社（2026-04）",
+      "sourceMeta": "ISBN 9787121526046・全書 96 千字・推薦序＋前言＋7 章・8 張原書重繪 SVG",
+      "category": "agent-practice",
+      "categoryLabel": "AI 工具實戰與自動化",
+      "status": "published",
+      "badge": "最新完整上架",
+      "readingTime": "15 分鐘完整簡報",
+      "slidesCount": 20,
+      "svgCount": 8,
+      "promptsCount": 0,
+      "coverSvg": "assets/svg/skills-fig-01-book-architecture.svg",
+      "deckUrl": "decks/agent-skills.html",
+      "publishedDate": "2026-12-03",
+      "coreThesis": "AI 時代的分水嶺不在會幾個工具，而在能否將重複提示詞與專家經驗封裝成標準化、可複用、可組合的 Agent Skill 單元；藉助漸進式披露三級加載壓低 Token 開銷，並橫跨 OpenCode、TRAE、扣子（Coze）與 OpenClaw 自託管平台實現 7×24 多 Agent 飛書團隊協同。",
+      "keyPillars": [
+        "SKILL.md（YAML 元數據＋≤500行正文）× 漸進式披露三級按需加載與 Prompt/Skill/MCP 三角定位",
+        "五大社區必裝開源技能（find-skills、skill-creator、辦公四件套、frontend-design、remotion）",
+        "好技能 6 大設計黃金原則（禁嵌套、腳本自癒、雙 Agent 演化）× TRAE 5 技能內容生產流水線",
+        "扣子一句話造技能＋OpenClaw 六配置檔與 Cron/Heartbeat 7×24 飛書五角色 Multi-Agent 團隊"
+      ],
+      "teamActions": [
+        {
+          "action": "盤點團隊日常反覆輸入 3 次以上的提示詞，依標準目錄結構封裝為團隊首個 SKILL.md（正文 ≤500 行、第三人稱觸發詞）。",
+          "owner": "技能化沉澱試點"
+        },
+        {
+          "action": "全組統一安裝 find-skills、skill-creator 與辦公四件套（docx/xlsx/pptx/pdf）；非技術人員從扣子一句話公式與外部 .skill 洗標入手。",
+          "owner": "跨職能開箱上線"
+        },
+        {
+          "action": "嚴守三大紅線邊界：技能公開發布前必做客戶與密鑰脫敏，多 Agent 團隊按角色切分獨立 workspace-<id> 防止上下文污染。",
+          "owner": "安全與團隊治理"
+        }
+      ],
+      "modules": [
+        {
+          "range": "P01–P05",
+          "name": "起源痛點・Skill/Prompt/MCP 三角",
+          "desc": "Claude Code 痛點、Agent 困境突破、Prompt「說」/Skill「做」/MCP「連」對照",
+          "slide": 1
+        },
+        {
+          "range": "P06–P08",
+          "name": "SKILL.md 構造與漸進式三級加載",
+          "desc": "YAML 必填欄位、scripts/references 無嵌套規範、Level 1-3 餐廳類比與三大優勢",
+          "slide": 6
+        },
+        {
+          "range": "P09–P12",
+          "name": "OpenCode 五大技能・6 鐵則與 TRAE",
+          "desc": "find-skills/skill-creator/辦公套件、6 大設計鐵則、腳本自癒與 5 技能產線",
+          "slide": 9
+        },
+        {
+          "range": "P13–P16",
+          "name": "扣子四大場景・OpenClaw 7×24 引擎",
+          "desc": "文言文/多類報告/繪本/目標管理、OpenClaw 6 設定檔、Cron vs Heartbeat 與部署",
+          "slide": 13
+        },
+        {
+          "range": "P17–P20",
+          "name": "飛書多 Agent 團隊・邊界與五書整合",
+          "desc": "6 大飛書場景、5 機器人隔離團隊、三大紅線、四步閉環與五書落地藍圖",
+          "slide": 17
+        }
+      ]
+    },
+    {
+      "id": "ai-006",
+      "slug": "ai-leadership-agent-governance",
+      "code": "AI-06",
       "title": "《AI 時代領導力・人才轉型與 Agent 治理專題》",
       "subtitle": "預留擴充席位｜整合 A2.9.2 既有 5 篇深度洞見（VISTA、80/20、FDE、李宏毅三能力）",
       "author": "孫憶明・AIA 陳伶志・精誠・李宏毅・一天一AI 調查彙整",
@@ -217,7 +408,7 @@
       "categoryLabel": "AI 領導力與 Agent 治理",
       "status": "planned",
       "badge": "預留擴充席位",
-      "readingTime": "待製作 10 分鐘簡報",
+      "readingTime": "待製作 15 分鐘簡報",
       "slidesCount": 0,
       "svgCount": 0,
       "promptsCount": 0,
@@ -230,25 +421,25 @@
       "modules": []
     },
     {
-      "id": "ai-006",
-      "slug": "dedao-ai-learning-circle",
-      "code": "AI-06",
-      "title": "《得到：AI 學習圈》實戰案例與工作流合輯",
-      "subtitle": "預留擴充席位｜工作區「得到：AI學習圈」課程精華與團隊落地劇本",
-      "author": "待匯入課程筆記與實戰案例",
-      "sourceMeta": "預留擴充槽位（對應工作區「得到：AI學習圈」目錄）",
-      "category": "community-notes",
-      "categoryLabel": "共學專題與課程精選",
+      "id": "ai-007",
+      "slug": "ai-leadership-agent-governance",
+      "code": "AI-07",
+      "title": "《AI 時代領導力・人才轉型與 Agent 治理專題》",
+      "subtitle": "預留擴充席位｜整合 A2.9.2 既有 5 篇深度洞見（VISTA、80/20、FDE、李宏毅三能力）",
+      "author": "孫憶明・AIA 陳伶志・精誠・李宏毅・一天一AI 調查彙整",
+      "sourceMeta": "預留擴充槽位（對應工作區 A2.9.2 AI學習知識庫.md #001–#005）",
+      "category": "leadership-agent",
+      "categoryLabel": "AI 領導力與 Agent 治理",
       "status": "planned",
       "badge": "預留擴充席位",
-      "readingTime": "待製作 10 分鐘簡報",
+      "readingTime": "待製作 15 分鐘簡報",
       "slidesCount": 0,
       "svgCount": 0,
       "promptsCount": 0,
       "coverSvg": "",
       "deckUrl": "#",
       "publishedDate": "預留中",
-      "coreThesis": "此席位預留予「得到：AI學習圈」專題整理，將零散課程萃取為麥肯錫結構化導讀與團隊標準作業流程（SOP）提示模板。",
+      "coreThesis": "此席位預留予團隊 AI 轉型與管理專題，聚焦「會用 AI 只是 80 分，最後 20 分在定義問題與判斷」、「帶 AI Agent 要會出題・驗收・監督」及「從天天用到建立固定工作流（16% 門檻）」。",
       "keyPillars": [],
       "teamActions": [],
       "modules": []

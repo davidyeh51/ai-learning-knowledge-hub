@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>《學習助手：AI賦能學習詳解》10 分鐘麥肯錫導讀簡報｜AI 學習知識庫</title>
+  <title>《學習助手：AI賦能學習詳解》15 分鐘麥肯錫導讀簡報｜AI 學習知識庫</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -13,25 +13,26 @@
 </head>
 <body class="deck-page">
 
-  <!-- ==================== 15 頁麥肯錫 10 分鐘簡報（免金鑰直接開啟） ==================== -->
+  <!-- ==================== 20 頁麥肯錫 15 分鐘簡報（免金鑰直接開啟） ==================== -->
   <div id="protectedAppRoot" style="display:flex;flex-direction:column;min-height:100vh;">
 
     <header class="deck-toolbar">
       <div class="deck-toolbar-left">
         <a href="../index.html" class="deck-back-link">← 返回 AI 學習知識庫</a>
-        <span class="deck-doc-title">AI-01｜《學習助手：AI賦能學習詳解》10 分鐘麥肯錫導讀</span>
-        <span id="slideCounter" class="pill pill-gold">第 1 / 15 頁</span>
+        <span class="deck-doc-title">AI-01｜《學習助手：AI賦能學習詳解》15 分鐘麥肯錫導讀</span>
+        <span id="slideCounter" class="pill pill-gold">第 1 / 20 頁</span>
       </div>
       <div class="deck-toolbar-right">
-        <button id="deckTimerBtn" type="button" class="timer-badge" title="點擊開始／暫停 10 分鐘簡報計時（每頁約 40 秒）">▶ 10分簡報 10:00</button>
+        <button id="deckTimerBtn" type="button" class="timer-badge" title="點擊開始／暫停 15 分鐘簡報計時（每頁約 45 秒）">▶ 15分簡報 15:00</button>
         <button id="deckTimerResetBtn" type="button" class="deck-btn" title="重設計時器">↺</button>
         <button id="openDeckSearchBtn" type="button" class="deck-btn" title="簡報內關鍵字搜尋（快捷鍵 /）">🔍 搜尋 (/)</button>
-        <button id="openOverviewBtn" type="button" class="deck-btn" title="15 頁總覽跳頁（快捷鍵 G）">⊞ 總覽 (G)</button>
+        <button id="openOverviewBtn" type="button" class="deck-btn" title="20 頁總覽跳頁（快捷鍵 G）">⊞ 總覽 (G)</button>
         <button id="toggleNotesBtn" type="button" class="deck-btn deck-btn--active" title="開關三段式講稿（快捷鍵 N）">📝 講稿 (N)</button>
+        <button id="presenterViewBtn" type="button" class="deck-btn" title="開啟雙螢幕 PowerPoint 演講者視圖 (P)">🖥️ 演講者</button>
         <button id="fullscreenBtn" type="button" class="deck-btn">⛶ 全螢幕</button>
       </div>
     </header>
-    <div class="progress-track"><div id="deckProgressFill" class="progress-fill" style="width:6.67%;"></div></div>
+    <div class="progress-track"><div id="deckProgressFill" class="progress-fill" style="width:5%;"></div></div>
 
     <main class="deck-workspace">
       <div class="slide-stage">
@@ -43,7 +44,7 @@
           data-note-transition="接下來我們先用一張麥肯錫架構圖，鳥瞰全書 11 章與 40 組提示詞如何環環相扣。">
           <div class="slide-head">
             <div class="slide-meta-row">
-              <span class="slide-eyebrow">SLIDE 01 · EXECUTIVE COVER BRIEFING｜10 分鐘精華導讀</span>
+              <span class="slide-eyebrow">SLIDE 01 · EXECUTIVE COVER BRIEFING｜15 分鐘精華導讀</span>
               <span class="archetype-tag">封面・核心主張</span>
             </div>
             <h1 class="action-title">《學習助手：AI 賦能學習詳解》—— AI 時代的學習差距，在於能否用提示詞調用人類經典學習方法</h1>
@@ -75,7 +76,7 @@
           </div>
           <div class="slide-foot">
             <span>Source：莊海湛《學習助手：AI賦能學習詳解》版權頁、推薦序、前言與本書使用說明</span>
-            <span>P01 / 15</span>
+            <span>P01 / 20</span>
           </div>
         </section>
 
@@ -101,7 +102,7 @@
           </div>
           <div class="slide-foot">
             <span>Source：依《學習助手：AI賦能學習詳解》第 1–11 章與附錄架構原創重繪</span>
-            <span>P02 / 15</span>
+            <span>P02 / 20</span>
           </div>
         </section>
 
@@ -154,7 +155,45 @@
           </div>
           <div class="slide-foot">
             <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 1.1–1.6 節（含圖 1.1、圖 1.2）</span>
-            <span>P03 / 15</span>
+            <span>P03 / 20</span>
+          </div>
+        </section>
+
+                <!-- ==================== EXPANSION: CH1 PROMPT OPTIMIZATION ==================== -->
+        <section class="slide"
+          data-note-conclusion="好的提問不是靠靈感，而是透過『角色設定＋生活類比＋輸出形式＋禁止項目』4 步策略，把 AI 回答感染力與精準度一次拉高。"
+          data-note-detail="莊海湛第 1.3–1.6 節指出，面對同樣的數學函數問題，表層問法只會得到課本定義；改用『用奶茶店的價格—容量對照表解釋函數關係』立刻建立生活直覺。再搭配提取關鍵詞、搭建知識框架與從被動查答案轉為主動對話三步，就能練就 AI 時代的核心框架思維。"
+          data-note-transition="打好底層機制與 10 種優化心法後，第 2 章直接拆解從入門到結構化的四層提問階梯。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 04 · CHAPTER 1.3–1.6｜提示詞優化策略與拼圖框架思維</span>
+              <span class="archetype-tag">版型 5：因果鏈解析</span>
+            </div>
+            <h2 class="action-title">把「泛泛提問」改成「生活類比＋關鍵詞拼圖框架」，能立刻讓 DeepSeek 講人話且不偏題</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--navy">
+                <h4>🥤 第 1.3–1.4 節：提示詞前後對比實測</h4>
+                <ul>
+                  <li><strong>表層低效提問</strong>：「請解釋數學函數是什麼？」→ 只會輸出抽象定義，難以連結生活經驗。</li>
+                  <li><strong>生活場景改寫</strong>：「用<strong>奶茶店的【價格—容量】對照表</strong>解釋函數關係」→ 一眼看懂自變量與因變量的唯一對應。</li>
+                  <li><strong>表達感染力躍升</strong>：指定比喻載體＋視覺化表格後，對話品質與理解效率顯著翻倍。</li>
+                </ul>
+              </div>
+              <div class="card card--accent">
+                <h4>🧩 第 1.6 節：拼圖大師的「框架三動作」</h4>
+                <ul>
+                  <li><strong>動作一・提取關鍵詞</strong>：開始學新章節前，先定位代表核心概念的少數高密度詞彙，絕不整段硬啃。</li>
+                  <li><strong>動作二・鎖定定位與關聯</strong>：就像拼圖先拼邊框再補色塊，用框架釐清「誰是因、誰是果、誰舉例」。</li>
+                  <li><strong>動作三・從被動搜變主動問</strong>：帶著自身薄弱點與目標反向追問 AI，強迫模型配合你的進度調度知識。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 1.3–1.6 節（L311–L669）</span>
+            <span>P04 / 20</span>
           </div>
         </section>
 
@@ -165,7 +204,7 @@
           data-note-transition="學會單輪精準提問後，如何進一步讓 AI 自我反思糾錯、甚至化身 24 小時蘇格拉底式家教？我們看第 2.5 節與第 3 章。">
           <div class="slide-head">
             <div class="slide-meta-row">
-              <span class="slide-eyebrow">SLIDE 04 · CHAPTER 2.1–2.4｜精準提問的藝術與提示詞五要素</span>
+              <span class="slide-eyebrow">SLIDE 05 · CHAPTER 2.1–2.4｜精準提問的藝術與提示詞五要素</span>
               <span class="archetype-tag">版型 4：連鎖論法</span>
             </div>
             <h2 class="action-title">從「泛提問」躍升至「結構＋角色扮演」，搭配通用五要素與點線面體網消除 AI 空話</h2>
@@ -194,7 +233,7 @@
           </div>
           <div class="slide-foot">
             <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 2.1–2.4 節（重繪圖 1.2、圖 2.1、圖 2.3）</span>
-            <span>P04 / 15</span>
+            <span>P05 / 20</span>
           </div>
         </section>
 
@@ -205,7 +244,7 @@
           data-note-transition="除了對話式理解，第 3.3–3.8 節與第 4 章更提供了多種『知識輸出與實戰檢驗』工具，下一頁我們用對立論法比較傳統與 AI 實戰做法。">
           <div class="slide-head">
             <div class="slide-meta-row">
-              <span class="slide-eyebrow">SLIDE 05 · CHAPTER 2.5 &amp; 3.2｜元敘事提示詞 × 智能導師引擎</span>
+              <span class="slide-eyebrow">SLIDE 06 · CHAPTER 2.5 &amp; 3.2｜元敘事提示詞 × 智能導師引擎</span>
               <span class="archetype-tag">版型 5：麥肯錫論法</span>
             </div>
             <h2 class="action-title">「元敘事四步反思」讓 AI 思考開掛，「智能導師 Prompt」將布魯姆六層認知自動化</h2>
@@ -220,7 +259,7 @@
           </div>
           <div class="slide-foot">
             <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 2.5 節與第 3.2 節</span>
-            <span>P05 / 15</span>
+            <span>P06 / 20</span>
           </div>
         </section>
 
@@ -231,7 +270,7 @@
           data-note-transition="掌握互動理解與實戰出題後，全書最關鍵的方法論槓桿在第 5 章：如何把人類四大經典思維模型直接封裝進提示詞？">
           <div class="slide-head">
             <div class="slide-meta-row">
-              <span class="slide-eyebrow">SLIDE 06 · CHAPTER 3 &amp; 4｜知識理解工具箱與實戰運用轉型</span>
+              <span class="slide-eyebrow">SLIDE 07 · CHAPTER 3 &amp; 4｜知識理解工具箱與實戰運用轉型</span>
               <span class="archetype-tag">版型 6：對立論法</span>
             </div>
             <h2 class="action-title">把「直接要標準答案」翻轉為「先作答後解析 ＋ 多角辯論」，才能將知識內化為真實能力</h2>
@@ -274,7 +313,45 @@
           </div>
           <div class="slide-foot">
             <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 3.2–3.8 節與第 4.1–4.5 節</span>
-            <span>P06 / 15</span>
+            <span>P07 / 20</span>
+          </div>
+        </section>
+
+                <!-- ==================== EXPANSION: CH3.5-3.6 MARKDOWN & 4-FOLD ==================== -->
+        <section class="slide"
+          data-note-conclusion="把厚重教材請 AI 轉成 Markdown 邏輯樹狀骨架，再搭配『四重結構』串聯左腦邏輯與右腦聯想，才能從看懂走向創新遷移。"
+          data-note-detail="第 3.5 節示範如何以『知識管理專家』角色將初二物理《光》一章一鍵輸出為層次分明的 Markdown 框架（光的本質→反射定律→折射規律）。第 3.6 節提出『四重知識歸納助手』：第一重提取核心意義、第二重右腦多重聯想拓展、第三重核實真實數據來源、第四重對每個結論十遍確認防幻覺。"
+          data-note-transition="看透概念結構與左右腦並用技巧後，第 5 章把數十位學習大師驗證過的經典思維模型裝進提示詞。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 08 · CHAPTER 3.5–3.6｜Markdown 教材結構化 × 四重左右腦聯想</span>
+              <span class="archetype-tag">版型 3：結合論法</span>
+            </div>
+            <h2 class="action-title">一鍵將課本轉為 Markdown 邏輯樹，再用「四重知識歸納助手」同步鍛鍊左腦邏輯與右腦聯想</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--teal">
+                <h4>🌲 3.5 教材知識點轉 Markdown 邏輯樹</h4>
+                <ul>
+                  <li><strong>指令設計</strong>：設定 AI 為「知識管理專家」，要求以 Markdown 分層輸出章節脈絡（並開啟聯網核對課標）。</li>
+                  <li><strong>物理《光》實例</strong>：自動歸納「一、光的本質（電磁波／直線傳播）→ 二、反射定律 → 三、折射規律」。</li>
+                  <li><strong>直接價值</strong>：可直接貼入 Obsidian 或思維導圖工具生成大綱，3 分鐘掌握整章知識點座標。</li>
+                </ul>
+              </div>
+              <div class="card card--gold">
+                <h4>🧠 3.6 「四重結構」左右腦聯想實戰法</h4>
+                <ul>
+                  <li><strong>第一重（左腦核心）</strong>：提煉輸入詞句的本質定義並解釋（如「書讀百遍」vs「下筆如有神」的因果）。</li>
+                  <li><strong>第二重（右腦聯想）</strong>：發散至多領域隱喻（例如蝴蝶效應在氣象、金融與文學的跨界意義）。</li>
+                  <li><strong>第三、四重（事實把關）</strong>：要求標註真實數據出處（無則跳過禁瞎編），並對每點核驗確認十遍。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 3.5–3.6 節（L2237–L2429）</span>
+            <span>P08 / 20</span>
           </div>
         </section>
 
@@ -285,7 +362,7 @@
           data-note-transition="除了訓練技能與深度閱讀，遇到嚴重拖延或死背不理解該怎麼辦？下一頁看第 5 章另外兩大王牌：POA 行動力公式與第一性原理。">
           <div class="slide-head">
             <div class="slide-meta-row">
-              <span class="slide-eyebrow">SLIDE 07 · CHAPTER 5.1–5.3｜經典思維模型（上）：刻意練習 × SQ3R</span>
+              <span class="slide-eyebrow">SLIDE 09 · CHAPTER 5.1–5.3｜經典思維模型（上）：刻意練習 × SQ3R</span>
               <span class="archetype-tag">版型 4：連鎖論法</span>
             </div>
             <h2 class="action-title">在提示詞中直接點名「刻意練習」與「SQ3R」，省去多年試錯即刻調用大師級學習法</h2>
@@ -307,7 +384,7 @@
           </div>
           <div class="slide-foot">
             <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 5.1–5.3 節（重繪圖 5.1、圖 5.2）</span>
-            <span>P07 / 15</span>
+            <span>P09 / 20</span>
           </div>
         </section>
 
@@ -318,7 +395,7 @@
           data-note-transition="手握四大經典模型後，第 6 章教我們如何用三段式模板把它們落實成每天可執行的學習計劃與時間管理表。">
           <div class="slide-head">
             <div class="slide-meta-row">
-              <span class="slide-eyebrow">SLIDE 08 · CHAPTER 5.4–5.5｜經典思維模型（下）：POA 行動力 × 第一性原理</span>
+              <span class="slide-eyebrow">SLIDE 10 · CHAPTER 5.4–5.5｜經典思維模型（下）：POA 行動力 × 第一性原理</span>
               <span class="archetype-tag">版型 1：一對一論法</span>
             </div>
             <h2 class="action-title">以 POA 公式縮小目標破除拖延，用第一性原理三步驟從本質重構學習方式</h2>
@@ -360,7 +437,7 @@
           </div>
           <div class="slide-foot">
             <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 5.4–5.5 節（含圖 5.3、5.4、5.5 與 SMART 實例）</span>
-            <span>P08 / 15</span>
+            <span>P10 / 20</span>
           </div>
         </section>
 
@@ -371,7 +448,7 @@
           data-note-transition="有了個人化學習計劃後，進入日常執行現場——聽課、寫作業、刷題與大考前焦慮怎麼解？下一頁進入第 7 章。">
           <div class="slide-head">
             <div class="slide-meta-row">
-              <span class="slide-eyebrow">SLIDE 09 · CHAPTER 6｜智能學習規劃與動態時間管理閉環</span>
+              <span class="slide-eyebrow">SLIDE 11 · CHAPTER 6｜智能學習規劃與動態時間管理閉環</span>
               <span class="archetype-tag">版型 5：麥肯錫論法</span>
             </div>
             <h2 class="action-title">「人物定位＋需求分析＋執行步驟」三段模板，將靜態計劃升級為動態反饋時間系統</h2>
@@ -393,7 +470,7 @@
           </div>
           <div class="slide-foot">
             <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 6.1–6.5 節（重繪圖 6.1、圖 6.2）</span>
-            <span>P09 / 15</span>
+            <span>P11 / 20</span>
           </div>
         </section>
 
@@ -404,7 +481,7 @@
           data-note-transition="流程優化後，真正的提分引擎來自『錯題分析』與『跨領域自學』，這正是第 8 章與第 9 章的主題。">
           <div class="slide-head">
             <div class="slide-meta-row">
-              <span class="slide-eyebrow">SLIDE 10 · CHAPTER 7｜聽課・作業・刷題・應試全流程優化</span>
+              <span class="slide-eyebrow">SLIDE 12 · CHAPTER 7｜聽課・作業・刷題・應試全流程優化</span>
               <span class="archetype-tag">版型 6：對立論法</span>
             </div>
             <h2 class="action-title">寫明「做不到什麼」的硬限制，搭配 NLP 六層心態解碼與反問驗收，讓全流程真正落地</h2>
@@ -438,7 +515,50 @@
           </div>
           <div class="slide-foot">
             <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 7.1–7.5 節</span>
-            <span>P10 / 15</span>
+            <span>P12 / 20</span>
+          </div>
+        </section>
+
+                <!-- ==================== EXPANSION: CH7 LAYERED CLASSROOM & CH4.2 ESSAY GRADING ==================== -->
+        <section class="slide"
+          data-note-conclusion="AI 學習工具絕非『一套模板打天下』，基礎薄弱、中等生與學霸必須配置截然不同的提示詞處方；寫作練習也能藉助 AI 量化四維評分。"
+          data-note-detail="第 7 章依程度開立分層處方：對基礎較弱且無手機的學生，提示詞明訂禁用抽象健康說教、限 5 步內具體動作；對照抄板書的中等生，導入箭頭因果／+/-符號筆記；對學霸則在課前 3-5 分鐘記錄疑問並在課中畫動態思維導圖。第 4.2 節並設計 0-15 分『語言表達＋結構＋情感真實性＋微調改寫句』作文評分官。"
+          data-note-transition="搞定日常聽課與寫作批改後，第 8、9 章將示範如何管理錯題數據並快速攻克全新陌生領域。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 13 · CHAPTER 7 &amp; 4.2｜聽課分層處方（三層學生）× AI 作文四維評分</span>
+              <span class="archetype-tag">版型 4：矩陣分類</span>
+            </div>
+            <h2 class="action-title">針對基礎・中等・學霸設計三套差異化聽課 Prompt，並用四維量化評分快速拉升寫作力</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-3">
+              <div class="card card--navy">
+                <h4>1. 基礎與中等生聽課處方</h4>
+                <ul>
+                  <li><strong>硬限制約束</strong>：寫明「在學校不能上網與用手機」「不要給早睡多運動這類空話」。</li>
+                  <li><strong>符號精簡筆記</strong>：嚴禁照抄黑板，改用「→」標因果、「+/-」標優缺點，「?」標待查點。</li>
+                </ul>
+              </div>
+              <div class="card card--accent">
+                <h4>2. 學霸級聽課優化方案</h4>
+                <ul>
+                  <li><strong>課前 3–5 分鐘預覽</strong>：帶著名確疑問進教室，專注聽講找答案。</li>
+                  <li><strong>動態思維導圖</strong>：即時串聯跨章節關聯，課後 5 分鐘速覆盤填補問號。</li>
+                </ul>
+              </div>
+              <div class="card card--teal">
+                <h4>3. 第 4.2 節 AI 作文量化批改</h4>
+                <ul>
+                  <li><strong>四維給分</strong>：語言表達（0–15 分）、結構中心、情感真實性、立意深度逐項拆解。</li>
+                  <li><strong>微調示範</strong>：點名第幾段詞彙生硬、提供修辭替換例句與段落過渡句。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 4.2 節、第 7 章（L2703–L2855、L4950–L5050）</span>
+            <span>P13 / 20</span>
           </div>
         </section>
 
@@ -449,7 +569,7 @@
           data-note-transition="能自學、能跨界之後，最後兩章解決所有學習者最痛的瓶頸：如何真正記住不遺忘（Ch10），以及如何寫出會思考的筆記（Ch11）。">
           <div class="slide-head">
             <div class="slide-meta-row">
-              <span class="slide-eyebrow">SLIDE 11 · CHAPTER 8 &amp; 9｜錯題數據管理 × 陌生領域自學與跨界整合</span>
+              <span class="slide-eyebrow">SLIDE 14 · CHAPTER 8 &amp; 9｜錯題數據管理 × 陌生領域自學與跨界整合</span>
               <span class="archetype-tag">版型 4：連鎖論法</span>
             </div>
             <h2 class="action-title">錯題五步頻率統計消除盲點，跨界五步與 7 天速成法打通陌生領域並對標頂級專家</h2>
@@ -464,7 +584,7 @@
           </div>
           <div class="slide-foot">
             <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 8.1–8.4 節與第 9.1–9.4 節（重繪圖 9.1–9.3）</span>
-            <span>P11 / 15</span>
+            <span>P14 / 20</span>
           </div>
         </section>
 
@@ -475,7 +595,7 @@
           data-note-transition="記住單點知識後，如何將整堂課、整本書系統沉澱為可複習的筆記資產？接下來看第 11 章：當康奈爾筆記法遇見 AI。">
           <div class="slide-head">
             <div class="slide-meta-row">
-              <span class="slide-eyebrow">SLIDE 12 · CHAPTER 10｜世界記憶大師實戰：重塑記憶與三大記憶術</span>
+              <span class="slide-eyebrow">SLIDE 15 · CHAPTER 10｜世界記憶大師實戰：重塑記憶與三大記憶術</span>
               <span class="archetype-tag">版型 7：比較論法</span>
             </div>
             <h2 class="action-title">破解「沒畫面、沒感覺、沒聯繫、沒複習、沒條理」五大忘因，用 AI 批量生成右腦記憶鉤子</h2>
@@ -497,7 +617,50 @@
           </div>
           <div class="slide-foot">
             <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 10.1–10.7 節（重繪圖 10.1–10.6）</span>
-            <span>P12 / 15</span>
+            <span>P15 / 20</span>
+          </div>
+        </section>
+
+                <!-- ==================== EXPANSION: CH10 MEMORY METHODS STEP-BY-STEP ==================== -->
+        <section class="slide"
+          data-note-conclusion="把記憶大師腦中的連鎖串聯、故事聯想與記憶宮殿三套絕技交給 AI 生成素材，一般人五分鐘也能記住整串跨章考點。"
+          data-note-detail="莊海湛（世界記憶大師）在第 10.2–10.7 節拆解三法具體步驟：連鎖記憶法用四步把『牛奶→雞蛋→麵包→蘋果→花生醬』串成誇張動作鏈，並設初級（形象詞90%/抽象10%）、中級（70%/30%）、高級（50%/50%）5分鐘訓練營；記憶宮殿四步則選定家居 N 字路線、抓鞋櫃/沙發/檯燈作定點掛鉤，另附英語單詞拆字聯想表與課文分鏡。"
+          data-note-transition="記牢右腦視覺畫面之後，第 11 章將接上經典的『康奈爾筆記法』，完成從記憶到歸納的最後一塊拼圖。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 16 · CHAPTER 10.2–10.7｜連鎖・故事・記憶宮殿步驟 × 分級詞彙訓練營</span>
+              <span class="archetype-tag">版型 6：步驟流</span>
+            </div>
+            <h2 class="action-title">用 AI 生成「誇張連鎖畫面＋家居 N 字記憶宮殿」，5 分鐘限時練出高保留率記憶力</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-3">
+              <div class="card card--gold">
+                <h4>🔗 10.2 連鎖與故事記憶四步</h4>
+                <ul>
+                  <li><strong>四步驟</strong>：列清單 → 創誇張圖像 → 兩兩視覺連接 → 口頭複述串聯。</li>
+                  <li><strong>實例演示</strong>：牛奶長腳跑進雞蛋籃 → 麵包超人救起 → 掉進蘋果彈跳床 → 花生醬泳池。</li>
+                </ul>
+              </div>
+              <div class="card card--navy">
+                <h4>🏛️ 10.4 記憶宮殿實操四步</h4>
+                <ul>
+                  <li><strong>選場所鎖路線</strong>：如家裡按順時針或「N 字形」走固定動線。</li>
+                  <li><strong>掛鉤特徵物</strong>：用鞋櫃、大沙發、牆畫、書桌檯燈作記憶樁子存放考點。</li>
+                </ul>
+              </div>
+              <div class="card card--accent">
+                <h4>⏱️ 10.5–10.7 AI 教練分級練</h4>
+                <ul>
+                  <li><strong>三級訓練詞比</strong>：初級（形象 90%／抽象 10%）、中級（70/30）、高級（50/50），限時 5 分鐘。</li>
+                  <li><strong>英語單詞拆字表</strong>：AI 生成中文釋義＋留白格＋拆分圖像聯想故事，邊默寫邊測試。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 10.2–10.7 節（L6700–L7780）</span>
+            <span>P16 / 20</span>
           </div>
         </section>
 
@@ -508,7 +671,7 @@
           data-note-transition="至此全書 11 章精華已全部拆解完畢。下一頁我們拉高視角，用一張圖串聯全書嚴密的論證脈絡。">
           <div class="slide-head">
             <div class="slide-meta-row">
-              <span class="slide-eyebrow">SLIDE 13 · CHAPTER 11｜當康奈爾筆記法遇到 AI</span>
+              <span class="slide-eyebrow">SLIDE 17 · CHAPTER 11｜當康奈爾筆記法遇到 AI</span>
               <span class="archetype-tag">版型 3：結合論法</span>
             </div>
             <h2 class="action-title">康奈爾三區黃金佈局結合「六類提問飛輪」，將被動抄錄筆記升級為主動思考引擎</h2>
@@ -523,7 +686,46 @@
           </div>
           <div class="slide-foot">
             <span>Source：莊海湛《學習助手：AI賦能學習詳解》第 11.1–11.8 節（重繪圖 11.1、圖 11.2）</span>
-            <span>P13 / 15</span>
+            <span>P17 / 20</span>
+          </div>
+        </section>
+
+                <!-- ==================== EXPANSION: APPENDIX 40 PROMPTS & 5-PART FORMULA ==================== -->
+        <section class="slide"
+          data-note-conclusion="本書附錄沉澱了可直接複製貼上的 40 組提示詞，背後共享同一套『指令・背景・數據・輸出・示例』組裝基因。"
+          data-note-detail="附錄《實用提示詞彙總》不只是靜態清單，更揭露撰寫高命中率學習提示詞的五項基本模組：指令（明確任務）、背景信息（年級／科目／目標）、輸入數據（課文或錯題原文）、輸出指示（表格／Markdown／字數）、示例（Few-shot 範本）。讀者可直接微調其中數值適配 DeepSeek、ChatGPT、Kimi 等模型，甚至作為搭建個人學習 Agent 的初始指令庫。"
+          data-note-transition="看完 40 組模組與 11 章方法論後，下一頁我們用一條因果主軸串起全書從輸入到輸出的完整飛輪。">
+          <div class="slide-head">
+            <div class="slide-meta-row">
+              <span class="slide-eyebrow">SLIDE 18 · APPENDIX SYSTEM｜附錄 40 組提示詞矩陣與「五模組組裝公式」</span>
+              <span class="archetype-tag">版型 4：矩陣分類</span>
+            </div>
+            <h2 class="action-title">掌握附錄五要素組裝公式（「指令・背景・數據・輸出・示例」），40 組模板隨拿隨改</h2>
+          </div>
+          <div class="slide-body">
+            <div class="grid-2">
+              <div class="card card--navy">
+                <h4>🧰 撰寫學習 Prompt 的五大通用積木</h4>
+                <ul>
+                  <li><strong>① 指令 (Instruction)</strong>：明確動詞（總結、拆解、對比、模擬批改）。</li>
+                  <li><strong>② 背景 (Context)</strong>：受眾程度（國小／高中／職場新人）與目標。</li>
+                  <li><strong>③ 數據 (Input Data)</strong>：貼入課本原文、考題或作文草稿，避免空談。</li>
+                  <li><strong>④ 輸出 (Format) &amp; ⑤ 示例 (Few-shot)</strong>：限定表格欄位並給一組示範格式。</li>
+                </ul>
+              </div>
+              <div class="card card--teal">
+                <h4>📚 附錄五大高頻提示詞族群（共 40 組）</h4>
+                <ul>
+                  <li><strong>理解類</strong>：概念梳理法、與智者對話（如莊子講大宗師）、四重知識歸納。</li>
+                  <li><strong>導師與規劃類</strong>：鼓勵型 AI 導師（每次只問一題）、30 天路線圖、動態時間表。</li>
+                  <li><strong>應試與記憶類</strong>：作文量化批改官、錯題一週複習表、記憶大師分級訓練營。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="slide-foot">
+            <span>Source：莊海湛《學習助手：AI賦能學習詳解》附錄實用提示詞彙總（L8627–L9487）</span>
+            <span>P18 / 20</span>
           </div>
         </section>
 
@@ -534,7 +736,7 @@
           data-note-transition="最後一頁，我們將全書濃縮為 4 大核心結論，並給出個人與團隊今天就能立刻執行的最小落地行動。">
           <div class="slide-head">
             <div class="slide-meta-row">
-              <span class="slide-eyebrow">SLIDE 14 · ARGUMENT SYNTHESIS｜全書章節論證脈絡串聯</span>
+              <span class="slide-eyebrow">SLIDE 19 · ARGUMENT SYNTHESIS｜全書章節論證脈絡串聯</span>
               <span class="archetype-tag">版型 5：麥肯錫論法</span>
             </div>
             <h2 class="action-title">章節論證脈絡：前一章的產出正是下一章高效運轉的前提，層層疊代出終身學習力</h2>
@@ -560,7 +762,7 @@
           </div>
           <div class="slide-foot">
             <span>Source：全書第 1–11 章邏輯架構原創串聯整理</span>
-            <span>P14 / 15</span>
+            <span>P19 / 20</span>
           </div>
         </section>
 
@@ -568,10 +770,10 @@
         <section class="slide"
           data-note-conclusion="讀完這本書最該立刻做的一件事：挑一個本週要問 AI 的真實難題，補上『身份＋現況＋3 條做不到的限制條件』，再用『元敘事四步法』跑一次並親手驗收。"
           data-note-detail="本頁收斂全書四大核心結論、個人與團隊的三項立即行動，並再次提醒書中 AI 示範對話裡無出處之百分比數字屬『原文未載／未驗證』，應嚴格把關。首頁已完整收錄書末 40 組即用提示詞，隨時可搜尋一鍵複製。"
-          data-note-transition="以上為 10 分鐘完整導讀。歡迎返回知識庫首頁使用全域關鍵字檢索、一鍵複製 40 組提示詞，並在雲端團隊筆記區記錄您的實測心得！">
+          data-note-transition="以上為 15 分鐘完整導讀。歡迎返回知識庫首頁使用全域關鍵字檢索、一鍵複製 40 組提示詞，並在雲端團隊筆記區記錄您的實測心得！">
           <div class="slide-head">
             <div class="slide-meta-row">
-              <span class="slide-eyebrow">SLIDE 15 · SUMMARY, ACTIONS &amp; APPENDIX｜全書總結與落地行動</span>
+              <span class="slide-eyebrow">SLIDE 20 · SUMMARY, ACTIONS &amp; APPENDIX｜全書總結與落地行動</span>
               <span class="archetype-tag">版型 2：並列論法</span>
             </div>
             <h2 class="action-title">全書四大精華結論與今日立即行動：從「偶爾問 AI」升級為「團隊可複製的 AI 學習工作流」</h2>
@@ -610,7 +812,7 @@
           </div>
           <div class="slide-foot">
             <span>Source：莊海湛《學習助手：AI賦能學習詳解》全書總結與附錄（P01–P40）</span>
-            <span>P15 / 15 · END OF BRIEFING</span>
+            <span>P20 / 20 · END OF BRIEFING</span>
           </div>
         </section>
 
@@ -618,7 +820,7 @@
 
       <!-- 3-Part McKinsey Presenter Notes Panel -->
       <aside id="presenterNotesPanel" class="notes-panel">
-        <div class="notes-panel-title">🎤 麥肯錫逐頁三段式講稿備忘錄（按 N 開關｜建議每頁 40 秒）</div>
+        <div class="notes-panel-title">🎤 麥肯錫逐頁三段式講稿備忘錄（按 N 開關｜建議每頁 45 秒）</div>
         <div class="notes-grid">
           <div class="notes-block">
             <strong>① 本頁結論</strong>
@@ -648,7 +850,7 @@
   <div id="overviewModal" class="deck-modal hidden">
     <div class="deck-modal-box">
       <div style="display:flex;justify-content:space-between;align-items:center;">
-        <h3 style="margin:0;color:#051C2C;">15 頁投影片快速總覽（點擊跳轉）</h3>
+        <h3 style="margin:0;color:#051C2C;">20 頁投影片快速總覽（點擊跳轉）</h3>
         <button id="closeOverviewBtn" type="button" class="btn btn-outline btn-sm">關閉 ✕</button>
       </div>
       <div id="overviewGrid" class="overview-grid"></div>

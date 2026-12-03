@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="46" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.4">FIG 08 · MULTI-AGENT FEISHU TEAM &amp; CAPABILITY SYSTEM（第 6.7 &amp; 7 章重繪）</text>
+  <text x="48" y="78" font-size="24" font-weight="800" fill="#051C2C">從單兵走向飛書「五角色協同 AI 團隊」：認清三大邊界，用四步閉環沉澱終身能力體系</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top: Multi-Agent Feishu Team (Ch 6.7) -->
+  <rect x="48" y="112" width="864" height="164" rx="12" fill="#051C2C"/>
+  <text x="68" y="140" font-size="14.5" font-weight="800" fill="#FBBF24">一、第 6.7 節｜基於飛書 5 機器人搭建多 Agent 隔離團隊（避免單體上下文塞爆與降質）</text>
+
+  <!-- Leader Node -->
+  <rect x="68" y="158" width="160" height="98" rx="8" fill="#D97706"/>
+  <text x="148" y="182" text-anchor="middle" font-size="13.5" font-weight="800" fill="#FFFFFF">👑 主管 (Leader)</text>
+  <text x="148" y="204" text-anchor="middle" font-size="11.5" fill="#FFFBEB">主 Agent 統一接入</text>
+  <text x="148" y="222" text-anchor="middle" font-size="11.5" fill="#FFFBEB">統籌拆任務、控進度</text>
+  <text x="148" y="242" text-anchor="middle" font-size="11" fill="#FEF3C7">workspace-leader</text>
+
+  <polygon points="236,204 252,204 252,199 262,207 252,215 252,210 236,210" fill="#38BDF8"/>
+
+  <!-- 4 Specialist Roles -->
+  <rect x="270" y="158" width="146" height="98" rx="8" fill="#0F2942" stroke="#38BDF8"/>
+  <text x="343" y="182" text-anchor="middle" font-size="13" font-weight="800" fill="#38BDF8">📦 產品 (PM)</text>
+  <text x="343" y="204" text-anchor="middle" font-size="11.5" fill="#CBD5E1">需求分析與路線圖</text>
+  <text x="343" y="222" text-anchor="middle" font-size="11.5" fill="#CBD5E1">獨立飛書應用憑證</text>
+  <text x="343" y="242" text-anchor="middle" font-size="11" fill="#7DD3FC">workspace-pm</text>
+
+  <rect x="428" y="158" width="146" height="98" rx="8" fill="#0F2942" stroke="#38BDF8"/>
+  <text x="501" y="182" text-anchor="middle" font-size="13" font-weight="800" fill="#38BDF8">🎨 設計 (UX)</text>
+  <text x="501" y="204" text-anchor="middle" font-size="11.5" fill="#CBD5E1">交互原型與視覺規範</text>
+  <text x="501" y="222" text-anchor="middle" font-size="11.5" fill="#CBD5E1">記憶與上下文隔離</text>
+  <text x="501" y="242" text-anchor="middle" font-size="11" fill="#7DD3FC">workspace-ux</text>
+
+  <rect x="586" y="158" width="146" height="98" rx="8" fill="#0F2942" stroke="#34D399"/>
+  <text x="659" y="182" text-anchor="middle" font-size="13" font-weight="800" fill="#34D399">💻 開發 (Dev)</text>
+  <text x="659" y="204" text-anchor="middle" font-size="11.5" fill="#CBD5E1">技術選型編碼與文檔</text>
+  <text x="659" y="222" text-anchor="middle" font-size="11.5" fill="#CBD5E1">配對審批各自生效</text>
+  <text x="659" y="242" text-anchor="middle" font-size="11" fill="#6EE7B7">workspace-dev</text>
+
+  <rect x="744" y="158" width="148" height="98" rx="8" fill="#0F2942" stroke="#34D399"/>
+  <text x="818" y="182" text-anchor="middle" font-size="13" font-weight="800" fill="#34D399">📣 運營 (Ops)</text>
+  <text x="818" y="204" text-anchor="middle" font-size="11.5" fill="#CBD5E1">反饋分析與推廣營銷</text>
+  <text x="818" y="222" text-anchor="middle" font-size="11.5" fill="#CBD5E1">專屬 SOUL 與工具鏈</text>
+  <text x="818" y="242" text-anchor="middle" font-size="11" fill="#6EE7B7">workspace-ops</text>
+
+  <!-- Bottom Left: 3 Boundaries (Ch 7.2) -->
+  <rect x="48" y="294" width="420" height="222" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="68" y="324" font-size="14.5" font-weight="800" fill="#991B1B">二、第 7.2 節｜成熟用技能必守「三大邊界與約束」</text>
+  <rect x="68" y="340" width="380" height="48" rx="6" fill="#FFFFFF" stroke="#FCA5A5"/>
+  <text x="80" y="360" font-size="12.5" font-weight="800" fill="#991B1B">1. 能力邊界：技能非萬能</text>
+  <text x="80" y="378" font-size="11.5" fill="#450A0A">受限底座模型能力，不能替代高主觀、情感分寸與價值判斷</text>
+  <rect x="68" y="396" width="380" height="48" rx="6" fill="#FFFFFF" stroke="#FCA5A5"/>
+  <text x="80" y="416" font-size="12.5" font-weight="800" fill="#991B1B">2. 組合風險：順序錯與介面衝突</text>
+  <text x="80" y="434" font-size="11.5" fill="#450A0A">「轉文字→總結」顛倒會產空白報告；自建技能未對齊規範會毀損原檔</text>
+  <rect x="68" y="452" width="380" height="48" rx="6" fill="#FFFFFF" stroke="#FCA5A5"/>
+  <text x="80" y="472" font-size="12.5" font-weight="800" fill="#991B1B">3. 數據與隱私紅線：嚴格脫敏</text>
+  <text x="80" y="490" font-size="11.5" fill="#450A0A">禁把敏感業務數據硬編寫進 SKILL.md 公開發布，控制本地讀寫授權</text>
+
+  <!-- Bottom Right: 4-Step Empowerment Path (Ch 7.3) -->
+  <rect x="488" y="294" width="424" height="222" rx="12" fill="#ECFDF5" stroke="#0D9488" stroke-width="2"/>
+  <text x="508" y="324" font-size="14.5" font-weight="800" fill="#065F46">三、第 7.3 節｜「技能不是終點」個人能力體系四步閉環</text>
+
+  <rect x="508" y="342" width="184" height="72" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="520" y="366" font-size="13" font-weight="800" fill="#0D9488">① 精準篩選（少而精）</text>
+  <text x="520" y="388" font-size="11.5" fill="#334155">只選緊貼核心業務需求的</text>
+  <text x="520" y="404" font-size="11.5" fill="#334155">高頻痛點，拒做倉鼠囤積</text>
+
+  <rect x="708" y="342" width="184" height="72" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <text x="720" y="366" font-size="13" font-weight="800" fill="#0D9488">② 深度使用（吃透邏輯）</text>
+  <text x="720" y="388" font-size="11.5" fill="#334155">讀懂 SKILL.md 設計意圖</text>
+  <text x="720" y="404" font-size="11.5" fill="#334155">與邊界，累積實操手感</text>
+
+  <rect x="508" y="426" width="184" height="72" rx="8" fill="#FFFFFF" stroke="#0284C7"/>
+  <text x="520" y="450" font-size="13" font-weight="800" fill="#0284C7">③ 迭代優化（貼合流程）</text>
+  <text x="520" y="472" font-size="11.5" fill="#334155">修正模板與報錯兜底邏輯</text>
+  <text x="520" y="488" font-size="11.5" fill="#334155">淘汰低效或無人用支線</text>
+
+  <rect x="708" y="426" width="184" height="72" rx="8" fill="#051C2C"/>
+  <text x="720" y="450" font-size="13" font-weight="800" fill="#FBBF24">④ 組合沉澱（構建體系）</text>
+  <text x="720" y="472" font-size="11.5" fill="#E2E8F0">串成知識管理/營運產線</text>
+  <text x="720" y="488" font-size="11.5" fill="#7DD3FC">沉澱個人與組織數位資產</text>
+</svg>

@@ -21,6 +21,14 @@
   };
 
   const SVG_GALLERY = [
+    { book: 'AI-05', file: 'assets/svg/skills-fig-01-book-architecture.svg', code: 'AI-05 · FIG 01', title: '《圖解Agent Skills》全書 7 章四階骨架圖', ref: '全書目錄脈絡重繪', slide: 'decks/agent-skills.html#slide-1' },
+    { book: 'AI-05', file: 'assets/svg/skills-fig-02-agent-to-skill-evolution.svg', code: 'AI-05 · FIG 02', title: '從 Agent 錦囊包到三大困境與 Skill 職業能力證書', ref: '第 1–2 章 圖2-1～2-3', slide: 'decks/agent-skills.html#slide-4' },
+    { book: 'AI-05', file: 'assets/svg/skills-fig-03-prompt-skill-mcp.svg', code: 'AI-05 · FIG 03', title: 'Prompt 口頭指令 vs Skill 工具裝備 vs MCP 標準插座', ref: '第 2.1.2 節 圖2-4～2-6 & 表2-1', slide: 'decks/agent-skills.html#slide-5' },
+    { book: 'AI-05', file: 'assets/svg/skills-fig-04-skillmd-anatomy.svg', code: 'AI-05 · FIG 04', title: 'SKILL.md YAML/正文雙區 × 無嵌套資源目錄結構', ref: '第 2.2 節 圖2-7～2-13', slide: 'decks/agent-skills.html#slide-6' },
+    { book: 'AI-05', file: 'assets/svg/skills-fig-05-progressive-disclosure.svg', code: 'AI-05 · FIG 05', title: '漸進式披露三級加載（餐廳就餐類比）× 四步調用閉環', ref: '第 2.3 節 圖2-17～2-20', slide: 'decks/agent-skills.html#slide-7' },
+    { book: 'AI-05', file: 'assets/svg/skills-fig-06-design-6-rules-trae.svg', code: 'AI-05 · FIG 06', title: '好技能 6 大黃金設計鐵則 × TRAE 五階段內容產線', ref: '第 4.1–4.2 節 圖4-1～4-28', slide: 'decks/agent-skills.html#slide-11' },
+    { book: 'AI-05', file: 'assets/svg/skills-fig-07-coze-openclaw-bridge.svg', code: 'AI-05 · FIG 07', title: '扣子（Coze）一句話工廠 × OpenClaw 記憶檔與 Cron/心跳', ref: '第 5–6.1 節 圖6-1～6-2', slide: 'decks/agent-skills.html#slide-15' },
+    { book: 'AI-05', file: 'assets/svg/skills-fig-08-risk-boundaries-matrix.svg', code: 'AI-05 · FIG 08', title: '飛書 5 角色 Multi-Agent 團隊 × 三大邊界與四步閉環', ref: '第 6.7 & 7 章重繪', slide: 'decks/agent-skills.html#slide-19' },
     { book: 'AI-04', file: 'assets/svg/ima-fig-01-dual-wing-architecture.svg', code: 'AI-04 · FIG 01', title: 'ima（知識翼）× WorkBuddy（執行翼）× Skill 三角範式', ref: '前言 ＋ 1.3.3 節重繪', slide: 'decks/ima-workbuddy.html#slide-1' },
     { book: 'AI-04', file: 'assets/svg/ima-fig-02-irap-dynamic-architecture.svg', code: 'AI-04 · FIG 02', title: '從靜態圖書館到 PARA，升級 AI 時代 IRAP 四層動態架構', ref: '第 2 章 圖2-1 至 圖2-3', slide: 'decks/ima-workbuddy.html#slide-3' },
     { book: 'AI-04', file: 'assets/svg/ima-fig-03-knowledge-flow-three-brains.svg', code: 'AI-04 · FIG 03', title: 'Resources→Area 3+1 閉環 × 個人/團隊公腦/開放大腦', ref: '第 3 章 圖3-1 ＋ 第 4 章 表4-1', slide: 'decks/ima-workbuddy.html#slide-4' },
@@ -305,12 +313,13 @@
     });
   }
 
-  /* ---------------- 34 Redrawn SVG Gallery ---------------- */
+  /* ---------------- 42 Redrawn SVG Gallery ---------------- */
   function renderSvgBookTabs() {
     const wrap = document.getElementById('svgBookTabs');
     if (!wrap) return;
     const tabs = [
       { id: 'all', label: `全部圖解 (${SVG_GALLERY.length})` },
+      { id: 'AI-05', label: 'AI-05 Agent Skills (8)' },
       { id: 'AI-04', label: 'AI-04 ima×WorkBuddy (8)' },
       { id: 'AI-03', label: 'AI-03 Codex實戰 (8)' },
       { id: 'AI-02', label: 'AI-02 讀懂 Token (8)' },
@@ -342,7 +351,7 @@
         </div>
         <div class="svg-info">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
-            <span class="pill ${item.book === 'AI-04' ? 'pill-green' : item.book === 'AI-03' ? 'pill-gold' : item.book === 'AI-02' ? 'pill-blue' : 'pill-navy'}">${esc(item.code)}</span>
+            <span class="pill ${item.book === 'AI-05' ? 'pill-blue' : item.book === 'AI-04' ? 'pill-green' : item.book === 'AI-03' ? 'pill-gold' : item.book === 'AI-02' ? 'pill-blue' : 'pill-navy'}">${esc(item.code)}</span>
             <span style="font-size:11px;color:#64748B;">${esc(item.ref)}</span>
           </div>
           <div style="font-weight:800;font-size:14px;color:#051C2C;">${esc(item.title)}</div>

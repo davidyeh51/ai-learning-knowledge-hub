@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="46" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.4">FIG 06 · 6 DESIGN RULES &amp; TRAE PIPELINE（第 4.1–4.2 節 圖 4-1～4-28 重繪）</text>
+  <text x="48" y="78" font-size="24" font-weight="800" fill="#051C2C">好技能 6 大設計黃金原則 × TRAE「從選題到發佈」五階段內容流水線實戰架構</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top Section: 6 Rules (2 rows x 3 cols) -->
+  <text x="48" y="124" font-size="14" font-weight="800" fill="#051C2C">一、第 4.1 節｜編寫可長期維護 Skill 的六大黃金原則</text>
+
+  <rect x="48" y="136" width="276" height="86" rx="8" fill="#F0F9FF" stroke="#0284C7"/>
+  <text x="64" y="160" font-size="13" font-weight="800" fill="#0369A1">1. 保持上下文極簡</text>
+  <text x="64" y="180" font-size="12" fill="#334155">默認 AI 已很聰明，只寫它不知道的</text>
+  <text x="64" y="198" font-size="12" fill="#334155">業務規則；逐句自問是否真值得佔 Token</text>
+
+  <rect x="342" y="136" width="276" height="86" rx="8" fill="#F0F9FF" stroke="#0284C7"/>
+  <text x="358" y="160" font-size="13" font-weight="800" fill="#0369A1">2. 一致動名詞命名（≤64 字元）</text>
+  <text x="358" y="180" font-size="12" fill="#334155">推薦 processing-pdfs、reviewing-code</text>
+  <text x="358" y="198" font-size="12" fill="#DC2626">禁寫 utils/helper 或官方保留字</text>
+
+  <rect x="636" y="136" width="276" height="86" rx="8" fill="#F0F9FF" stroke="#0284C7"/>
+  <text x="652" y="160" font-size="13" font-weight="800" fill="#0369A1">3. 第三人稱精準觸發描述</text>
+  <text x="652" y="180" font-size="12" fill="#334155">限 1024 字元內，寫「做什麼＋何時用」</text>
+  <text x="652" y="198" font-size="12" fill="#DC2626">禁用「我可以幫你…」第一/二人稱</text>
+
+  <rect x="48" y="234" width="276" height="86" rx="8" fill="#ECFDF5" stroke="#0D9488"/>
+  <text x="64" y="258" font-size="13" font-weight="800" fill="#065F46">4. 正文 ≤500 行＋禁嵌套引用</text>
+  <text x="64" y="278" font-size="12" fill="#334155">超限拆單檔從 SKILL.md 顯式直連</text>
+  <text x="64" y="296" font-size="12" fill="#334155">引用檔超 100 行頂部必附目錄頁籤</text>
+
+  <rect x="342" y="234" width="276" height="86" rx="8" fill="#ECFDF5" stroke="#0D9488"/>
+  <text x="358" y="258" font-size="13" font-weight="800" fill="#065F46">5. 流程校驗＋腳本內自癒錯誤</text>
+  <text x="358" y="278" font-size="12" fill="#334155">附可勾選檢查清單，不通過循環修正</text>
+  <text x="358" y="296" font-size="12" fill="#334155">腳本明確處理 Exception 勿全拋給 AI</text>
+
+  <rect x="636" y="234" width="276" height="86" rx="8" fill="#ECFDF5" stroke="#0D9488"/>
+  <text x="652" y="258" font-size="13" font-weight="800" fill="#065F46">6. 評估先導 × 雙 Agent 演進</text>
+  <text x="652" y="278" font-size="12" fill="#334155">先定基準測試案例；開發 Agent 配測試</text>
+  <text x="652" y="296" font-size="12" fill="#334155">Agent 觀察真實行走路徑裁剪冗餘</text>
+
+  <!-- Bottom Section: TRAE 5-Skill Content Production Line (Fig 4-28) -->
+  <rect x="48" y="340" width="864" height="176" rx="12" fill="#051C2C"/>
+  <text x="70" y="370" font-size="14.5" font-weight="800" fill="#FBBF24">二、第 4.2.4 節實戰｜在 TRAE 串聯五個積木技能打造全自動「內容生產流水線」（圖 4-28）</text>
+
+  <rect x="68" y="390" width="150" height="104" rx="8" fill="#0F2942" stroke="#38BDF8"/>
+  <text x="143" y="416" text-anchor="middle" font-size="13" font-weight="800" fill="#38BDF8">1. 選題策劃</text>
+  <text x="143" y="438" text-anchor="middle" font-size="11.5" fill="#CBD5E1">抓取 3 天內熱榜</text>
+  <text x="143" y="456" text-anchor="middle" font-size="11.5" fill="#CBD5E1">篩出高潛力 3 選題</text>
+  <text x="143" y="478" text-anchor="middle" font-size="11" fill="#7DD3FC">topic-planner</text>
+
+  <polygon points="222,440 232,440 232,435 240,443 232,451 232,446 222,446" fill="#FBBF24"/>
+
+  <rect x="244" y="390" width="150" height="104" rx="8" fill="#0F2942" stroke="#38BDF8"/>
+  <text x="319" y="416" text-anchor="middle" font-size="13" font-weight="800" fill="#38BDF8">2. 大綱撰寫</text>
+  <text x="319" y="438" text-anchor="middle" font-size="11.5" fill="#CBD5E1">鎖定核心結論與</text>
+  <text x="319" y="456" text-anchor="middle" font-size="11.5" fill="#CBD5E1">章節邏輯骨幹</text>
+  <text x="319" y="478" text-anchor="middle" font-size="11" fill="#7DD3FC">outline-writer</text>
+
+  <polygon points="398,440 408,440 408,435 416,443 408,451 408,446 398,446" fill="#FBBF24"/>
+
+  <rect x="420" y="390" width="150" height="104" rx="8" fill="#0F2942" stroke="#38BDF8"/>
+  <text x="495" y="416" text-anchor="middle" font-size="13" font-weight="800" fill="#38BDF8">3. 初稿創作</text>
+  <text x="495" y="438" text-anchor="middle" font-size="11.5" fill="#CBD5E1">依大綱生成 1500 字</text>
+  <text x="495" y="456" text-anchor="middle" font-size="11.5" fill="#CBD5E1">規範語調長文初稿</text>
+  <text x="495" y="478" text-anchor="middle" font-size="11" fill="#7DD3FC">draft-composer</text>
+
+  <polygon points="574,440 584,440 584,435 592,443 584,451 584,446 574,446" fill="#FBBF24"/>
+
+  <rect x="596" y="390" width="150" height="104" rx="8" fill="#0F2942" stroke="#34D399"/>
+  <text x="671" y="416" text-anchor="middle" font-size="13" font-weight="800" fill="#34D399">4. 內容審核</text>
+  <text x="671" y="438" text-anchor="middle" font-size="11.5" fill="#CBD5E1">核查事實與合規，</text>
+  <text x="671" y="456" text-anchor="middle" font-size="11.5" fill="#CBD5E1">產出改進意見與微調</text>
+  <text x="671" y="478" text-anchor="middle" font-size="11" fill="#6EE7B7">content-reviewer</text>
+
+  <polygon points="750,440 760,440 760,435 768,443 760,451 760,446 750,446" fill="#FBBF24"/>
+
+  <rect x="772" y="390" width="122" height="104" rx="8" fill="#0D9488"/>
+  <text x="833" y="416" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">5. 草稿發佈</text>
+  <text x="833" y="438" text-anchor="middle" font-size="11.5" fill="#ECFDF5">渲染排版並</text>
+  <text x="833" y="456" text-anchor="middle" font-size="11.5" fill="#ECFDF5">生成發佈稿</text>
+  <text x="833" y="478" text-anchor="middle" font-size="11" fill="#FDE68A">draft-publisher</text>
+</svg>

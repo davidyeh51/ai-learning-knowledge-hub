@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="6" fill="#051C2C"/>
+  <text x="48" y="46" font-size="13" font-weight="700" fill="#0284C7" letter-spacing="1.4">FIG 04 · SKILL.MD &amp; FOLDER ANATOMY（第 2.2 節 圖 2-7～2-13 重繪）</text>
+  <text x="48" y="78" font-size="24" font-weight="800" fill="#051C2C">標準化技能並非單段代碼：以「YAML 元數據＋500 行精簡正文＋無嵌套資源包」構成目錄架構</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left: Folder Structure Tree -->
+  <rect x="48" y="116" width="330" height="396" rx="12" fill="#051C2C" stroke="#0284C7" stroke-width="2"/>
+  <text x="68" y="148" font-size="15" font-weight="800" fill="#FBBF24">📁 contract-review/（目錄名＝name）</text>
+  <line x1="68" y1="162" x2="358" y2="162" stroke="#1E3A5F" stroke-width="1"/>
+
+  <rect x="68" y="176" width="290" height="90" rx="8" fill="#0284C7"/>
+  <text x="82" y="200" font-size="14" font-weight="800" fill="#FFFFFF">★ SKILL.md（唯一必填核心檔案）</text>
+  <text x="82" y="222" font-size="12" fill="#E0F2FE">技能的「身份證＋產品說明書＋SOP」</text>
+  <text x="82" y="242" font-size="12" fill="#FDE68A" font-weight="700">建議正文 ≤ 500 行，嚴控上下文冗餘</text>
+
+  <rect x="68" y="280" width="290" height="64" rx="8" fill="#0F2942" stroke="#38BDF8"/>
+  <text x="82" y="304" font-size="13.5" font-weight="700" fill="#38BDF8">📂 scripts/（可執行腳本）</text>
+  <text x="82" y="326" font-size="12" fill="#CBD5E1">Python / Bash 工具：直接運行、錯誤內建自癒</text>
+
+  <rect x="68" y="356" width="290" height="64" rx="8" fill="#0F2942" stroke="#34D399"/>
+  <text x="82" y="380" font-size="13.5" font-weight="700" fill="#34D399">📂 references/（參考規則文檔）</text>
+  <text x="82" y="402" font-size="12" fill="#CBD5E1">細分法條／填表規範，由 SKILL.md 直接連結</text>
+
+  <rect x="68" y="432" width="290" height="62" rx="8" fill="#0F2942" stroke="#FBBF24"/>
+  <text x="82" y="456" font-size="13.5" font-weight="700" fill="#FBBF24">📂 assets/（靜態輸出資源）</text>
+  <text x="82" y="478" font-size="12" fill="#CBD5E1">公司 PPT 模板、Logo、字體或表單範本</text>
+
+  <!-- Right Top: SKILL.md Two Sections -->
+  <rect x="400" y="116" width="512" height="234" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="420" y="146" font-size="15" font-weight="800" fill="#051C2C">📄 SKILL.md 兩大組成部分（圖 2-8～2-11）</text>
+  <rect x="420" y="160" width="228" height="172" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <text x="434" y="184" font-size="13.5" font-weight="800" fill="#92400E">1. YAML 前置元數據 (--- 包裹)</text>
+  <text x="434" y="208" font-size="12" font-weight="700" fill="#051C2C">• name（必填 ≤64字元）：</text>
+  <text x="434" y="226" font-size="11.5" fill="#475569">  小寫英文＋連字號（pdf-processing）</text>
+  <text x="434" y="250" font-size="12" font-weight="700" fill="#051C2C">• description（權重最高 ≤1024）：</text>
+  <text x="434" y="268" font-size="11.5" fill="#475569">  第三人稱寫清功能＋觸發條件！</text>
+  <text x="434" y="294" font-size="12" font-weight="700" fill="#051C2C">• 可選欄位（表 2-2）：</text>
+  <text x="434" y="312" font-size="11.5" fill="#475569">  license、author、version、tools</text>
+
+  <rect x="664" y="160" width="228" height="172" rx="8" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="678" y="184" font-size="13.5" font-weight="800" fill="#0369A1">2. Markdown 正文執行手冊</text>
+  <text x="678" y="208" font-size="12" fill="#334155">• 操作流程與步驟清單 (Steps)</text>
+  <text x="678" y="232" font-size="12" fill="#334155">• 參數輸入規範與輸出範例格式</text>
+  <text x="678" y="256" font-size="12" fill="#334155">• 例外報錯處理與自查校驗步驟</text>
+  <text x="678" y="280" font-size="12" fill="#334155">• 顯式連結對應的 references/ 檔名</text>
+  <text x="678" y="312" font-size="11.5" font-weight="700" fill="#0284C7">超過 100 行的參考檔頂部必加目錄！</text>
+
+  <!-- Right Bottom: Flat vs Nested Anti-pattern -->
+  <rect x="400" y="366" width="512" height="146" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="420" y="394" font-size="14" font-weight="800" fill="#051C2C">⚠️ 資源組織防踩坑原則：單層直連（圖 4-6 vs 4-7）</text>
+  <rect x="420" y="408" width="228" height="88" rx="8" fill="#ECFDF5" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="434" y="430" font-size="12.5" font-weight="800" fill="#065F46">✅ 正確：單層扁平直連</text>
+  <text x="434" y="452" font-size="12" fill="#064E3B">SKILL.md → 勞動合同規範.md</text>
+  <text x="434" y="472" font-size="12" fill="#064E3B">SKILL.md → 採購合規手冊.md</text>
+  <text x="434" y="488" font-size="11" fill="#0D9488">每份資源聚焦單一場景，路徑最短</text>
+
+  <rect x="664" y="408" width="228" height="88" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="678" y="430" font-size="12.5" font-weight="800" fill="#991B1B">❌ 錯誤：多層嵌套引用</text>
+  <text x="678" y="452" font-size="12" fill="#450A0A">SKILL.md → advanced.md</text>
+  <text x="678" y="472" font-size="12" fill="#450A0A">advanced.md → details.md</text>
+  <text x="678" y="488" font-size="11" fill="#DC2626">預覽機制深度不足，Agent 會漏讀細節！</text>
+</svg>
